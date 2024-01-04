@@ -4,7 +4,7 @@
 4 vertikal angeordnete Steuerelemente (Erstellung der "PageItem" siehe [ioBroker ALIAS Definition](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-ALIAS-Definitionen))  
 
 ```typescript  
-let Sprechender_eindeutiger_Seitenname: PageType =
+let Seitenname: PageType =
 {
     "type": "cardEntities",
     "heading": "Deine Überschrift",
@@ -29,7 +29,7 @@ let Sprechender_eindeutiger_Seitenname: PageType =
 6 horizontal angeordnete Steuerelemente (in 2 Reihen je 3 Steuerelemente) (Erstellung der "PageItem" siehe [ioBroker ALIAS Definition](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-ALIAS-Definitionen))  
 
 ```typescript  
-let Sprechender_eindeutiger_Seitenname: PageType =
+let Seitenname: PageType =
 {
     "type": "cardGrid",
     "heading": "Deine Überschrift",
@@ -259,7 +259,7 @@ let VolumioBoss: PageType =
  Erstellung der cardQR siehe (https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker---FAQ-&-Anleitungen#5-qr-code-page) by Kuckuckmann  
 
 ```typescript  
-let Sprechender_eindeutiger_Seitenname: PageType =
+let Seitenname: PageType =
 {
     "type": "cardQR",
     "heading": "Deine Überschrift",
@@ -292,7 +292,7 @@ autoCreateALias: true
 ![image](https://user-images.githubusercontent.com/102996011/204627014-03173d87-22ba-44fb-b07c-40b7be6366ac.png)  
   
 ```typescript  
-let Sprechender_eindeutiger_Seitenname: PageType =
+let Seitenname: PageType =
 {
     "type": "cardThermo",
     "heading": "Test Klimaanlage",
