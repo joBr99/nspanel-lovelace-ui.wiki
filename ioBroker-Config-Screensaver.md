@@ -540,12 +540,6 @@ const colorScale7:      RGB = { red: 251, green: 185, blue: 124 };
 const colorScale8:      RGB = { red: 251, green: 158, blue: 117 };
 const colorScale9:      RGB = { red: 248, green: 131, blue: 111 };
 const colorScale10:     RGB = { red: 248, green: 105, blue: 107 };
-``` 
-  
-Für Alias-Punkte vom Type boolean, wählt man mit val_best ob Rot oder Grün bei True kommen soll.
-```
-ScreensaverEntityIconColor: {'val_best': 1}  
-//Bei True = Grün
 ```  
 
 
