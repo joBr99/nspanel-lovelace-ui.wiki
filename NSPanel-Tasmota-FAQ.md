@@ -723,15 +723,15 @@ Danach kann die IP wieder fest vergeben werden.
 
 * Jetzt alles weitere in der Tasmota-Konsole ausführen:
 
-backlog savedata 1; ipaddress1 0.0.0.0; savedata 0; restart 1
+`backlog savedata 1; ipaddress1 0.0.0.0; savedata 0; restart 1`
   
 dann
 
-FlashNextion http://nspanel.pky.eu/lovelace-ui/github/nspanel-v4.3.3.tft  
+`FlashNextion http://nspanel.pky.eu/lovelace-ui/github/nspanel-vx.x.x.tft`  
   
 die TFT-Frmware sollte sich jetzt wieder flashen lassen
 
 und dann, wenn durchgelaufen, wieder mit der gemerkten statischen IP einstellen
 
-ipaddress1 192.168.X.X
+`ipaddress1 192.168.X.X`
 
