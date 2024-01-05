@@ -716,8 +716,22 @@ Direkt Link zum Download [Partition Wizard Tool](https://raw.githubusercontent.c
 
 `BRY: Exception> 'type_error' - unsupported operand type(s) for <: 'nil' and 'int'`
 
-Tritt selten auf wenn eine feste IP vergeben wurde. Lässt sich lösen in dem die IP kurzeitig über den DHCP bezogen wird: 
+Tritt selten auf wenn eine feste IP vergeben wurde. Lässt sich lösen in dem die IP kurzeitig über den DHCP bezogen wird. 
+Danach kann die IP wieder fest vergeben werden.  
 
-`backlog savedata 1; ipaddress1 0.0.0.0; savedata 0; restart 1`
+* Feste (statische) IP des NSPanels merken
 
-Danach kann die IP wieder fest vergeben werden.
+* Jetzt alles weitere in der Tasmota-Konsole ausführen:
+
+backlog savedata 1; ipaddress1 0.0.0.0; savedata 0; restart 1
+  
+dann
+
+FlashNextion http://nspanel.pky.eu/lovelace-ui/github/nspanel-v4.3.3.tft  
+  
+die TFT-Frmware sollte sich jetzt wieder flashen lassen
+
+und dann, wenn durchgelaufen, wieder mit der gemerkten statischen IP einstellen
+
+ipaddress1 192.168.X.X
+
