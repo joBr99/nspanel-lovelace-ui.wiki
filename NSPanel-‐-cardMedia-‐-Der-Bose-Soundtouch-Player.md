@@ -78,7 +78,7 @@ Folgende Datenpunkte der Bose Soundtouch Adapterinstanz werden berücksichtigt:
 
 ![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/93ae8ff5-3ffa-40b4-b5ba-fb51c4aa5873)  
 
-
+## Standard Beispielvorlage für AlwaysOnDisplay
 > [!CAUTION]
 >```TypeScript
 >let BoseSoundtouch: PageType =
