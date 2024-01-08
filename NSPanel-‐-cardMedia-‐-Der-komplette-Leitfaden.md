@@ -11,7 +11,9 @@ Die gängigsten Adapter wie z.B.
 * [SONOS](NSPanel-‐-cardMedia-‐-Der-SONOS-Player)
 * Alexa2
 * Spotify-Premium
+* Bose Soundtouch
 * Squeezebox-RPC
 * Volumio
+
 
 werden durch automatische Anlage der Media-Aliasse unterstützt 
