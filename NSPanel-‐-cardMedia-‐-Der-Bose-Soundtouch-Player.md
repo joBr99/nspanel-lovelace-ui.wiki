@@ -3,10 +3,7 @@
    * [Player im Live-Betrieb](#player-im-live-betrieb)
    * [Bedienungselemente / Anzeigen](#bedienungselemente--anzeigen)
 * [Erstellung der Seitenvariable für die cardMedia](#erstellung-der-seitenvariable-f%C3%BCr-die-cardmedia)
-   * [Variablen Beispiele](#variablen-beispiele)
-      * [Standard Beispielvorlage für AlwaysOnDisplay](#standard-beispielvorlage-f%C3%BCr-alwaysondisplay)
-      * [Standard Beispielvorlage ohne AlwaysOnDisplay](#standard-beispielvorlage-ohne-alwaysondisplay)
-* [Der Auto-Alias](#der-auto-alias)
+   * [Standard Beispielvorlage für AlwaysOnDisplay](#standard-beispielvorlage-f%C3%BCr-alwaysondisplay)
 
 # Aufbau des BOSE Soundtouch Players 
 **(vollständig ab NSPanelTs.ts - Version 4.3.3.35)**  
