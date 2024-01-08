@@ -11,6 +11,11 @@
 # Aufbau des BOSE Soundtouch Players 
 **(vollständig ab NSPanelTs.ts - Version 4.3.3.35)**
 
+## Player im Live-Betrieb:
+
+## Bedienungselemente / Anzeigen
+### 1. Seitentitel
+
 ![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/1eb51685-554c-41c8-b665-f17e7cf2cb8a)  
 
 # Erstellung der Seitenvariable für die cardMedia
