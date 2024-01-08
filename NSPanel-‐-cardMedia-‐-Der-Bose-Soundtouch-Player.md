@@ -11,7 +11,10 @@
 # Aufbau des BOSE Soundtouch Players 
 **(vollständig ab NSPanelTs.ts - Version 4.3.3.35)**
 
-![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/8eb277a7-e90b-48b4-90fa-6da516bdeb5d)
+![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/8eb277a7-e90b-48b4-90fa-6da516bdeb5d)  
+
+![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/93ae8ff5-3ffa-40b4-b5ba-fb51c4aa5873)  
+
 
 
 ![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/40d49ed5-b6a7-49aa-b5bb-b019295e25df)
