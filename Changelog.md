@@ -1,22 +1,51 @@
 **ioBroker Changelog (TypeScript)**  
 
+
+# v4.3.3.31
+
+![v43331](https://github.com/joBr99/nspanel-lovelace-ui/assets/101348966/da283111-150c-4ae0-a9c1-81b9f6fb0431)
+
+[Forum Link](https://forum.iobroker.net/post/1106161)  
+****
+
+# v4.3.3.30
+
+![v43330](https://github.com/joBr99/nspanel-lovelace-ui/assets/101348966/b5baeaf3-f804-4844-92da-0f07e8eb4614)
+
+[Forum Link](https://forum.iobroker.net/post/1105617)  
+****
+
+# v4.3.3.28
+
+![v43328](https://github.com/joBr99/nspanel-lovelace-ui/assets/101348966/626fc5ad-cfbf-46b4-8b32-fc263911ee93)
+
+[Forum Link](https://forum.iobroker.net/post/1104167)  
+****
+
+# v4.3.3.27
+
+![v43327](https://github.com/joBr99/nspanel-lovelace-ui/assets/101348966/b662a622-f1c1-4212-8c9b-a27a97784071)
+
+[Forum Link](https://forum.iobroker.net/post/1102353)  
+****
+
 # v4.3.3.25
 
-![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/326a2a6e-5a8d-4b8c-ab06-1fa16381bf48)
+![v43325](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/326a2a6e-5a8d-4b8c-ab06-1fa16381bf48)
 
 [Forum Link](https://forum.iobroker.net/post/1096707)  
 ****
 
 # v4.3.3.24 (Hotfix)
 
-![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/6d126909-a2ef-4683-8b4a-c850cd2a3335)
+![v43324](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/6d126909-a2ef-4683-8b4a-c850cd2a3335)
 
 [Forum Link](https://forum.iobroker.net/post/1096707)  
 ****
 
 # v4.3.3.23
 
-![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/2ee4cd33-4814-4212-b344-44d3c153ed48)
+![v43323](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/2ee4cd33-4814-4212-b344-44d3c153ed48)
 
 [Forum Link](https://forum.iobroker.net/post/1096164)  
 ****
