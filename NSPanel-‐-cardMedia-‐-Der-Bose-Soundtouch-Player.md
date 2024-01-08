@@ -23,6 +23,7 @@
 >                id: AliasPath + 'Media.PlayerBoseSoundtouch', 
 >                adapterPlayerInstance: "bosesoundtouch.0.",
 >                speakerList: ['Wohnzimmer'],
+>                playList: [],
 >                colorMediaIcon: White,
 >                colorMediaArtist: Yellow,
 >                colorMediaTitle: Yellow,
