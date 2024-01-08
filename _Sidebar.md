@@ -66,6 +66,7 @@
          <ul>
             <li><a href="NSPanel-‐-cardMedia-‐-Der-SONOS-Player">Der SONOS Player</a></li>
             <li><a href="NSPanel-‐-cardMedia-‐-Der-Amazon-Alexa-Player">Der Amazon Alexa Player</a></li>
+            <li><a href="NSPanel-‐-cardMedia-‐-Der-Bose-Soundtouch-Player">Der Bose Soundtouch Player</a></li>
          </ul>
       <li><a href="https://docs.nspanel.pky.eu/icon-cheatsheet.html">Material Design Icons</a></li>	  
      </ul>
