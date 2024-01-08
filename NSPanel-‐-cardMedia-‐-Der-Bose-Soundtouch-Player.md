@@ -13,6 +13,8 @@
 
 ![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/1eb51685-554c-41c8-b665-f17e7cf2cb8a)  
 
+# Erstellung der Seitenvariable für die cardMedia
+
 ![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/93ae8ff5-3ffa-40b4-b5ba-fb51c4aa5873)  
 
 
