@@ -13,10 +13,10 @@ Ansicht Screensaver-Entities:
 # Screensaver 1 Layout (Alternativ)
   
 Ansicht Weather-Forecast:  
-![image](https://user-images.githubusercontent.com/102996011/190611272-c3bf9f34-c9c0-400d-ae03-c05bdfa8071b.png)  
+![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/bc237d53-b6c5-47eb-a1aa-120c35200aad)  
 
 Ansicht Screensaver-Entities:  
-![image](https://user-images.githubusercontent.com/102996011/190849999-48ed259b-7c1b-4a4f-887d-f354d7bab07d.png)  
+![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/1e343608-54b9-4d0a-b915-63191dd78bea)  
   
 # Screensaver 2 Layout (Advanced)
 
