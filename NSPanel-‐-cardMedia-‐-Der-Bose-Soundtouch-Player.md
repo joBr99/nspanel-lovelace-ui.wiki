@@ -1,4 +1,6 @@
-Das PageItem enthält keinen equalizerString --> Die Favoriten werden automatisch aus dem Datenpunkt: `sonos.0.root.<DEVICE_IP>.favorites_list_array` extrahiert:
+
+![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/40d49ed5-b6a7-49aa-b5bb-b019295e25df)
+
 > [!CAUTION]
 >```TypeScript
 >let BoseSoundtouch: PageType =
