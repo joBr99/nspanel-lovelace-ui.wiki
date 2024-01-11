@@ -151,7 +151,7 @@ Es ist auch möglich `ScreensaverEntity` auf null zu setzen, dann wird nur `Scre
 
 **Beispiel:**  
 ```typescript  
-export const config = <Config> {
+export const config: Config = {
     ...
     leftScreensaverEntity:
         [],
