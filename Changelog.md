@@ -41,7 +41,7 @@
 
 ![v43325](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/326a2a6e-5a8d-4b8c-ab06-1fa16381bf48)
 
-[Forum Link](https://forum.iobroker.net/post/1096707)  
+[Forum Link](https://forum.iobroker.net/post/1098754)  
 ****
 
 # v4.3.3.24 (Hotfix)
