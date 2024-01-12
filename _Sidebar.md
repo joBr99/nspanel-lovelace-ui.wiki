@@ -51,7 +51,7 @@
       <li>Aliase</li>
 	 <ul>
 	    <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-ALIAS-Table">Aliase Tabelle</a></li>
-	    <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-ALIAS-Definitionen">Aliase Definition</a></li>
+	    <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-ALIAS-Definitionen">Aliase erstellen</a></li>
 	 </ul>
 	 <li>Cards</li>	
 	 <ul>
