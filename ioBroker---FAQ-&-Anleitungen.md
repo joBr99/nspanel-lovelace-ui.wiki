@@ -479,10 +479,11 @@ let WlanDaten: PageType =
 Es gibt die Möglichkeit auf der QR-Page anstelle des Password ein Schalter einzublenden, mit diesem könnte man das WLAN ein/ausschalten.  
 Dazu muss unter dem Alias noch ein Datenpunkt (SWITCH) angelegt werden vom Typ boolean. Diesen könnt ihr dann mit eurem WLAN-Schalter verknüpfen.  
 <img width="1177" alt="image" src="https://github.com/joBr99/nspanel-lovelace-ui/assets/101348966/ae50383f-6a43-4798-ba30-c338d31e66d0">
-so sieht die QR-Page mit Schalter aus.    
-![1703254338815-qrmitaus](https://github.com/joBr99/nspanel-lovelace-ui/assets/101348966/6314f128-3f66-4619-beb5-4155a6003473)  
-![1703254356774-qrmitein](https://github.com/joBr99/nspanel-lovelace-ui/assets/101348966/410f6fc9-3d96-48e5-bded-1b2188c71ee4)  
-  
+so sieht die QR-Page mit Schalter aus.  
+    
+![1703254338815-qrmitaus](https://github.com/joBr99/nspanel-lovelace-ui/assets/101348966/fdd51064-ca5b-4cf0-bc16-f5a391720929)  
+![1703254356774-qrmitein](https://github.com/joBr99/nspanel-lovelace-ui/assets/101348966/9253e6a7-c747-473c-9452-54b474e1c202)  
+
   
 * **Bekannte Probleme**
 Der QR Code funktioniert auf manchen Android Geräten nicht.
@@ -1111,9 +1112,7 @@ let FahrplanEntities: PageType =
         { id: AliasPath + 'FahrplanAnzeiger.Haltestelle0.Abfahrt0'},  
         { id: AliasPath + 'FahrplanAnzeiger.Haltestelle0.Abfahrt1'},  
         { id: AliasPath + 'FahrplanAnzeiger.Haltestelle0.Abfahrt2'},  
-        { id: AliasPath + 'FahrplanAnzeiger.Haltestelle0.Abfahrt3'},  
-        { id: AliasPath + 'FahrplanAnzeiger.Haltestelle0.Abfahrt4'},  
-        { id: AliasPath + 'FahrplanAnzeiger.Haltestelle0.Abfahrt5'}  
+        { id: AliasPath + 'FahrplanAnzeiger.Haltestelle0.Abfahrt3'},   
     ]  
 };
 ```  
