@@ -3,7 +3,7 @@
 
 ![v43338](https://github.com/joBr99/nspanel-lovelace-ui/assets/101348966/216aa36c-c2f5-4371-b272-fea8ac0c02c7)
 
-[Forum Link]()  
+[Forum Link](https://forum.iobroker.net/post/1116411)  
 ****
 
 # v4.3.3.36
