@@ -680,6 +680,7 @@ const xAxisTicksEveryM = 60;
 const xAxisLabelEveryM = 240;
 
 const InfluxInstance = 'influxdb.0';
+const BucketName: string = 'storage_short';
 
 let coordinates = ''; 
 
@@ -693,7 +694,7 @@ createState(PathSensor, 0, {
 on({ id: Sensor, change: 'any' }, async function (obj) {
 
     let query =[
-        'from(bucket: "iobroker")',
+        'from(bucket: "' + BucketName + '")',
         '|> range(start: -' + numberOfHoursAgo + 'h)',
         '|> filter(fn: (r) => r["_measurement"] == "' + Sensor+ '")',
         '|> filter(fn: (r) => r["_field"] == "value")',
