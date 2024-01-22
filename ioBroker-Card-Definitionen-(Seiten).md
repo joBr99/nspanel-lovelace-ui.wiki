@@ -639,7 +639,6 @@ on({id: sourceDP, change: "any"}, async function (obj) {
 * type: Für Liniendiagramme muss der Seiten-Typ "cardLChart" sein.  
 * id: Es wird ein Alias vom Gerätetyp "Info" erstellt, der auf den erzeugenden Datenpunkt des unten aufgeführten Beispiel-Scriptes zeigt.  
 * yAxis: Bezeichner der Y-Achse  
-* yAxisTicks: Skala des Wertebereiches der Y-Achse als Array oder ObjektId zu einem Datenpunkt welcher die Skala enthält
 * onColor: Farbe des Graphen  
 
 ```typescript  
@@ -651,7 +650,6 @@ let CardLChartExample: PageType =
     'items': [{ 
                 id: 'alias.0.Haus.Erdgeschoss.Buero.Charts.Temperatur',
                 yAxis: 'Temperatur [°C]',
-                yAxisTicks: [160,170,180,190,200,210,220,230],
                 onColor: Yellow
              }]
 };
