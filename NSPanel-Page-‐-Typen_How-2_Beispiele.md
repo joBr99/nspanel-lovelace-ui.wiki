@@ -1,6 +1,6 @@
 _Stand: 02.01.2023 / v1.1_
   
-# Einleitung
+# Einleitung:
   
 In diesem Kapitel geht es um die Seite, die sogenannte Page des NSPanels.  
 Wir wollen uns hier  
