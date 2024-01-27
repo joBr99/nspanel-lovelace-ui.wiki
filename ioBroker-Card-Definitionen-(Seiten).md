@@ -153,9 +153,6 @@ let Alexa: PageType =
 {
     'type': 'cardMedia',
     'heading': 'Alexa',
-    'useColor': true,
-    'subPage': false,
-    'parent': undefined,
     'items': [{   
                 id: AliasPath + 'Media.PlayerAlexa', 
                 adapterPlayerInstance: 'alexa2.0.',
@@ -190,7 +187,6 @@ let SpotifyPremium: PageType =
 {
     "type": "cardMedia",
     "heading": "Spotify-Premium",
-    "useColor": true,
     "subPage": false,
     "parent": undefined,
     "items": [{ 
@@ -218,7 +214,6 @@ let VolumioBoss: PageType =
 {
     'type': 'cardMedia',
     'heading': 'Volumio-Büro',
-    'useColor': true,
     'subPage': false,
     'parent': undefined,
     'items': [{   
