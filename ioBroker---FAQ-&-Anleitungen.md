@@ -399,7 +399,7 @@ const customEventName6: string = '';        // benutzerdefinierter Text für Eve
 const Debug: boolean = true;
 
 ```
-[Zum Script](https://github.com/tt-tom17/MyScripts/blob/main/Sonoff_NSPanel/Abfall_to%20NSPanel.ts)  
+[Zum Script](https://github.com/joBr99/nspanel-lovelace-ui/blob/main/ioBroker/Blockly/Abfallkalender.ts)  
   
   
 Blockly Skript (by @Armilar):  
