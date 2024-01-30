@@ -499,33 +499,10 @@ schedule("* * * * *", function () {
     var item4 = [4, pwr4, "", "", 0, ""];   // Icon shape
     var item5 = [5, pwr5, "W", "transmission-tower", 10, 10];   // Icon transmission-tower
     var item6 = [6, pwr6, "kW", "car-electric-outline", 5, 0];  // Icon car
-    
-    /**
-     * JSON generieren und in den Datenpunkt schreiben,
-     *
-     *  --- ab hier keine Änderungen mehr ---
-     */
-    function func(tags, values) {
-      return Object.assign(
-        ...tags.map((element, index) => ({ [element]: values[index] }))
-      );
-    }
-    
-    setState(
-      powerCardJson,
-      JSON.stringify([
-        func(keys, home),
-        func(keys, item1),
-        func(keys, item2),
-        func(keys, item3),
-        func(keys, item4),
-        func(keys, item5),
-        func(keys, item6),
-      ])
-    );
-   });
-``` 
 
+``` 
+[Zum Script CardPower.js](https://github.com/joBr99/nspanel-lovelace-ui/blob/main/ioBroker/Blockly/CardPower.js)  
+  
 **Hinweis:** Aktuell erfolgt die Animation gleicher Speed Werte bei der US-P Firmware durch die geänderte Orientierung in umgekehrter Reihenfolge.
 
 # cardChart (ab TS-Script v.3.7.0)  
@@ -586,41 +563,12 @@ on({id: sourceDP, change: "any"}, async function (obj) {
             aggregate: 'average'
         }
     }, function (result) {
-        var cardChartString = "";
-        var stepXAchsis = rangeHours / maxXAchsisTicks;
+...
 
-        for (var i = 0; i < rangeHours; i++){
-            var deltaHour = rangeHours - i;
-            var targetDate = new Date(Date.now() - (deltaHour * 60 * 60 * 1000));
-
-            //Check history items for requested hours
-            for (var j = 0, targetValue = 0; j < result.result.length; j++) {
-                var valueDate = new Date(result.result[j].ts);
-                var value = (Math.round(result.result[j].val * 10) / 10);
-
-                if (valueDate > targetDate){                        
-                    if ((targetDate.getHours() % stepXAchsis) == 0){
-                        cardChartString += targetValue + '^' + targetDate.getHours() + ':00' + '~';
-                    } else {
-                        cardChartString += targetValue + '~';
-                    }
-                    break;
-                } else {
-                    targetValue = value;
-                }
-            }
-        }
-        
-        cardChartString = cardChartString.substring(0,cardChartString.length-1);
-        if (existsState(targetDP) == false ) { 
-            createState(targetDP, cardChartString, true, { type: 'string' });
-        } else {
-            setState(targetDP, cardChartString, true);
-        }
-    });    
-});
 ```  
-
+  
+[Link zum Script CardChart_History.js](https://github.com/joBr99/nspanel-lovelace-ui/blob/main/ioBroker/Blockly/CardChart_History.js)  
+  
 # cardLChart (Line Charts ab TS-Script v.3.9.0)  
 
 > ab TS-Script Release v3.9.0
@@ -711,68 +659,12 @@ async function generateDateAsync(sensorId: string, dataPointId: string) {
         console.error(result.error);
         return;
     }
-    
-    if (Debug) console.log(result);
-    const numResults = result.result.length;
-    let coordinates : string = '';
-    for (let r = 0; r < numResults; r++) 
-    {
-        const list : string[] = []
-        const numValues = result.result[r].length;
+...
 
-        for (let i = 0; i < numValues; i++) 
-        {
-            const time = Math.round(result.result[r][i]._rtime/1000/1000/1000/60);
-            const value = Math.round(result.result[r][i]._value * 10);
-            list.push(time + ":" + value);
-        }
-
-        coordinates = list.join("~");
-
-        if (Debug) console.log(coordinates);
-    }
-
-    const ticksAndLabelsList : string[] = []
-    const date = new Date();
-    date.setMinutes(0, 0, 0);
-    const ts = Math.round(date.getTime() / 1000);
-    const tsYesterday = ts - (numberOfHoursAgo * 3600);
-    if (Debug) console.log('Iterate from ' + tsYesterday + ' to ' + ts + ' stepsize=' + (xAxisTicksEveryM * 60));
-    for (let x = tsYesterday, i = 0; x < ts; x += (xAxisTicksEveryM * 60), i += xAxisTicksEveryM)
-    {
-        if ((i % xAxisLabelEveryM))
-            ticksAndLabelsList.push('' + i);
-        else
-        {
-            const currentDate = new Date(x * 1000);
-            // Hours part from the timestamp
-            const hours = "0" + String(currentDate.getHours());
-            // Minutes part from the timestamp
-            const minutes = "0" + String(currentDate.getMinutes());
-            const formattedTime = hours.slice(-2) + ':' + minutes.slice(-2);
-
-            ticksAndLabelsList.push(String(i) + "^" + formattedTime);
-        }
-    }
-    if (Debug) console.log('Ticks & Label: ' + ticksAndLabelsList);
-    if (Debug) console.log('Coordinates: ' + coordinates);
-    await setOrCreate(dataPointId, ticksAndLabelsList.join("+") + '~' + coordinates, true);
-}
-
-async function setOrCreate(id : string, value : any, ack : boolean) {
-    if (!(await existsStateAsync(id))) {
-         await createStateAsync(id, value, {
-            name: id.split('.').reverse()[0],
-            desc: 'Sensor Values [~<time>:<value>]*',
-            type: 'string',
-            role: 'value',
-        });
-    } else {
-        await setStateAsync(id, value, ack);
-    }
-}
 ```  
-
+  
+[Link zum Script CardLChart_Influx2.js](https://github.com/joBr99/nspanel-lovelace-ui/blob/main/ioBroker/Blockly/CradLChart_Influx2.js)  
+  
 ## **Javascript für History adapter**
 ```javascript  
 const sourceDP = 'alias.0.Wohnzimmer.Heizung.ACTUAL';
@@ -804,56 +696,13 @@ on({id: sourceDP, change: "any"}, async function (obj) {
             aggregate: 'average'
         }
     }, function (result) {
-        var ticksAndLabels = ""
-        var coordinates = "";
-        var cardLChartString = "";
+ ...
 
-        let ticksAndLabelsList = []
-        var date = new Date();
-        date.setMinutes(0, 0, 0);
-        var ts = Math.round(date.getTime() / 1000);
-        var tsYesterday = ts - (numberOfHoursAgo * 3600);
-        
-        for (var x = tsYesterday, i = 0; x < ts; x += (xAxisTicksEveryM * 60), i += xAxisTicksEveryM)
-        {
-            if (i % xAxisLabelEveryM) 
-            {
-                ticksAndLabelsList.push(i);
-            } else 
-            {
-                var currentDate = new Date(x * 1000);
-                // Hours part from the timestamp
-                var hours = "0" + currentDate.getHours();
-                // Minutes part from the timestamp
-                var minutes = "0" + currentDate.getMinutes();
-                // Seconds part from the timestamp
-                var seconds = "0" + currentDate.getSeconds();
-                var formattedTime = hours.slice(-2) + ':' + minutes.slice(-2);
-                ticksAndLabelsList.push(String(i) + "^" + formattedTime);
-            }
-        }
-        ticksAndLabels = ticksAndLabelsList.join("+");        
-
-        let list = [];
-        let offSetTime = Math.round(result.result[0].ts / 1000);
-        let counter = Math.round((result.result[result.result.length -1 ].ts / 1000 - offSetTime) / maxX);        
-        for (var i = 0; i <  result.result.length; i++) 
-        {           
-            var time = Math.round(((result.result[i].ts / 1000) - offSetTime) / counter);
-            var value = Math.round(result.result[i].val * 10);
-            if ((value != null) && (value != 0)){
-                list.push(time + ":" + value)
-            }
-        }
-
-        coordinates = list.join("~");
-        cardLChartString = ticksAndLabels + '~' + coordinates
-        setState(targetDP, cardLChartString, true);
-        
-        if (Debug) console.log(cardLChartString);
-    });    
-});
 ```  
+[Link zum Script CardLChart_History.js](https://github.com/joBr99/nspanel-lovelace-ui/blob/main/ioBroker/Blockly/CardLChart_History.js)  
+  
+***
+  
 # popUpNotify  
 
 Status: in Erstellung:
