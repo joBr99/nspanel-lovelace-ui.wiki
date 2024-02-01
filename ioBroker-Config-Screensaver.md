@@ -147,6 +147,9 @@ Es ist auch möglich `ScreensaverEntity` auf null zu setzen, dann wird nur `Scre
 
 ### Einfacher Screensaver:  
 ![image](https://user-images.githubusercontent.com/102996011/221557849-6caa1fce-b4a1-432f-b4e1-d862dbccb04e.png)  
+  
+### Alternativ Screensaver
+![alternativ](https://github.com/joBr99/nspanel-lovelace-ui/assets/101348966/75f1121f-69d8-4063-b90e-869987f9b8a1)
 
 
 **Beispiel:**  
@@ -202,6 +205,17 @@ export const config: Config = {
                 ScreensaverEntityUnitText: '°',
                 ScreensaverEntityIconColor: White
             }
+             // bottomScreensaverEntity 5 (only Alternative and Advanced Screensaver)
+            {
+                ScreensaverEntity: 'accuweather.0.Current.RelativeHumidity',
+                ScreensaverEntityFactor: 1,
+                ScreensaverEntityDecimalPlaces: 1,
+                ScreensaverEntityIconOn: 'water-percent',
+                ScreensaverEntityIconOff: null,
+                ScreensaverEntityText: 'Feuchte',
+                ScreensaverEntityUnitText: '%',
+                ScreensaverEntityIconColor: {'val_min': 0, 'val_max': 100, 'val_best': 65}
+            },
         ],
 
     indicatorScreensaverEntity:
@@ -412,7 +426,7 @@ export const config: Config = {
                 ScreensaverEntityUnitText: '°',
                 ScreensaverEntityIconColor: White
             },
-            // bottomScreensaverEntity 5 (only Advanced Screensaver)
+            // bottomScreensaverEntity 5 (only alternative and Advanced Screensaver)
             {
                 ScreensaverEntity: 'accuweather.0.Current.RelativeHumidity',
                 ScreensaverEntityFactor: 1,
