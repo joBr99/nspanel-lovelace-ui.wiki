@@ -273,6 +273,8 @@
         - 20.01.2024 - v4.3.3.38 Add: click on indicatorIcon navigate to Page
         - 23.01.2024 - v4.3.3.39 Add: Optional setOn & setOff for HW button with mode 'set'
         - 28.01.2024 - v4.3.3.39 Fix: ack for read-only state
+        - 03.02.2024 - v4.3.3.40 Fix: RGB maxValueColorTemp
+        - 05.02.2024 - v4.3.3.40 Fix SqueezeboxRPC-Media-Player and add some Functions
 
 
 
