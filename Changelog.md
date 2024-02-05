@@ -1,4 +1,12 @@
 **ioBroker Changelog (TypeScript)**  
+# v4.3.3.40
+
+![v43340](https://github.com/joBr99/nspanel-lovelace-ui/assets/101348966/963a0dfd-7ab8-4880-8206-c3ddca395656)
+
+
+[Forum Link](https://forum.iobroker.net/post/1124745)  
+****
+
 # v4.3.3.39
 
 <img width="484" alt="v4.3.3.39" src="https://github.com/joBr99/nspanel-lovelace-ui/assets/101348966/557ca471-edab-418b-90e2-144ce3e4274e">
