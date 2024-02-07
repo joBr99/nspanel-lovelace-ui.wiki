@@ -675,7 +675,7 @@ let Sonos: PageType =
   
 **CardMedia - Spotify-Premium**  
   
-![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/3154c022-c5c5-4640-8b6f-e9826b289edf)
+![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/75412384-afbe-4c25-adb9-9037413c43e5)
   
   
 **Button-Menü**  
