@@ -597,7 +597,8 @@ let WLED: PageType =
   
 **CardMedia - Alexa**  
   
-![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/9f02d436-e2ce-4e28-956b-a521330e1747)
+![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/28001516-e95a-438d-a03c-431da45ce155)
+
 
 **Button-Menü:**  
 
