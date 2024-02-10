@@ -1,4 +1,5 @@
-![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/c92b3f4f-9f7a-40a8-b08b-f267ceed71a6)
+
+![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/511c6f48-ca56-4f19-a5c2-b7997247bdb3)
 
 !!! Diese Seite befindet sich aktuell im Aufbau !!!
 
