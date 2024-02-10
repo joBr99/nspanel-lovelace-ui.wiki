@@ -1,4 +1,6 @@
-!!! DIese Seite bfindet sich im Aufbau !!!
+![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/c92b3f4f-9f7a-40a8-b08b-f267ceed71a6)
+
+!!! Diese Seite befindet sich aktuell im Aufbau !!!
 
 **Inhalt:**
 * [Aufbau des Spotify-Premium Players](#aufbau-des-spotify-premium-players)   
@@ -19,3 +21,6 @@
 **(vollständig ab NSPanelTs.ts - Version 4.3.3.42)**
 
 ![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/0d725e34-6ef1-4e0e-8b70-ad1548e8f6b2)
+
+# Voraussetzungen für den Spotify-Premium Player:
+Der Player benötigt eine korrekt eingerichtete Instanz des 
