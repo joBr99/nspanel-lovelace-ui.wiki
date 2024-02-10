@@ -22,11 +22,11 @@
 
 ![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/0d725e34-6ef1-4e0e-8b70-ad1548e8f6b2)
 
-# Voraussetzungen für den Spotify-Premium Player:
+## Voraussetzungen für den Spotify-Premium Player:
 Der Player benötigt eine korrekt eingerichtete Instanz des ioBroker Spotify-Premium Community Adapters:
 https://github.com/iobroker-community-adapters/ioBroker.spotify-premium
 
-# Bekannte Fehler des Spotify-Premium Adapters umgehen:
+## Bekannte Fehler des Spotify-Premium Adapters umgehen:
 Damit die Elapsed/Duration Anzeige nicht permanent auf 0:00 zurückspringt, ist es die Instanz-Empfehlungen zu ignorieren und olgende Einstellungen zu verwenden:
 ![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/e7566c9e-1637-46f6-9aac-6262b67addcf)
 
