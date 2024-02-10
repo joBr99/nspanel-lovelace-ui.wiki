@@ -29,7 +29,7 @@ Der Player benötigt eine korrekt eingerichtete Instanz des ioBroker Spotify-Pre
 https://github.com/iobroker-community-adapters/ioBroker.spotify-premium
 
 ## Bekannte Fehler des Spotify-Premium Adapters umgehen:
-Damit die Elapsed/Duration Anzeige nicht permanent auf 0:00 zurückspringt, ist es die Instanz-Empfehlungen zu ignorieren und olgende Einstellungen zu verwenden:
+Damit die Elapsed/Duration Anzeige nicht permanent auf 0:00 zurückspringt, ist es die Instanz-Empfehlungen zu ignorieren und folgende Einstellungen zu verwenden:
 ![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/e7566c9e-1637-46f6-9aac-6262b67addcf)
 
 Weiter Infos zu diesem Fehler:
