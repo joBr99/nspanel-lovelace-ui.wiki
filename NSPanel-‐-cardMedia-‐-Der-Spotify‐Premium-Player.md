@@ -5,7 +5,7 @@
 **Inhalt:**
 * [Aufbau des Spotify-Premium Players](#aufbau-des-spotify-premium-players)   
    * [Voraussetzungen für den Spotify Premium Player](#voraussetzungen-f%C3%BCr-den-spotify-premium-player)
-   * [Bekannte Fehler des Spotify-Premium Adapters umgehen](#player-im-live-betrieb)
+   * [Bekannte Fehler des Spotify-Premium Adapters umgehen](#bekannte-fehler-des-spotify-premium-adapters-umgehen)
    * [Player im Live-Betrieb](#player-im-live-betrieb)
    * [Bedienungselemente / Anzeigen](#bedienungselemente--anzeigen)
 * [Erstellung der Seitenvariable für die cardMedia](#erstellung-der-seitenvariable-f%C3%BCr-die-cardmedia)
