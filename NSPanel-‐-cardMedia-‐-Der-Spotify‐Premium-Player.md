@@ -127,11 +127,11 @@ Andernfalls können die bevorzugten Playlists dort manuell eingetragen werden
 
 ### 18. Player Logo / Seek Funktion
 Per Standard ist der Seek-Modus aktiv. Dieser wird mit Klick auf das Logo des Players aufgerufen:  
-![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/f78a8093-351f-4a5f-b58b-415f78bf4e2d)  
+![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/a290987f-6b2e-40c1-9524-3837bbe79407)  
 
 Jetzt ist es möglich eine Position des Tracks (Titels) in 10% Schritten zu erreichen (vor- und zurückspulen).  
-![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/ee9ce338-5c0e-465d-935c-df55adf8642c)  
-
+![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/09e2ce7b-15bb-4b31-afe7-8d749f824828)
+ 
 ### 19. Navigation zur vorherigen Seite  
 * siehe [Navigation](ioBroker-Navigation)  
 
