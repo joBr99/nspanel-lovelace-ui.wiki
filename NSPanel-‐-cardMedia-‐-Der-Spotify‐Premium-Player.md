@@ -37,13 +37,7 @@ https://github.com/iobroker-community-adapters/ioBroker.spotify-premium/issues/1
 
 ## Player im Live-Betrieb:
 
-![Nextion_Editor_OU5vhqrVgr](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/6d051f61-bcfb-40ac-84fd-abfcb34f62fe)
-
-und mit **den beiden alternativen Einstellungen** für:  
-* den Equalizer und  
-* die Crossfade-Funktion  
-  
-![Nextion_Editor_UYuOfvSHCY](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/08fb83b9-f4d3-45de-9f53-8bdd616711df)
+![Nextion_Editor_Flp8X3uvVi](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/fe01d80f-8540-4447-a1e4-a184eef8be10)
 
 ## Bedienungselemente / Anzeigen
 ### 1. Seitentitel  
