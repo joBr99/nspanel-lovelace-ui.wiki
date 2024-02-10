@@ -200,7 +200,7 @@ Jetzt ist es möglich eine Position des Tracks (Titels) in 10% Schritten zu erre
 
 # Erstellung der Seitenvariable für die cardMedia
 
-![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/e87fd566-af21-475e-80dd-81e6225e52e9)
+![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/c3e5ffba-70a5-4630-8fe4-1cf09952bdeb)
 
 ## Variablen Beispiele:
 ### Standard Beispielvorlage für AlwaysOnDisplay
