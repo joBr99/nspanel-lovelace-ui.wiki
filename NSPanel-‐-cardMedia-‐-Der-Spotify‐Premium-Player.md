@@ -1,7 +1,4 @@
-
 ![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/511c6f48-ca56-4f19-a5c2-b7997247bdb3)
-
-!!! Diese Seite befindet sich aktuell im Aufbau !!!
 
 **Inhalt:**
 * [Aufbau des Spotify-Premium Players](#aufbau-des-spotify-premium-players)   
