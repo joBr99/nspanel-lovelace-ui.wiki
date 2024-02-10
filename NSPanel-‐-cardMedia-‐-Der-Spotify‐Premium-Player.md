@@ -42,8 +42,13 @@ https://github.com/iobroker-community-adapters/ioBroker.spotify-premium/issues/1
 ## Bedienungselemente / Anzeigen
 ### 1. Seitentitel  
 Der Seitentitel steht auf:   
-* der dem Parameter "heading" aus der Seitenvariable der cardMedia (z.B. Sonos Player), wenn keine Wiedergabe erfolgt oder wenn das Wiedergabegerät über die Sonos-Adapterinstanz (z.B. sonos.0.) im Datenpunkt `sonos.0.root.<DEVICE_IP>.current_type` auf track(0) steht  
-* `sonos.0.root.<DEVICE_IP>.current_station` wenn ein Radiosender gewählt wurde  
+* der dem Parameter "heading" aus der Seitenvariable der cardMedia (z.B. Spotify-Premium), wenn keine Wiedergabe erfolgt. Wenn das Wiedergabegerät über die Spotify-Premium-Adapterinstanz (z.B. spotiy-premium.0.) im ALIAS `.CONTEXT_DESCRIPTION` auf:  
+* Playlist: This Is
+* Playlist:
+* Album:
+* Track:
+* Artist:
+steht, wird dieser Content-Typ visualisiert
 
 ### 2. Navigation zur nächsten Seite  
 * siehe [Navigation](ioBroker-Navigation)  
