@@ -81,7 +81,19 @@ oder
 
 > Weitere Infos:  
 > https://tasmota.github.io/docs/Buzzer/
+  
+  
+#### 1.1.4 Startbildschirm bei disconnect
 
+diese Regel blendet den Startbildschirm (drehender Kreis) ein, wenn das Panel die Verbindung zum ioBroker verloren hat.
+
+```
+Rule4
+  ON CustomSend DO RuleTimer1 90 ENDON
+  ON Rules#Timer=1 DO CustomSend pageType~pageStartup ENDON
+Rule4 1
+```
+ 
 ***
 
 ### 1.2  Multipress Mode
