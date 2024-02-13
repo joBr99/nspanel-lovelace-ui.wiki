@@ -1015,17 +1015,17 @@
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
-			<td rowspan="15">23</td>
-			<td rowspan="15">Thermostat</td>
-			<td rowspan="15">thermostat</td>
+			<td rowspan="16">23</td>
+			<td rowspan="16">Thermostat</td>
+			<td rowspan="16">thermostat</td>
 			<td>ACTUAL</td>
 			<td>X</td>
 			<td>number</td>
 			<td>value.temperature</td>
 			<td>&nbsp;</td>
-			<td colspan="1" rowspan="15">thermometer</td>
-			<td colspan="1" rowspan="15">&nbsp;</td>
-			<td colspan="1" rowspan="15" style="text-align:center">X</td>
+			<td colspan="1" rowspan="16">thermometer</td>
+			<td colspan="1" rowspan="16">&nbsp;</td>
+			<td colspan="1" rowspan="16" style="text-align:center">X</td>
 		</tr>
 		<tr>
 			<td>AUTOMATIC</td>
@@ -1067,6 +1067,13 @@
 			<td>&nbsp;</td>
 			<td>boolean</td>
 			<td>state</td>
+			<td>&nbsp;</td>
+		</tr>
+                <tr>
+			<td>MAINTAIN</td>
+			<td>&nbsp;</td>
+			<td>boolean</td>
+			<td>indicator.maintainance</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
