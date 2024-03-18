@@ -327,7 +327,6 @@ let CardPower: PageType =
 {
     'type': 'cardPower',
     'heading': 'Energiefluss',
-    'useColor': true,
     'items': [
         { id: 'alias.0.NSPanel.cardPower' }
     ]
@@ -340,7 +339,6 @@ let CardPower: PageType =
 {
     'type': 'cardPower',
     'heading': 'Energiefluss',
-    'useColor': true,
     'items': [
         { id: 'alias.0.NSPanel.cardPower', 
           alwaysOnDisplay: true }
@@ -354,7 +352,6 @@ let CardPowerExample: PageType =
 {
     'type': 'cardPower',
     'heading': 'Energiefluss',
-    'useColor': true,
     'items': [
         {  }
     ]
