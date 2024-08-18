@@ -79,7 +79,6 @@ Das PageItem enthält keinen equalizerString --> Die Favoriten werden automatisc
 > {
 >     'type': 'cardMedia',
 >     'heading': 'Sonos',
->     'useColor': true,
 >     'items': [{   
 >                 id: AliasPath + 'Media.PlayerSonos', 
 >                 adapterPlayerInstance: 'sonos.0.',
@@ -104,7 +103,6 @@ Das PageItem enthält keinen equalizerString --> Die Favoriten werden automatisc
 > {
 >     'type': 'cardMedia',
 >     'heading': 'Sonos',
->     'useColor': true,
 >     'items': [{   
 >                 id: AliasPath + 'Media.PlayerSonos', 
 >                 adapterPlayerInstance: 'sonos.0.',
