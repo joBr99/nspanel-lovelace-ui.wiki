@@ -193,7 +193,6 @@ let Sonos: PageType =
 {
     'type': 'cardMedia',
     'heading': 'Sonos Player',
-    'useColor': true,
     'items': [{   
                 id: AliasPath + 'Media.PlayerSonos', 
                 adapterPlayerInstance: 'sonos.0.',
@@ -216,7 +215,6 @@ let Sonos: PageType =
 {
     'type': 'cardMedia',
     'heading': 'Sonos Player',
-    'useColor': true,
     'items': [{   
                 id: AliasPath + 'Media.PlayerSonos', 
                 adapterPlayerInstance: 'sonos.0.',
