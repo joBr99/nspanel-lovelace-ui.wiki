@@ -1,3 +1,21 @@
+# **Index**
+
+ **1.)** [Screensaver 1 Layout (Standard)](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-Config-Screensaver#Screensaver-1-Layout-(Standard))  
+ **2.)** [Screensaver 1 Layout (Alternativ)](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-Config-Screensaver#Screensaver-1-Layout-(Alternativ))  
+ **3.)** [Screensaver 2 Layout (Advanced)](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-Config-Screensaver#Screensaver-2-Layout-(Alternativ))  
+ **4.)** [Screensaver Colors](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-Config-Screensaver#Screensaver-Colors)  
+ **5.)** [Screensaver Icons](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-Config-Screensaver#Screensaver-Icons)  
+ **5.2)** [Relais Status Icons](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-Config-Screensaver#Relais-Status-Icons)  
+ **5.3)** [Erweiterung der Relay/Status Icons (ab v3.9.0)](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-Config-Screensaver#Erweiterung-der-Relay/Status-Icons-(ab-v3.9.0))  
+ **5.4)** [Entity Status Icons (ab v4.0.0)](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-Config-Screensaver#Entity-Status-Icons-(ab-v4.0.0))  
+ **6.)** [Entity Status Icons und WeatherForecast](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-Config-Screensaver#Entity-Status-Icons-und-WeatherForecast)  
+ **7.)** [Screensaver Dimmode](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-Config-Screensaver#Screensaver-Dimmode)  
+ **8.)** [PopupNotify im Screensaver](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-Config-Screensaver#PopupNotify-im-Screensaver)
+
+
+
+
+
 Der überarbeitete Screensaver **ab v3.4.0**  
 
 <img src="https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/ae62f7fc-9c99-4495-a078-28557bd0935d" width="60%" height="60%">  
@@ -74,7 +92,7 @@ siehe https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-ALIAS-Definiti
 
 Die Dargestellten Wetter-Icons (groß und klein) werden im NSPanel TS-Script ermittelt. Daher ist die Installation von Accuweather zwingend erforderlich.  Weitere Hinweise zur Installation des Accuweather Adapters hier: https://github.com/iobroker-community-adapters/ioBroker.accuweather
 
-## Relais-Status Icons
+## Relais Status Icons
 
 ![image](https://user-images.githubusercontent.com/102996011/190625454-181092a5-83ea-4ac7-bff5-10274ec98ad5.png)
 
@@ -143,7 +161,7 @@ Des Weiteren gibt es noch die Variante `ScreensaverEntity` vom Typ _**boolean**_
 Es ist auch möglich `ScreensaverEntity` auf null zu setzen, dann wird nur `ScreensaverEntityValue` ausgewertet. Wenn `ScreensaverEntityOnColor` und `ScreensaverEntityIconOn` definiert sind, werden diese mit visualisiert.
 
 
-## Entity-Status Icons (ab v4.0.0) 
+## Entity Status Icons (ab v4.0.0) 
 
 ### Einfacher Screensaver:  
 ![image](https://user-images.githubusercontent.com/102996011/221557849-6caa1fce-b4a1-432f-b4e1-d862dbccb04e.png)  
@@ -559,7 +577,7 @@ const colorScale10:     RGB = { red: 248, green: 105, blue: 107 };
 
 > **Im Alternativen Layout können nur 3 Entities visualisiert werden. Für die Darstellung  der Luftfeuchte wird die fourthScreensaverEntity verwendet!**
 
-## Entity-Status-Icons und WeatherForecast  
+## Entity Status Icons und WeatherForecast  
   
 Es lässt sich über Datenpunkte in 0_userdata.0. steuern ob:  
 * nur die Entity-Status-Icons visualisiert wird  
