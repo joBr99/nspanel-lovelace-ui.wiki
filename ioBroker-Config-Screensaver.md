@@ -794,4 +794,11 @@ Mögliche Formatierungsoptionen (Link: [siehe auch dayjs](https://day.js.org/doc
 </table>
 
 
+# PopupNotify im Screensaver  
+
+Um eine Meldung auf dm Screensaver zu erzeugen müssen in diesen beiden Datenpunkten ein Text geschrieben werden.  
+`0_userdata.0.NSPanelxxxx.ScreensaverInfo.popupNotifyHeading`  
+`0_userdata.0.NSPanelxxxx.ScreensaverInfo.popupNotifyText`  
+
+Die Meldung kann durch tippen auf das Display bzw. durch schreiben einer Tilde `~` in einen der Datenpunkte wieder gelöscht werden.
 
