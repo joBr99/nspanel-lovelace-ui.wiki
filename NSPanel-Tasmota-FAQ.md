@@ -749,3 +749,30 @@ und dann, wenn durchgelaufen, wieder mit der gemerkten statischen IP einstellen
 
 `ipaddress1 192.168.X.X`
 
+### 3.3 Fehler bei FlashNextion -> TFT Firmware lässt sich mit Tasmota 14.x nicht flashen  
+  
+Fehler beim flashen des Nextion Displays mit Lovelace UI, vornehmlich bei Tasmota Versionen > 14.0.0  
+In seltenen Fällen startet der Flashvorgang nicht mit dem Befehl  
+`FlashNextion http://nspanel.pky.eu/lovelace-ui/github/nspanel-vx.x.x.tft`  
+Der Flashvorgang bleibt auf dem Display bei der Meldung **writing Data** stehen. 
+In der Konsole von Tasmota wird es so oder so ähnlich ausgegeben  
+```
+CMD: FlashNextionAdv0 http://nspanel.pky.eu/lui.tft
+RSL: RESULT = {"FlashNextionAdv":"Done"}
+FLH: host: nspanel.pky.eu, port: 80, get: /lui.tft
+FLH: Send (High Speed) flash start
+FLS: Something has gone wrong flashing display firmware [bytes('85')].
+```
+Richtig wäre es wie hier ( https://www.youtube.com/watch?v=ZPLJk2ZLo_8 ) ab 11:23 min zu sehen, das der Flashvorgang auf dem Display beginnt und in der Tasmota-Konole so ausgegeben wird.  
+Auch kann es sein das auf dem Display die Info ausgegeben wird, `Model does not match` welches dann weiß hinterlegt ist und in der Tasmota - Konsole erscheint wie folgt:  
+```
+CMD: FlashNextion http://nspanel.pky.eu/lui.tft
+RSL: RESULT = {"FlashNextion":"Done"}
+FLH: host: nspanel.pky.eu, port: 80, get: /lui.tft
+FLH: Send (High Speed) flash start
+RSL: RESULT = {"Flashing":{"complete": 0, "time_elapsed": 0}}.
+```
+  
+Die letzten Hinweise haben ergeben, das ein donwgrade auf Tasmota 13.4.0 nötig ist, um die TFT-Firmware zu flashen.  
+
+Danke an bob den 1. für die kurze Zusammenfassung. Der Beitrag wird bei neuen Erkenntnissen durch uns aktualisiert.
