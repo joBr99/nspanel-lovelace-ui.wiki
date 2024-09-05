@@ -820,7 +820,7 @@ Standard
 ![image](https://github.com/user-attachments/assets/73983e4a-7d09-4512-97af-8d359f298b17)  
 Advanced   
   
-Um eine Meldung auf dem Screensaver zu erzeugen müssen in diesen beiden Datenpunkten ein Text geschrieben werden.  
+Um eine Meldung auf dem Screensaver zu erzeugen, müssen in diesen beiden Datenpunkten ein Text geschrieben werden.  
 `0_userdata.0.NSPanelxxxx.ScreensaverInfo.popupNotifyHeading`  
 `0_userdata.0.NSPanelxxxx.ScreensaverInfo.popupNotifyText`  
 
