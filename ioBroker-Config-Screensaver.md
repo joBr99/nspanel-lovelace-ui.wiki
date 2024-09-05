@@ -812,8 +812,14 @@ Mögliche Formatierungsoptionen (Link: [siehe auch dayjs](https://day.js.org/doc
 </table>
 
 
-# PopupNotify im Screensaver  
-
+# PopupNotify im Screensaver 
+  
+![image](https://github.com/user-attachments/assets/7bfe07b1-9c73-4293-810b-584fb01b5063)
+Standard  
+  
+![image](https://github.com/user-attachments/assets/73983e4a-7d09-4512-97af-8d359f298b17)
+Advanced   
+  
 Um eine Meldung auf dem Screensaver zu erzeugen müssen in diesen beiden Datenpunkten ein Text geschrieben werden.  
 `0_userdata.0.NSPanelxxxx.ScreensaverInfo.popupNotifyHeading`  
 `0_userdata.0.NSPanelxxxx.ScreensaverInfo.popupNotifyText`  
