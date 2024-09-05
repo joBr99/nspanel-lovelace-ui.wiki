@@ -814,10 +814,10 @@ Mögliche Formatierungsoptionen (Link: [siehe auch dayjs](https://day.js.org/doc
 
 # PopupNotify im Screensaver 
   
-![image](https://github.com/user-attachments/assets/7bfe07b1-9c73-4293-810b-584fb01b5063)
+![image](https://github.com/user-attachments/assets/16af4284-a0af-4f36-a5ae-27291f3868a8)  
 Standard  
   
-![image](https://github.com/user-attachments/assets/73983e4a-7d09-4512-97af-8d359f298b17)
+![image](https://github.com/user-attachments/assets/73983e4a-7d09-4512-97af-8d359f298b17)  
 Advanced   
   
 Um eine Meldung auf dem Screensaver zu erzeugen müssen in diesen beiden Datenpunkten ein Text geschrieben werden.  
