@@ -275,8 +275,20 @@
         - 28.01.2024 - v4.3.3.39 Fix: ack for read-only state
         - 03.02.2024 - v4.3.3.40 Fix: RGB maxValueColorTemp
         - 05.02.2024 - v4.3.3.40 Fix SqueezeboxRPC-Media-Player and add some Functions
-
-
+        - 06.02.2024 - v4.3.3.41 Fix: activeBrightness -> null
+        - 06.02.2024 - v4.3.3.41 Fix: bHome -> corrected PageId
+        - 07.02.2024 - v4.3.3.42 Minor Fixes
+        - 09.02.2024 - v4.3.3.42 Change pageId with Alias in Communication with HMI
+        - 09.02.2024 - v4.3.3.42 Spotify Media-Player: Dynamic loading of the speaker list, playlist, tracklist, fix repeat, add seek, add elapsed/duration
+        - 10.02.2024 - v4.3.3.42 Spotify Minor Fixes; Add miValue / maxValue to Volume-Slider
+        - 10.02.2024 - v4.3.3.43 Fix: cardGrid2 => 9 Entities for Layout 'us-p' issue #1167
+	- 11.02.2024 - v4.3.3.43 Fix VolumeSlider
+        - 05.05.2024 - v4.3.3.44 Fix MQTT-Port-check
+        - 13.05.2024 - v4.4.0.0  TFT 54 / 4.4.0
+        - 19.05.2024 - v4.4.0.1  TFT 53 / 4.4.0
+        - 13.06.2024 - v4.4.0.2  Calculated energy consumption in relation to dimming mode and relay state (not the energy consumption of the outputs)
+        - 13.06.2024 - v4.4.0.3  Check prefix '.tele.' in config.NSPanelReceiveTopic
+        - 13.09.2024 - v4.4.0.4  New Feature: Hidden Carts
 
         Todo:
-        - XX.XX.XXXX - v5.0.0    Change the bottomScreensaverEntity (rolling) if more than 6 entries are defined	
+        - XX.12.2024 - v5.0.0    ioBroker Adapter
