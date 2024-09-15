@@ -1,17 +1,16 @@
 **ioBroker Changelog (TypeScript)**  
 # v4.3.3.43
+  
+![v43343](https://github.com/user-attachments/assets/9d0a3a13-9e2a-44f3-9967-39ca4c857614)
 
-![v43343](https://github.com/joBr99/nspanel-lovelace-ui/assets/101348966/963a0dfd-7ab8-4880-8206-c3ddca395656)
-
-
+  
 [Forum Link](https://forum.iobroker.net/post/1127919)  
 ****
 
 # v4.3.3.40
 
 ![v43340](https://github.com/joBr99/nspanel-lovelace-ui/assets/101348966/963a0dfd-7ab8-4880-8206-c3ddca395656)
-
-
+  
 [Forum Link](https://forum.iobroker.net/post/1124745)  
 ****
 
