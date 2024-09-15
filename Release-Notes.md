@@ -282,7 +282,7 @@
         - 09.02.2024 - v4.3.3.42 Spotify Media-Player: Dynamic loading of the speaker list, playlist, tracklist, fix repeat, add seek, add elapsed/duration
         - 10.02.2024 - v4.3.3.42 Spotify Minor Fixes; Add miValue / maxValue to Volume-Slider
         - 10.02.2024 - v4.3.3.43 Fix: cardGrid2 => 9 Entities for Layout 'us-p' issue #1167
-	- 11.02.2024 - v4.3.3.43 Fix VolumeSlider
+        - 11.02.2024 - v4.3.3.43 Fix VolumeSlider
         - 05.05.2024 - v4.3.3.44 Fix MQTT-Port-check
         - 13.05.2024 - v4.4.0.0  TFT 54 / 4.4.0
         - 19.05.2024 - v4.4.0.1  TFT 53 / 4.4.0
