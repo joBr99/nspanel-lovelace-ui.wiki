@@ -1,4 +1,16 @@
 **ioBroker Changelog (TypeScript)**  
+# v4.4.0.4  
+  
+  
+
+[Forum Link](https://forum.iobroker.net/post/1201018)
+****  
+
+# v4.4.0
+
+Wechsel auf TFT 4.4.0 und Tasmota 14.0.0  
+****  
+
 # v4.3.3.43
   
 ![v43343](https://github.com/user-attachments/assets/9d0a3a13-9e2a-44f3-9967-39ca4c857614)
