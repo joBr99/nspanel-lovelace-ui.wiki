@@ -289,6 +289,7 @@
         - 13.06.2024 - v4.4.0.2  Calculated energy consumption in relation to dimming mode and relay state (not the energy consumption of the outputs)
         - 13.06.2024 - v4.4.0.3  Check prefix '.tele.' in config.NSPanelReceiveTopic
         - 13.09.2024 - v4.4.0.4  New Feature: Hidden Carts
+        - 18.09.2024 - v4.4.0.5  Remove day.JS
 
         Todo:
         - XX.12.2024 - v5.0.0    ioBroker Adapter
