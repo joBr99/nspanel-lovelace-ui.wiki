@@ -43,7 +43,7 @@ Zur Visualisierung des Media-Player‘s sollte der Alexa2-Adapter installiert se
 ## **2.) Panel mit Tasmota flashen**
   
 > [!IMPORTANT]  
-> Es gibt aktuell Probleme mit der Tasmota-Version 14.X.X beim Flashen. Daher bitte vor dem Flashen des Displays (TFT) auf die Tasmota-Version 13.4.0 downgraden. Ansonsten kann es zu Fehlern beim FlashNExtion kommen!
+> Es gibt aktuell Probleme mit der Tasmota-Version 14.X.X beim Flashen. Daher bitte vor dem Flashen des Displays (TFT) auf die Tasmota-Version 13.4.0 downgraden. Ansonsten kann es zu Fehlern beim FlashNextion kommen!
 > wir werden mit der nächsten Tasmota-Version einen Test vornehmen und im positiven Verlauf diesen Hinweis wieder entfernen.  
 
 **Sollte das NSPanel bereits vor der Bereitstellung der Tasmota v13.0.X initial geflashed worden sein, kann es zu Partitionierungs-Problemen mit einer Version >= 13.0.X kommen. In diesem Fall muss das Partitionsschema geändert werden. Ein neues NSPanel kann mit der neuesten Tasmota-Version geflashed werden.
@@ -106,7 +106,11 @@ f) Speichern klicken und Einstellungen verlassen
 ***
 
 ## **5.) TFT-Firmware flashen**
-  
+
+> [!IMPORTANT]  
+> Es gibt aktuell Probleme mit der Tasmota-Version 14.X.X beim Flashen. Daher bitte vor dem Flashen des Displays (TFT) auf die Tasmota-Version 13.4.0 downgraden. Ansonsten kann es zu Fehlern beim FlashNextion kommen!
+> wir werden mit der nächsten Tasmota-Version einen Test vornehmen und im positiven Verlauf diesen Hinweis wieder entfernen. 
+
 > **Achtung !!!  
 >Zum Flashen ist es wichtig, dass Ihr die aktuelle TFT-Firmware-Version nutzt, sonst kann es zu ungewollten Fehlern kommen und ggf. müsst Ihr den Flashvorgang dann wiederholen. Ihr findet die aktuelle Version immer im aktuellen [NsPanelTS.ts-Skript](https://github.com/joBr99/nspanel-lovelace-ui/blob/main/ioBroker/NsPanelTs.ts) am Ende des ioBroker TypeScript Header:**  
   
