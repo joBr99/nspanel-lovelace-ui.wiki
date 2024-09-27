@@ -14,8 +14,8 @@ Anleitung zur Einrichtung eines Sonoff NSPanel mit Lovelace UI unter ioBroker
  **4.)** [MQTT (Tasmota) Config](https://github.com/joBr99/nspanel-lovelace-ui/wiki/iobroker---Basisinstallation#4-mqtt-tasmota-config)  
  **5.)** [TFT-Firmware flashen](https://github.com/joBr99/nspanel-lovelace-ui/wiki/iobroker---Basisinstallation#5-tft-firmware-flashen)  
  **6.)** [MQTT (ioBroker) Config](https://github.com/joBr99/nspanel-lovelace-ui/wiki/iobroker---Basisinstallation#6-mqtt-iobroker-config)
- - 6a) [Variante **ohne** externen Mosquitto MQTT-Broker --> mit MQTT Broker/Client Adapter](https://github.com/joBr99/nspanel-lovelace-ui/wiki/iobroker---Basisinstallation#6a-variante-ohne-externen-mosquitto-mqtt-broker)  
- - 6b) [Variante **mit** externen Mosquitto MQTT-Broker --> mit MQTT-Client Adapter](https://github.com/joBr99/nspanel-lovelace-ui/wiki/iobroker---Basisinstallation#6b-variante-mit-externen-mosquitto-mqtt-broker)  
+ - 6a) [Standard-Variante mit MQTT Broker/Client Adapter](https://github.com/joBr99/nspanel-lovelace-ui/wiki/iobroker---Basisinstallation#6a-variante-ohne-externen-mosquitto-mqtt-broker)  
+ - 6b) [Abweichende Variante **mit** extern betriebenem Mosquitto MQTT-Broker --> mit MQTT-Client Adapter](https://github.com/joBr99/nspanel-lovelace-ui/wiki/iobroker---Basisinstallation#6b-variante-mit-externen-mosquitto-mqtt-broker)  
 
  **7.)** [CustomSend anlegen](https://github.com/joBr99/nspanel-lovelace-ui/wiki/iobroker---Basisinstallation#7-customsend-anlegen)  
  **8.)** [Einstellungen in JS-Adapter Instanz](https://github.com/joBr99/nspanel-lovelace-ui/wiki/iobroker---Basisinstallation#8--einstellungen-in-js-adapter-instanz)  
@@ -132,7 +132,7 @@ eingeben, mit Enter bestätigen. Das Panel installiert jetzt die TFT-Firmware (K
 
 ## **6.) MQTT (ioBroker) Config**
 
-### 6a) Variante **ohne** externen Mosquitto MQTT-Broker
+### 6a) Standard-Variante mit MQTT Broker/Client Adapter
 ![image](https://github.com/user-attachments/assets/387f9866-924e-4294-b7ac-cf95360c1fd7)
 
 
@@ -163,7 +163,7 @@ b) Eigene States beim Verbinden publizieren (angehakt)
 ______
 
 
-### 6b) Variante **mit** externen Mosquitto MQTT-Broker
+### 6b) Abweichende Variante **mit** extern betriebenem Mosquitto MQTT-Broker --> mit MQTT-Client Adapter
 ![image](https://github.com/user-attachments/assets/56cc88ce-d506-4c46-a245-042692a45cf2)
 
 
