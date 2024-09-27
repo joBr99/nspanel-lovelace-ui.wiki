@@ -157,9 +157,13 @@ b) Eigene States beim Verbinden publizieren (angehakt)
 > Der haken bei "**Nur bei Änderungen publizieren**" darf nicht aktiv sein, da es sonst zu Problemen in der Navigation kommen kann!  
 > Es wird oft das Sternchen * hinter der Zahl vergessen  mqtt.0.*
 
-****
+______
+
 
 ### 6b) Variante **mit** externen Mosquitto MQTT-Broker
+
+> [!NOTE]
+> Nur befolgen, wenn ein externer MQTT-Broker existiert!.
 
 wird demnächst beschrieben...
 
