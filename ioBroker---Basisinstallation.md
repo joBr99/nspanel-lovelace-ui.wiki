@@ -14,7 +14,7 @@ Anleitung zur Einrichtung eines Sonoff NSPanel mit Lovelace UI unter ioBroker
  **4.)** [MQTT (Tasmota) Config](https://github.com/joBr99/nspanel-lovelace-ui/wiki/iobroker---Basisinstallation#4-mqtt-tasmota-config)  
  **5.)** [TFT-Firmware flashen](https://github.com/joBr99/nspanel-lovelace-ui/wiki/iobroker---Basisinstallation#5-tft-firmware-flashen)  
  **6.)** [MQTT (ioBroker) Config](https://github.com/joBr99/nspanel-lovelace-ui/wiki/iobroker---Basisinstallation#6-mqtt-iobroker-config)
- - 6a) [Variante **ohne** externen Mosquitto MQTT-Broker](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker---Basisinstallation#a-ohne-externen-mosquitto-mqtt-broker)  
+ - 6a) [Variante **ohne** externen Mosquitto MQTT-Broker](https://github.com/joBr99/nspanel-lovelace-ui/wiki/iobroker---Basisinstallation#6a-variante-ohne-externen-mosquitto-mqtt-broker)  
  - 6b) [Variante **mit** externen Mosquitto MQTT-Broker]()  
 
  **7.)** [CustomSend anlegen](https://github.com/joBr99/nspanel-lovelace-ui/wiki/iobroker---Basisinstallation#7-customsend-anlegen)  
