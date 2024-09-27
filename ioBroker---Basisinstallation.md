@@ -163,12 +163,11 @@ ______
 ### 6b) Variante **mit** externen Mosquitto MQTT-Broker
 
 > [!NOTE]
-> Nur befolgen, wenn ein externer MQTT-Broker existiert!.
+> Nur befolgen, wenn ein externer MQTT-Broker existiert!
 
-wird demnächst beschrieben...
+wird demnächst für dem **MQTT-Client** Adapter beschrieben...
 
 Kurzanleitung mit dem MQTT-Client Adapter unter:
-
 https://forum.iobroker.net/post/1204391
 
 ***
