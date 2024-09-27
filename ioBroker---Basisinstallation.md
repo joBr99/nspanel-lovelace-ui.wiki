@@ -168,7 +168,7 @@ ______
 
 
 > [!NOTE]
-> Nur befolgen, wenn ein externer MQTT-Broker existiert!
+> Nur befolgen, wenn ein **externer MQTT-Broker** "außerhalb der ioBroker-Umgebung" betriebsbereit installiert wurde!
 
 wird demnächst für dem **MQTT-Client** Adapter beschrieben...
 
