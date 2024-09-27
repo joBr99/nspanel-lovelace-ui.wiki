@@ -133,6 +133,8 @@ eingeben, mit Enter bestätigen. Das Panel installiert jetzt die TFT-Firmware (K
 ## **6.) MQTT (ioBroker) Config**
 
 ### 6a) Variante **ohne** externen Mosquitto MQTT-Broker
+![image](https://github.com/user-attachments/assets/4305e702-d014-403d-8609-dc65a332635d)
+
 Wenn du bereits eine Instanz des MQTT-Adapters (z.B. mqtt.0.) nutzt, dann bitte den Port der MQTT-Adapter-Instanz auch im Tasmota-MQTT verwenden. Bitte auch hier den Hinweis aus Punkt 4b beachten und ggf. einen anderen Port für die Kommunikation eintragen.  
 Ansonsten wählst du im ioBroker-Menü unter „Adapter“ den mqtt-Adapter aus und erstellst wie gewohnt eine Instanz des Adapters. Du kannst dir natürlich auch eine zusätzliche Instanz (z.B. mqtt.1. oder mqtt.2. etc.) erstellen.  
 
@@ -161,6 +163,7 @@ ______
 
 
 ### 6b) Variante **mit** externen Mosquitto MQTT-Broker
+![image](https://github.com/user-attachments/assets/4eb2fe8c-d83c-44ce-bddd-286ad0938a82)
 
 > [!NOTE]
 > Nur befolgen, wenn ein externer MQTT-Broker existiert!
