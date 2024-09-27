@@ -164,7 +164,8 @@ ______
 
 
 ### 6b) Variante **mit** externen Mosquitto MQTT-Broker
-![image](https://github.com/user-attachments/assets/4eb2fe8c-d83c-44ce-bddd-286ad0938a82)
+![image](https://github.com/user-attachments/assets/56cc88ce-d506-4c46-a245-042692a45cf2)
+
 
 > [!NOTE]
 > Nur befolgen, wenn ein externer MQTT-Broker existiert!
