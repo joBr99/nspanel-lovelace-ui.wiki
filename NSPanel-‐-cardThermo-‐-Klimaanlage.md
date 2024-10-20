@@ -110,7 +110,7 @@ Optionaler Setpoint
 
 ## Separates Script zum Steuern spezieller Datenpunkte
 
-Beispiel Blockly:
+Beispiel Blockly:  
 ![image](https://github.com/user-attachments/assets/765c3c5f-e5e3-467c-844d-1da3dcb94bf3)  
 
 Beispiel JS:
