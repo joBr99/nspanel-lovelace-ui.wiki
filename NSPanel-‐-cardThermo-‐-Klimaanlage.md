@@ -120,20 +120,17 @@ Beispiel JS:
 on({ id: [].concat(['0_userdata.0.Test.Klimaanlage.Mode']), change: 'ne' }, async (obj) => {
   switch ((obj.state ? obj.state.val : '')) {
   	case 0:
-    // mache etwas wenn das 1. Icon gedrückt wurde
-    // setze z.B. Datenpunkt XY auf true oder schreibe eine abweichende Zahl in einen Datenpunkt...
+            // mache etwas wenn das 1. Icon gedrückt wurde
+            // setze z.B. Datenpunkt XY auf true oder schreibe eine abweichende Zahl in einen Datenpunkt...
   		break;
   	case 1:
-    // mache etwas wenn das 2. Icon gedrückt wurde
-
+            // mache etwas wenn das 2. Icon gedrückt wurde
   		break;
   	case 2:
-    // mache etwas wenn das 3. Icon gedrückt wurde
-
+            // mache etwas wenn das 3. Icon gedrückt wurde
   		break;
   	case 3:
-    // usw.
-
+            // usw.
   		break;
   }
 });
