@@ -47,7 +47,7 @@ Auch wenn der Adapter keinen Mode-Datenpunkt bereitstellt, so kann ein manuell a
 >
 > Icons können entsprechend verschoben und nicht vorhandene Funktionen entfernt werden. Eine Umbenennung von z.B. **COOL** in **COLD **wird keine Funktionaltät für das Icon haben.
 
-Beispiel: 
+### Beispiel: 
 
 ![image](https://github.com/user-attachments/assets/e7f6e28b-e947-498d-989f-8d21046f8e56)  
 
