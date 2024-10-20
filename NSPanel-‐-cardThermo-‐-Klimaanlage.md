@@ -26,7 +26,20 @@ Diese Dokumentation der Klimaanlage bezieht sich auf den vollen Funktionsumfang 
 Die "numerischen" Datenpunkte für das Popup können über das "+" Symbol im Gerätemanager über den Datenpunkten erzeugt werden
 ![image](https://github.com/user-attachments/assets/e47d9e35-ddae-47cf-bf62-5c3592e66780)
 
-Außerdem kann bei Bedarf eine weitere Setpoint-Temperatur definiert werden. Hierzu ist dann ebenfalls ein optionaler Datenpunkt mit dem "+" Symbol anzulegen. Dieser muss als **ACTUAL2** benannt werden
+Außerdem kann bei Bedarf eine weitere Setpoint-Temperatur definiert werden. Hierzu ist dann ebenfalls ein optionaler Datenpunkt mit dem "+" Symbol anzulegen. Dieser muss als **ACTUAL2** benannt werden.
+
+## Funktionalität der Icon-Leiste  
+
+![image](https://github.com/user-attachments/assets/4c1216d0-e31a-45e4-a640-61d33989a5c7)
+
+Im Gerätemanager wird im Alias der Datenpunkt "MODE" über das Stift-Symbol definiert. 
+
+![image](https://github.com/user-attachments/assets/ca924b1b-5882-4b31-8d71-a0845dd0de3a)
+
+Sollte der Adapter des Klimagerätes über einen "Mode"-Datenpunkt verfügen, so kann dieser hier mit den verfügbaren Funktionen synchronisiert werden.
+
+![image](https://github.com/user-attachments/assets/77eccb8c-4499-4e40-9d12-0b2db6f70cf2)
+
 
 ## Die cardThermo Definition im NSPanel-Script
 
