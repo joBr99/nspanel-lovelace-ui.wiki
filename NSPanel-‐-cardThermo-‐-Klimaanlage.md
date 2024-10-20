@@ -60,17 +60,23 @@ let Test_Klimaanlage: PageType =
 
 type: muss 'cardThermo' sein
 heading: frei definierbare Überschrift
-items   
+items
+
+Standard-Items:   
 * id: der im Gerätemenager erstellt Alias vom Channel-Typ "Klimaanlage"
 * minValue: die minimal zu schaltende Soll-Temperatur der Klimatisierung (multipliziert mit 10 --> 5°C = 50)
 * maxValue: die maximal zu schaltende Soll-Temperatur der Klimatisierung (multipliziert mit 10 --> 25°C = 250)
 * stepValue: die Schrittfolge in der die Soll-Temperatur gesteuert wird (multipliziert mit 10 --> 0,5°C = 5)
 * iconArray: (optional) in diesem Array können abweichende Icons definiert werden
   ![image](https://github.com/user-attachments/assets/761cc8a4-f6cc-441f-9f40-7677e7017062)
+
+Popup:
 * popupThermoMode1: (optional) falls verwendet, werden unter der Solltemperatur 3 Punkte visualisiert über die ein Popup aufgeschaltet wird. Innerhalb dieses Arrays werden die möglichen Zustände definiert. 
 * popupThermoMode3: (optional) falls verwendet, werden unter der Solltemperatur 3 Punkte visualisiert über die ein Popup aufgeschaltet wird. Innerhalb dieses Arrays werden die möglichen Zustände definiert. 
 * popupThermoMode3: (optional) falls verwendet, werden unter der Solltemperatur 3 Punkte visualisiert über die ein Popup aufgeschaltet wird. Innerhalb dieses Arrays werden die möglichen Zustände definiert. 
 * popUpThermoName: Überschriften der 3 möglichen Zeilen im Popup der cardThermo
 * icon: Das icon, welches im Popup erscheint
 * setThermoAlias: Die "numerischen" Datenpunkte, welche im Alias optional definiert wurden 
+
+Optionaler Setpoint
 * setThermoDestTemp2: (optional) falls definiert, werden 2 Soll-Temperaturen visualisiert
