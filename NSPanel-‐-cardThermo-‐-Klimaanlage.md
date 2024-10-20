@@ -75,6 +75,8 @@ Standard-Items:
   ![image](https://github.com/user-attachments/assets/761cc8a4-f6cc-441f-9f40-7677e7017062)
 
 Popup:
+![image](https://github.com/user-attachments/assets/361bd3c0-e539-44ca-9bca-4eb4649d7c65)
+
 * popupThermoMode1: (optional) falls verwendet, werden unter der Solltemperatur 3 Punkte visualisiert über die ein Popup aufgeschaltet wird. Innerhalb dieses Arrays werden die möglichen Zustände definiert. 
 * popupThermoMode2: (optional) falls verwendet, werden unter der Solltemperatur 3 Punkte visualisiert über die ein Popup aufgeschaltet wird. Innerhalb dieses Arrays werden die möglichen Zustände definiert. 
 * popupThermoMode3: (optional) falls verwendet, werden unter der Solltemperatur 3 Punkte visualisiert über die ein Popup aufgeschaltet wird. Innerhalb dieses Arrays werden die möglichen Zustände definiert. 
