@@ -43,6 +43,8 @@ Sollte der Adapter des Klimagerätes über einen "Mode"-Datenpunkt verfügen, so
 Auch wenn der Adapter keinen Mode-Datenpunkt bereitstellt, so kann ein manuell angelegter Datenpunkt unter 0_userdata.0... genutzt werden und mit einem separaten Blockly/Javascript entsprechende Datenpunkte des Adapters steuern.
 
 
+
+
 ## Die cardThermo Definition im NSPanel-Script
 
 **Minimale Definition**
