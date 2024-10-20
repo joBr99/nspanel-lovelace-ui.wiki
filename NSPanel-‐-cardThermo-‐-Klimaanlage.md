@@ -16,7 +16,9 @@ Diese Dokumentation der Klimaanlage bezieht sich auf den vollen Funktionsumfang 
 * ACTUAL ist die aktuelle IST-Raumtemperatur und kann auf den internen Temperatur-Sensor-Datenpunkt des NSPanels, oder auf einen externen Temperatur-Sensor Datenpunkt zeigen.  
   ![image](https://github.com/user-attachments/assets/d127f8a0-2142-470b-a00f-715ccd895845)
 
-* SET ist die SOLL-Temperatur
+* SET ist die SOLL-Temperatur  
+  ![image](https://github.com/user-attachments/assets/2a5c6b45-fe54-4c19-be6e-9f3e3c532a62)
+
 * ACTUAL2 (Definition weiter unten beschrieben) ist ein optionaler 2. Setpoint 
 
 Die "numerischen" Datenpunkte für das Popup können über das "+" Symbol im Gerätemanager über den Datenpunkten erzeugt werden
