@@ -19,7 +19,9 @@ Diese Dokumentation der Klimaanlage bezieht sich auf den vollen Funktionsumfang 
 * SET ist die SOLL-Temperatur  
   ![image](https://github.com/user-attachments/assets/2a5c6b45-fe54-4c19-be6e-9f3e3c532a62)
 
-* ACTUAL2 (Definition weiter unten beschrieben) ist ein optionaler 2. Setpoint 
+* ACTUAL2 (Definition weiter unten beschrieben) ist ein optionaler 2. Setpoint  
+  ![image](https://github.com/user-attachments/assets/04c8b379-44cd-423a-b632-ea0ce87507b8)
+  Wenn ACTUAL2 in der Variable definiert wurde, dann wird der 2. Setpoint ebenfalls in der cardThermo angezeigt
 
 Die "numerischen" Datenpunkte für das Popup können über das "+" Symbol im Gerätemanager über den Datenpunkten erzeugt werden
 ![image](https://github.com/user-attachments/assets/e47d9e35-ddae-47cf-bf62-5c3592e66780)
