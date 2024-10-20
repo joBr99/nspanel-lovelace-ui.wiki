@@ -14,13 +14,13 @@ Diese Dokumentation der Klimaanlage bezieht sich auf den vollen Funktionsumfang 
 ![image](https://github.com/user-attachments/assets/0fea258e-de90-456b-a9c9-1e0c87f738ef)
 
 * ACTUAL ist die aktuelle IST-Raumtemperatur und kann auf den internen Temperatur-Sensor-Datenpunkt des NSPanels, oder auf einen externen Temperatur-Sensor Datenpunkt zeigen.  
-  ![image](https://github.com/user-attachments/assets/d127f8a0-2142-470b-a00f-715ccd895845)
+  ![image](https://github.com/user-attachments/assets/d127f8a0-2142-470b-a00f-715ccd895845)  
 
 * SET ist die SOLL-Temperatur  
-  ![image](https://github.com/user-attachments/assets/2a5c6b45-fe54-4c19-be6e-9f3e3c532a62)
+  ![image](https://github.com/user-attachments/assets/2a5c6b45-fe54-4c19-be6e-9f3e3c532a62)  
 
 * ACTUAL2 (Definition weiter unten beschrieben) ist ein optionaler 2. Setpoint  
-  ![image](https://github.com/user-attachments/assets/04c8b379-44cd-423a-b632-ea0ce87507b8)
+  ![image](https://github.com/user-attachments/assets/04c8b379-44cd-423a-b632-ea0ce87507b8)  
   Wenn ACTUAL2 in der Variable definiert wurde, dann wird der 2. Setpoint ebenfalls in der cardThermo angezeigt
 
 Die "numerischen" Datenpunkte für das Popup können über das "+" Symbol im Gerätemanager über den Datenpunkten erzeugt werden
