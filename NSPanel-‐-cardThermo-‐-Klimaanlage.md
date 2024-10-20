@@ -13,6 +13,11 @@ Diese Dokumentation der Klimaanlage bezieht sich auf den vollen Funktionsumfang 
 ## Alias vom Channel Typ "Klimaanlage"
 ![image](https://github.com/user-attachments/assets/0fea258e-de90-456b-a9c9-1e0c87f738ef)
 
+Die "numerischen" Datenpunkte für das Popup können über das "+" Symbol im Gerätemanager über den Datenpunkten erzeugt werden
+![image](https://github.com/user-attachments/assets/e47d9e35-ddae-47cf-bf62-5c3592e66780)
+
+Außerdem kann bei Bedarf eine weitere Setpoint-Temperatur definiert werden. Hierzu ist dann ebenfalls ein optionaler Datenpunkt mit dem "+" Symbol anzulegen. Dieser muss als **ACTUAL2** benannt werden
+
 ## Die cardThermo Definition im NSPanel-Script
 
 **Minimale Definition**
