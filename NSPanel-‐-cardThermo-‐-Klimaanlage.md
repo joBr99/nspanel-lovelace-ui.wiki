@@ -15,6 +15,22 @@ Diese Dokumentation der Klimaanlage bezieht sich auf den vollen Funktionsumfang 
 
 ## Die cardThermo Definition im NSPanel-Script
 
+**Minimale Definition**
+```typescript
+let Test_Klimaanlage: PageType =
+{
+    'type': 'cardThermo',
+    'heading': 'Test Klimaanlage',
+    'items': [{   
+                id: 'alias.0.NSPanel_1.TestKlimaanlage', 
+                minValue: 50, 
+                maxValue: 250,
+                stepValue: 5,
+             }]
+};
+```
+
+**Maximale Definition**
 ```typescript
 let Test_Klimaanlage: PageType =
 {
