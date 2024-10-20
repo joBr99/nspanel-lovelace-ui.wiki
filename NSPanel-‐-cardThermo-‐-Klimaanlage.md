@@ -13,7 +13,9 @@ Diese Dokumentation der Klimaanlage bezieht sich auf den vollen Funktionsumfang 
 ## Alias vom Channel Typ "Klimaanlage"
 ![image](https://github.com/user-attachments/assets/0fea258e-de90-456b-a9c9-1e0c87f738ef)
 
-* ACTUAL ist die aktuelle IST-Raumtemperatur und kann auf den internen Temperatur-Sensor-Datenpunkt des NSPanels, oder auf einen externen Temperatur-Sensor Datenpunkt zeigen.
+* ACTUAL ist die aktuelle IST-Raumtemperatur und kann auf den internen Temperatur-Sensor-Datenpunkt des NSPanels, oder auf einen externen Temperatur-Sensor Datenpunkt zeigen.  
+  ![image](https://github.com/user-attachments/assets/d127f8a0-2142-470b-a00f-715ccd895845)
+
 * SET ist die SOLL-Temperatur
 * ACTUAL2 (Definition weiter unten beschrieben) ist ein optionaler 2. Setpoint 
 
@@ -74,7 +76,7 @@ Standard-Items:
 * iconArray: (optional) in diesem Array können abweichende Icons definiert werden
   ![image](https://github.com/user-attachments/assets/761cc8a4-f6cc-441f-9f40-7677e7017062)
 
-Popup:
+Popup:  
 ![image](https://github.com/user-attachments/assets/361bd3c0-e539-44ca-9bca-4eb4649d7c65)
 
 * popupThermoMode1: (optional) falls verwendet, werden unter der Solltemperatur 3 Punkte visualisiert über die ein Popup aufgeschaltet wird. Innerhalb dieses Arrays werden die möglichen Zustände definiert. 
