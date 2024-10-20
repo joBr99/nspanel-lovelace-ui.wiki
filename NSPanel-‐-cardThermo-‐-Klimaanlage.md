@@ -4,6 +4,9 @@ Die Dokumentation erfolgt auf Basis von Test-Datenpunkten unter 0_userdata.0...
 
 ![Nextion_Editor_y0GuTvMgd0](https://github.com/user-attachments/assets/32cb3891-1d9b-43a6-b88f-37194149a4bc)
 
+## Test-Datenpunkte unter 0_userdata.0...
+
+![image](https://github.com/user-attachments/assets/f42cdc70-5d5d-4d4a-b7f3-2065fd52cd61)
 
 ## Alias vom Channel Typ "Klimaanlage"
 ![image](https://github.com/user-attachments/assets/0fea258e-de90-456b-a9c9-1e0c87f738ef)
