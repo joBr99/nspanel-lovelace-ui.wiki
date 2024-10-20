@@ -51,8 +51,10 @@ Beispiel:
 
 ![image](https://github.com/user-attachments/assets/e7f6e28b-e947-498d-989f-8d21046f8e56)
 
+wäre somit:
+![image](https://github.com/user-attachments/assets/21392765-54f9-40b9-b8da-e6bf62ce0817)
 
-
+Der Datenpunkt erhält den numerischen Wert der Aufzählung, Daher ist der korrekte Name wie **COLD** nicht relevant. Das Script benötigt jedoch den Namen **COOL** zur Darstellung des Icons. 
 
 
 ## Die cardThermo Definition im NSPanel-Script
