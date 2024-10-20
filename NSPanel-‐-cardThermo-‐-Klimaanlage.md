@@ -23,8 +23,9 @@ Diese Dokumentation der Klimaanlage bezieht sich auf den vollen Funktionsumfang 
   ![image](https://github.com/user-attachments/assets/04c8b379-44cd-423a-b632-ea0ce87507b8)  
   Wenn ACTUAL2 in der Variable definiert wurde, dann wird der 2. Setpoint ebenfalls in der cardThermo angezeigt
 
-Die "numerischen" Datenpunkte für das Popup können über das "+" Symbol im Gerätemanager über den Datenpunkten erzeugt werden
+Die "numerischen" Datenpunkte für das Popup können über das "+" Symbol im Gerätemanager erzeugt werden:  
 ![image](https://github.com/user-attachments/assets/e47d9e35-ddae-47cf-bf62-5c3592e66780)
+Beim Klick auf einen Wert wird der Wert des Array,s 0, 1, 2, 3, 4, etc. an den Datenpunkt übergeben
 
 Außerdem kann bei Bedarf eine weitere Setpoint-Temperatur definiert werden. Hierzu ist dann ebenfalls ein optionaler Datenpunkt mit dem "+" Symbol anzulegen. Dieser muss als **ACTUAL2** benannt werden.
 
