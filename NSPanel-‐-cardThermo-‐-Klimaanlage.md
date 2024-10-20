@@ -136,7 +136,7 @@ on({ id: [].concat(['0_userdata.0.Test.Klimaanlage.Mode']), change: 'ne' }, asyn
   switch ((obj.state ? obj.state.val : '')) {
   	case 0:
             // mache etwas wenn das 1. Icon gedrückt wurde
-            // setze z.B. Datenpunkt XY auf true oder schreibe eine abweichende Zahl in einen Datenpunkt...
+            // setze z.B. DatenpunktXY auf true oder schreibe eine abweichende Zahl oder ein "cold" in einen Datenpunkt...
   		break;
   	case 1:
             // mache etwas wenn das 2. Icon gedrückt wurde
