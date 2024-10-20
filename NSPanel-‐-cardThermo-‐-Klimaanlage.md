@@ -40,6 +40,8 @@ Sollte der Adapter des Klimagerätes über einen "Mode"-Datenpunkt verfügen, so
 
 ![image](https://github.com/user-attachments/assets/77eccb8c-4499-4e40-9d12-0b2db6f70cf2)
 
+Auch wenn der Adapter keinen Mode-Datenpunkt bereitstellt, so kann ein manuell angelegter Datenpunkt unter 0_userdata.0... genutzt werden und mit einem separaten Blockly/Javascript entsprechende Datenpunkte des Adapters steuern.
+
 
 ## Die cardThermo Definition im NSPanel-Script
 
@@ -105,3 +107,7 @@ Popup:
 
 Optionaler Setpoint
 * setThermoDestTemp2: (optional) falls definiert, werden 2 Soll-Temperaturen visualisiert
+
+## Separates Script zum Steuern spezieller Datenpunkte
+
+... hier geht es weiter ...
