@@ -111,7 +111,7 @@ f) Speichern klicken und Einstellungen verlassen
 ## **5.) TFT-Firmware flashen**
 
 > [!IMPORTANT]  
-> Es gibt aktuell Probleme mit der Tasmota-Version 14.X.X beim Flashen. Daher bitte vor dem Flashen des Displays (TFT) auf die Tasmota-Version 13.4.0 downgraden. Ansonsten kann es zu Fehlern beim FlashNextion kommen!
+> Es gab Probleme mit der Tasmota-Version < 14.2.X beim Flashen. Daher bitte vor dem Flashen des Displays (TFT) auf die Tasmota-Version >= 14.3.0 upgraden. Ansonsten kann es zu Fehlern beim FlashNextion kommen!
 > wir werden mit der nächsten Tasmota-Version einen Test vornehmen und im positiven Verlauf diesen Hinweis wieder entfernen. 
 
 > **Achtung !!!**  
