@@ -111,8 +111,7 @@ f) Speichern klicken und Einstellungen verlassen
 ## **5.) TFT-Firmware flashen**
 
 > [!IMPORTANT]  
-> Es gab Probleme mit der Tasmota-Version < 14.2.X beim Flashen. Daher bitte vor dem Flashen des Displays (TFT) auf die Tasmota-Version >= 14.3.0 upgraden. Ansonsten kann es zu Fehlern beim FlashNextion kommen!
-> wir werden mit der nächsten Tasmota-Version einen Test vornehmen und im positiven Verlauf diesen Hinweis wieder entfernen. 
+> Es gab Probleme mit der Tasmota-Version 14.2.X beim Flashen. Daher bitte vor dem Flashen des Displays (TFT) auf die Tasmota-Version >= 14.3.0 upgraden. Ansonsten kann es zu Fehlern beim FlashNextion kommen!
 
 > **Achtung !!!**  
 >Zum Flashen ist es wichtig, dass Ihr die aktuelle TFT-Firmware-Version nutzt, sonst kann es zu ungewollten Fehlern kommen und ggf. müsst Ihr den Flashvorgang dann wiederholen. Ihr findet die aktuelle Version immer im aktuellen [NsPanelTS.ts-Skript](https://github.com/joBr99/nspanel-lovelace-ui/blob/main/ioBroker/NsPanelTs.ts) am Ende des ioBroker TypeScript Header:**  
