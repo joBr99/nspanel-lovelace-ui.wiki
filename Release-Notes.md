@@ -290,6 +290,17 @@
         - 13.06.2024 - v4.4.0.3  Check prefix '.tele.' in config.NSPanelReceiveTopic
         - 13.09.2024 - v4.4.0.4  New Feature: Hidden Carts
         - 18.09.2024 - v4.4.0.5  Remove day.JS
+        - 19.09.2024 - v4.4.0.6  Check Ports with mqtt.X and mqtt-client.X
+        - 27.09.2024 - v4.4.0.6  Fix: Using MQTT adapter or MQTT-CLIENT adapter / Minor Fix by wolwin
+        - 09.10.2024 - v4.4.0.7  Fix: first start and initialisation with new NSPanel device - Fix by wolwin
+        - 25.10.2024 - v4.4.0.8  Fix: InitDimmode => timeDimMode Day / timeDimMode Night
+        - 25.10.2024 - v4.4.0.8  Add Always On Display (AOD) to cardTHermo
+        - 25.10.2024 - v4.4.0.8  Add Hide Buttons at Power Off to cardThermo (Climate Alias Channel)
+        - 26.10.2024 - v4.4.0.8  Add Custom Icon Object to cartdThermo (Climate Alias Channel
+        - 31.10.2024 - v4.4.0.9  Fix: del 'HandleMessage()' in Trigger 'activeDimmodeBrightness'
+        - 22.11.2024 - v4.4.0.10 Fix: Bug #1266 trigger timeoutScreensaver
+        - 22.11.2024 - v4.4.0.11 Add new value 'PopupNotify' to ActivePage 
+
 
         Todo:
         - XX.12.2024 - v5.0.0    ioBroker Adapter
