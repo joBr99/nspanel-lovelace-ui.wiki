@@ -604,7 +604,7 @@ Im Konfigurationsskript kann man ein PageItem auf einer **cardEntities** oder **
   
   Auf der **cardGrid** hingegen, sieht man das konfigurierte Icon und man gelangt beim Öffnen auf die **popupShutter Page** zur Steuerung.  
 
-
+Wenn das Rollo sich nur über die Position Steuern lässt, dann muss bei **OPEN** und **CLOSE** von **SET** eingetragen werden. Zusätzlich mus eine Funktion fürs Schreiben angelegt werden. Bei **OPEN** val = 100 und bei **CLOSE** val = 0
 ***
 
 
