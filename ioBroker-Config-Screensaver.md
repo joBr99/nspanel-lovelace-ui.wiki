@@ -558,6 +558,11 @@ ScreensaverEntityIconColor: {'val_min': 0, 'val_max': 100, 'val_best': 65}
 //Berechnung einer Farbe über über Skala mit Idealwert
 ```  
 z.B. für Luftfeuchte: Der Idealwert liegt zwischen 0 und 100 hier im Beispiel bei 65% (also grün). Die Abschwächung geht zu beiden Seiten (65 zu 0) und (65 zu 100) über gelb nach rot.  
+  
+```
+ScreensaverEntityIconColor: {'val_min': 0, 'val_max': 1, 'val_best': 1}
+// bei einem Boolean Wert kann mit val_best: 1 das Icon bei 'true' au grün gesetzt werden, Standard ist 'true' rot
+```
     
 ```typescript  
 //Dynamische Indikatoren (Abstufung grün nach gelb nach rot)
