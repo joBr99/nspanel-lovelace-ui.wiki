@@ -299,8 +299,10 @@
         - 26.10.2024 - v4.4.0.8  Add Custom Icon Object to cartdThermo (Climate Alias Channel
         - 31.10.2024 - v4.4.0.9  Fix: del 'HandleMessage()' in Trigger 'activeDimmodeBrightness'
         - 22.11.2024 - v4.4.0.10 Fix: Bug #1266 trigger timeoutScreensaver
-        - 22.11.2024 - v4.4.0.11 Add new value 'PopupNotify' to ActivePage 
+        - 22.11.2024 - v4.4.0.11 Add new value 'PopupNotify' to ActivePage
+        - 07.12.2024 - v4.4.0.12 Add JSDocs and some small fixes
+
 
 
         Todo:
-        - XX.12.2024 - v5.0.0    ioBroker Adapter
+        - XX.xx.202x - v5.0.0    ioBroker Adapter
