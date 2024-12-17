@@ -222,6 +222,15 @@ Der Schaltzustand (Lampe an/aus) kann direkt aus der cardEntities oder carGrid e
 ![image](https://user-images.githubusercontent.com/102996011/189402777-0937bfbf-6695-4768-9123-d61546175726.png)
 ![image](https://user-images.githubusercontent.com/102996011/189402911-7a9edf50-bb22-4211-9117-5b55e4ecba56.png)
 
+Es können noch weitere Parameter übergeben werden:
+* icon  
+* onColor  
+* offColor  
+* minValueBrightness (Default = 0)
+* maxValueBrightness (Default = 100; im Beispiel mit dem Datenpunkt "bri" also 255)
+* minValueColorTemp  (z.B. 500  - in Abhängigkeit des jeweiligen Adapters) 
+* maxValueColorTemp: (z.B. 6500 - in Abhängigkeit des jeweiligen Adapters)
+
 
 ***
 
