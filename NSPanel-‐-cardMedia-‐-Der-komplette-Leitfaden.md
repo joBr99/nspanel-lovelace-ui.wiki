@@ -10,8 +10,8 @@ Die gängigsten Adapter wie z.B.
 
 * [SONOS](NSPanel-‐-cardMedia-‐-Der-SONOS-Player)
 * Alexa2
-* Spotify-Premium
-* Bose Soundtouch
+* [Spotify-Premium](NSPanel-‐-cardMedia-‐-Der-Spotify‐Premium-Player)
+* [Bose Soundtouch](NSPanel-‐-cardMedia-‐-Der-Bose-Soundtouch-Player)
 * Squeezebox-RPC
 * Volumio
 
