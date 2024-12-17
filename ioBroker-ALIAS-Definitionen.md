@@ -64,9 +64,9 @@ Die Zeilen Funktion und Raum können ebenfalls ausgewählt werden, haben jedoch 
 ## Alias erzeugen - Schritt 2 - Tab "Zustände"
 
 **Index**  
-[Alarm - cardAlarm](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-ALIAS-Definitionen#Alarm---cardalarm)  
-[Dimmer (channel-dimmer)](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-ALIAS-Definitionen#Dimmer-(channel-dimmer))  
-[Farbtemperatur (channel ct)](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-ALIAS-Definitionen#Farbtemperatur-(channel-ct))  
+[Alarm - cardAlarm](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-ALIAS-Definitionen#alarm---cardalarm)  
+[Dimmer (channel-dimmer)](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-ALIAS-Definitionen#dimmer-channel-dimmer)  
+[Farbtemperatur (channel ct)](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-ALIAS-Definitionen#farbtemperatur-channel-ct)  
 
 ### Alarm - cardAlarm
 
