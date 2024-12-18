@@ -414,7 +414,7 @@ Obwohl das alles Aliase vom Typ Medien sind, sehen bis auf zwei alle anderen nic
 > * Wenn das erste mal die Seite aufgerufen wird, wird der Alias automatisch erzeugt. Die Seite ist zu diesem Zeitpunkt schwarz.   
 > * Sobald der Screensaver aufgeschaltet und wieder entfernt wird, ist der Player einsatzbereit.  
   
-[weitere Beschreibung hier](https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-‐-cardMedia-‐-Der-komplette-Leitfaden)  
+[weitere Beschreibung hier](https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-‐-cardMedia-‐-Der-SONOS-Player)  
 
 ![image](https://user-images.githubusercontent.com/102996011/189696453-9b04a453-24c1-4ad1-9224-3dc1f214b0a5.png) 
   
