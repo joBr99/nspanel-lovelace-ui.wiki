@@ -74,7 +74,21 @@ let name: PageType =
 * `'items':` ->  Hier wird der eigentliche Inhalt der Seite eingetragen. Pro dazustellendem Element erfasst man hier ein sogenanntes `PageItem` welches dann die darzustellenden Parameter erhält.  
   
 Bis hier her haben wir eine leere Seite erstellt. Wenn ich meinen Page/Card Type festgelegt habe, der Seite einen Namen gegeben, eine Überschrift definiert habe, kann ich mich nun daran machen den Inhalt der Seite aufzubauen.  
-Als Zwischen-Test kann man den definierten `name` im Skript unter **pages** hinzufügen, das Skript neu starten und dann auf dem NSPanel schauen, ob die neue Seite (ohne Inhalt) schon angezeigt wird.  
+Als Zwischen-Test kann man den definierten `name` im Skript unter **pages** hinzufügen,
+```typescript
+export const config: Config = {
+    // Seiteneinteilung / Page division
+    // Hauptseiten / Mainpages
+    pages: [
+
+    ],
+    // Unterseiten / Subpages
+    subPages: [
+// hier findet ihr die Serviceseiten wieder
+    ]
+    
+```
+das Skript neu starten und dann auf dem NSPanel schauen, ob die neue Seite (ohne Inhalt) schon angezeigt wird.  
   
 ## Optionale Parameter  
 Bevor wir aber zur Erstellung der **PageItem** kommen, noch optionale Parameter, die man hier setzen kann:  
