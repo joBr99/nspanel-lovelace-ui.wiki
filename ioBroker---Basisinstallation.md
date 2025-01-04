@@ -136,20 +136,19 @@ Ansonsten wählst du im ioBroker-Menü unter „Adapter“ den mqtt-Adapter aus 
 
 Einstellungen im Reiter Verbindung  
 a) IP = Server/Broker  
-b) WebSockets benutzen (angehakt)  
-c) Zugriff von allen IPs zulassen auswählen  
-d) Port 1886 (analog Port aus Tasmota/MQTT)  
-e) Benutzer (analog Benutzer aus Tasmota/MQTT)  
-f) Kennwort + Kennwort wiederholen (analog Passwort aus Tasmota/MQTT)  
-<img width="1186" alt="Bildschirmfoto 2023-09-26 um 18 08 54" src="https://github.com/joBr99/nspanel-lovelace-ui/assets/101348966/70d8d600-d385-412d-8db2-17206509be55">
+b) Zugriff von allen IPs zulassen auswählen  
+c) Port 1886 (analog Port aus Tasmota/MQTT)  
+d) Benutzer (analog Benutzer aus Tasmota/MQTT)  
+e) Kennwort + Kennwort wiederholen (analog Passwort aus Tasmota/MQTT)  
+<img width="1186" alt="MQTT Server Verbindung" src="picture/basisinstallation/mqtt-server-verbindung.png">
 Einstellungen im Reiter Server-Einstellungen  
-c) States bei subscribe publizieren (angehakt)  
-d) Leere Session erzwingen: Client-Einstellungen verwenden  
-<img width="1186" alt="Bildschirmfoto 2023-09-26 um 18 09 05" src="https://github.com/joBr99/nspanel-lovelace-ui/assets/101348966/bdc61937-2ea8-4dbf-9fad-472c893c0a77">
+f) States bei subscribe publizieren (angehakt)  
+g) Leere Session erzwingen: Client-Einstellungen verwenden  
+<img width="1186" alt="MQTT Server Settings" src="picture/basisinstallation/mqtt-server-settings.png">
 Einstellungen im Reiter MQTT-Einstellungen  
-a) Maske zum Bekanntgeben eigener States: **mqtt.0.*** (Bei zusätzlicher Instanz entsprechend höher (mqtt.1.* etc.)  
-b) Eigene States beim Verbinden publizieren (angehakt)    
-<img width="1186" alt="Bildschirmfoto 2023-09-26 um 18 09 22" src="https://github.com/joBr99/nspanel-lovelace-ui/assets/101348966/f2c4e065-8c46-44d5-9aa7-a79096a3fc15">
+h) Maske zum Bekanntgeben eigener States: **mqtt.0.*** (Bei zusätzlicher Instanz entsprechend höher (mqtt.1.* etc.)  
+i) Eigene States beim Verbinden publizieren (angehakt)    
+<img width="1186" alt="MQTT Server MQTT Einstellungen" src="picture/basisinstallation/mqtt-server-mqtt-einstellungen.png">
 
 > **!!! ACHTUNG: !!!**  
 > Der haken bei "**Nur bei Änderungen publizieren**" darf nicht aktiv sein, da es sonst zu Problemen in der Navigation kommen kann!  
