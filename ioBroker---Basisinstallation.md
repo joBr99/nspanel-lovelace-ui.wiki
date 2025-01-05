@@ -116,15 +116,23 @@ Speichern klicken und Einstellungen verlassen
 > **Achtung !!!**  
 >Zum Flashen ist es wichtig, dass Ihr die aktuelle TFT-Firmware-Version nutzt, sonst kann es zu ungewollten Fehlern kommen und ggf. müsst Ihr den Flashvorgang dann wiederholen. Ihr findet die aktuelle Version immer im aktuellen [NsPanelTS.ts-Skript](https://github.com/joBr99/nspanel-lovelace-ui/blob/main/ioBroker/NsPanelTs.ts) am Ende des ioBroker TypeScript Header:**  
   
-![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/99131208/8aeee1ef-5003-407b-8dc2-3db7840db540)
+```json  
 
-     
+Upgrades in Konsole:
+    Tasmota BerryDriver     : Backlog UpdateDriverVersion https://raw.githubusercontent.com/joBr99/nspanel-lovelace-ui/main/tasmota/autoexec.be; Restart 1
+>>  TFT EU STABLE Version   : FlashNextion http://nspanel.pky.eu/lovelace-ui/github/nspanel-v4.4.0.tft  <<
+---------------------------------------------------------------------------------------
+*/
+
+
+/******************************* Begin CONFIG Parameter *******************************/  
+```
   
-Zum Flashen müsst Ihr dann die Tasmota „Konsolen/Konsole“ öffnen und in die Kommandozeile  
-`FlashNextion <Hier den Link aus dem NsPanelTS.ts-Skript einfügen, siehe Screenshot>`  
-eingeben, mit Enter bestätigen. Das Panel installiert jetzt die TFT-Firmware (Kann beim ersten Mal ein paar Minuten dauern – Fortschritt beobachten – am Ende erfolgt ein Reboot und das Panel wechselt in einen Screen – „Waiting for Content“
+Zum Flashen müsst Ihr dann die Tasmota Konsole öffnen und in die Kommandozeile  
+`FlashNextion <Hier den Link aus dem NsPanelTS.ts-Skript einfügen>` (siehe oben)  
+eingeben und mit Enter bestätigen. Das Panel installiert jetzt die TFT-Firmware (Kann beim ersten Mal ein paar Minuten dauern – Fortschritt beobachten – am Ende erfolgt ein Reboot und das Panel wechselt in einen Screen – „Waiting for Content“
 
-![image](https://user-images.githubusercontent.com/102996011/189360485-1941baa7-c10a-4fb3-9dad-9c91124c47ad.png)
+<img src="picture/basisinstallation/panel-waiting-for-content.png" alt="Waiting fpor Content" width="500"/>
   
 
 ***
