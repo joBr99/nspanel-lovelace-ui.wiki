@@ -52,7 +52,7 @@ Sie haben eine PV-Anlage und/oder mehrere Verbraucher mit Messwerten und möchte
 ## PageQR:
 Gäste sollen einfach und easy ins Gäste-WLAN rein kommen? Am besten mit dem Scann eines QR-Codes? Voila, dafür haben wir die PageQR.
   
-# How 2 Page:
+# Seiten-Konfiguration:
   
 ## Basisseite
 Der Rahmen einer Seite  besteht aus einem Frame wie folgend:  
