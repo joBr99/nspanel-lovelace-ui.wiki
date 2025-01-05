@@ -73,7 +73,7 @@ ein, hakst Aktivieren "an" und klickst auf Speichern. Du kannst natürlich auch 
 b) Unter Logging fügst du die IP von deinem ioBroker unter Sys-Log Host () ein und klickst auf Speichern.  
 <img src="picture/basisinstallation/tasmota-logging-einstellungen.png" alt="TASMOTA Logging" width="350"/> 
   
-c) **Hinweis**: Unter Umständen macht es Sinn, die NSPanel Temperatursensoren noch zu konfiguirieren / kalibrieren. Wir haben dies in der [Tasmota FAQ](NSPanel-Tasmota-FAQ.md#2-sensoren) erklärt.  
+c) **Hinweis**: Unter Umständen macht es Sinn, die NSPanel Temperatursensoren noch zu konfiguirieren / kalibrieren. Wir haben dies in der [Tasmota FAQ](https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Tasmota-FAQ#2-sensoren) erklärt.  
   
 ***
 
@@ -100,7 +100,7 @@ Im Tasmota unter „Einstellungen/MQTT konfigurieren“:
 **Client** Name der in der Connect Meldung vom MQTT-Adapter angezeigt werden soll (mqtt.0.info.connection)  
 **Benutzer** und **Passwort** Wenn in der ioBroker-MQTT-Instanz vergeben wurde, hier auch eintagen  
 **Topic** Name für die Variable `%topic%` , diese wird für die Hierarchie im MQTT genutzt
-**Full Topic** verwende in der Regel „SmartHome/%topic%/%prefix%/“. Eine Erklärung dazu, warum es anders sein soll als wie in der Tasmota vorgeschlagen, [findest du hier](NSPanel-Starthilfe-FAQ.md#mqtt-tasmota-einstellungen).  
+**Full Topic** verwende in der Regel „SmartHome/%topic%/%prefix%/“. Eine Erklärung dazu, warum es anders sein soll als wie in der Tasmota vorgeschlagen, [findest du hier](https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Starthilfe-FAQ#mqtt-tasmota-einstellungen).  
   
 Speichern klicken und Einstellungen verlassen  
   
