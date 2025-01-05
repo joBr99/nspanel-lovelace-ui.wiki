@@ -224,8 +224,7 @@ Für den erfolgreichen Start des NSPanelTs.ts (siehe Punkt 10) TypeScript sind n
 * Aktivierung der Option `Kommando "setObject" erlauben`
 * Aktivierung der Option `Kommando "exec" erlauben`
   
-![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/00b0f936-ada5-4311-952c-02cc9098a8eb)
-
+![JS-Adapter Einstellungen](picture/basisinstallation/js-adapter-einstellungen.png)
   
 ***  
 
