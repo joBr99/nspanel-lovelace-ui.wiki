@@ -6,11 +6,7 @@
 Im Zuge der weiteren Releases wird es sukzessive um künftige Funktionalitäten erweitert
 
 ## Service-Menü-Beispiel aus dem TypeScript (NSPanelTs.ts)   
-Neu
 ![Nextion_Editor_BPaGEZqrKZ](https://github.com/user-attachments/assets/3410b1af-1bbd-4aec-9982-b18c619af6ef)
-
-Alt
-![Nextion_Editor_4keKWucXc4](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/09eb0cca-5d15-48a5-a522-6d7eceaae42d)
 
 ## Aufbau des Service-Menüs  
  
