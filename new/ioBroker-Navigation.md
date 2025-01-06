@@ -9,7 +9,7 @@ by TT-Tom
 > ab TS-Script v4.3.3.30  
 **Die Definition der Seiten hat sich geändert.**  
 ```typescript  
-let Variablenname: PageType =
+let NameDerSeite: PageType =
 ```
 
 Daraus ergeben sich folgende Vorteile:  
@@ -69,7 +69,17 @@ Bevor Ihr eure Seiten definiert, sollte ihr euch Gedanken über die Menüstruktu
 Es bewährt sich ebenfalls, dass Schema in einer Excel-Tabelle niederzuschreiben. Nachfolgend ein Beispiel:  
 ![image](https://user-images.githubusercontent.com/102996011/210841168-46f76dc4-6755-4728-80f5-05f55992f21a.png)
  
-In der ersten Ebene befinden sich die Hauptseiten / Pages, welche im Skript im Bereich „export const config: Config = { -> Pages [...]“ deklariert werden. Hier werden die Namen der Seiten eingetragen, die Ihr an Anfang des Skripts definiert habt. Dabei ist die Reihenfolge zwischen den beiden eckigen Klammern wichtig, diese spiegelt auch die Reihenfolge auf dem Panel wider. Eine Besonderheit hat der erste Eintrag, dass ist die Startseite / Page 0. Diese hat auch den Status der Homeseite und wird aufgerufen, wenn ihr auf das Haus Symbol bei den Subpages drückt, wenn die Eigenschaft **'home': undefined** ist. Die Subpages könnt ihr von den Hauptseiten / Pages öffnen, wenn ihr die Eigenschaften **navigate:true** und **targetPage: <Seitenname>** in Kombination nutzt.  
+In der ersten Ebene befinden sich die Hauptseiten / Pages, welche im Skript im Bereich   
+```typescript
+export const config: Config = {
+    // Seiteneinteilung / Page division
+    // Hauptseiten / Mainpages
+    pages: [
+      NameDerSeite, // hinter dem Doppelslash kannst Du noch eine interne Info eintragen
+      NSPanel_Service, //Auto-Alias Service Page
+    ], 
+```  
+deklariert werden. Hier werden die Namen der Seiten eingetragen, die Ihr an Anfang des Skripts definiert habt. Dabei ist die Reihenfolge zwischen den beiden eckigen Klammern wichtig, diese spiegelt auch die Reihenfolge auf dem Panel wider. Eine Besonderheit hat der erste Eintrag, dass ist die Startseite / Page 0. Diese hat auch den Status der Homeseite und wird aufgerufen, wenn ihr auf das Haus Symbol bei den Subpages drückt, wenn die Eigenschaft **'home': undefined** ist. Die Subpages könnt ihr von den Hauptseiten / Pages öffnen, wenn ihr die Eigenschaften **navigate:true** und **targetPage: <Seitenname>** in Kombination nutzt.  
 
 Wie so etwas in den Seiten definiert wird, steht im Abschnitt: [Icon für Subpages](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-Navigation#icons-f%C3%BCr-subpages-ab-v3732)  
 
