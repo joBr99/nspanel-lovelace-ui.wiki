@@ -67,7 +67,7 @@ Das `PageItem` wird mit `{},` declariert. Innerhalb der geschweiften Klammern fo
 * `id` :  Pfad zum Alias, der verwendet wird, in Hochkomma eingefasst. Es wird **immer** nur der Pfad zum Channel angegeben. Die Datenpunkte ermittelt das Script an Hand der Channel Rolle selber. Mehr dazu in den ALIAS Beschreibungen.  
 * `name` :  Text der als Label auf dem Display zu einem PageItem dargestellt wird, in Hochkomma eingefasst.  
   
-das Script speichern und neu starten, jetzt sollte auf der Seite das erste Symbol / pageItem zu sehen sein. 
+Um das erste Symbol auf der seite zu sehen, muss erst ein Alias dafür erstellt werden. Dieses Thema wird im Kapitel <a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-ALIAS-Definitionen">Aliase erstellen</a> ausführlich erklärt.
   
 Damit haben wir die Grundlagen der Seiten gestalltung beendet. Alle weiteren Details wie Alias - Erstellung, Spezailseiten und Parameter für pageItems, sowie die Navigation durch die Seiten findet ihr im Detailwissen.  
   
