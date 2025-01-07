@@ -28,11 +28,11 @@
             <source media="(prefers-color-scheme: dark)" srcset="https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/a2745ac7-6bed-4acb-b52e-c34f6f65cfa8">
             <img align="left" alt="i" src="https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/691c8db6-e3b0-45e7-9c63-f3c2a3993a6a"> 
          </picture> 
-         <a href="ioBroker---Basisinstallation">Basisinstallation</a>
+         Installation / Flashen / Konfiguration
       </h3>
    </summary>
    <ul>
-		<li><a href="ioBroker---Basisinstallation#step-f%C3%BCr-step---anleitung">Anleitung für die Installation => Step by Step</a></li>
+		<li><a href="ioBroker-Basisinstallation">Anleitung für die Installation => Step by Step</a></li>
       <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-Grundlagen-Seitenconfig">Grundlagen zur Seitenerstellung</a></li>
       <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-Navigation">Navigation durch die Seiten</a></li>
 		<li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Starthilfe-FAQ">FAQ für die Starthilfe</a></li>
