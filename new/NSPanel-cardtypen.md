@@ -5,11 +5,7 @@ Hier werden alle Spezialseiten beschrieben mit ihren Parametern, Scripten und Hi
   
 
 
-## Alarm Page
-
-
-* **Quelle**:  
-Post [1087](https://forum.iobroker.net/topic/50888/sonoff-nspanel/1087), [1265](https://forum.iobroker.net/topic/50888/sonoff-nspanel/1265)+[1270](https://forum.iobroker.net/topic/50888/sonoff-nspanel/1270) im ioBroker Forum.  
+## Alarm Page  
 
 * **Voraussetzung**:  
 Konfigurationsskript **NsPanelTs.ts** mindestens in der Version: _Version 4.3.3.9_   
@@ -214,7 +210,7 @@ Ab Version v4.3.3.11 können die Datenpunkte in 0_userdata.0. und alias.0. autom
   
 Ihr könnt den Weg auch selber gehen und macht hier einfach weiter.   
 
-* **ioBroker:**
+* **ioBroker:**  
 Legt Euch unter **0_userdata.0.** einen neuen Datenpunkt vom Typ String an. Dieser Datenpunkt erhält die Daten aus dem sich der QR Code erstellt. Außerdem werden SSID und das Passwort separat auf der Page angezeigt.  
 
 Bsp.: WIFI:**T**:WPA;**S**:Test-Guest-SSID;**P**:guest-accecess;**H**:;  
@@ -257,7 +253,7 @@ Der QR Code funktioniert auf manchen Android Geräten nicht.
 
 # cardThermo  
   
-(Erstellung der "PageItem" siehe [ioBroker ALIAS Definition](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-ALIAS-Definitionen)) 
+(Erstellung der "PageItem" siehe [ioBroker ALIAS Definition](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-ALIAS-Definitionen#Thermostat-cardThermo-channel-thermostat) 
   
 > Für Thermostat und Klimaanlage (Unterschied im zu erstellenden Alias)
 

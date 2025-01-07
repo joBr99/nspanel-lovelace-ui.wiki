@@ -89,14 +89,6 @@ Die Zeilen Funktion und Raum können ebenfalls ausgewählt werden, haben jedoch 
 [Wettervorhersage](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-ALIAS-Definitionen#wettervorhersage)  
 
 
-### Alarm - cardAlarm
-
-siehe auch das Beispiel zur vollständigen Integration der cardAlarm in den ioBroker:  
-https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker---FAQ-&-Anleitungen#2-alarm-page
-   
-![image](https://user-images.githubusercontent.com/102996011/189404542-81735372-7bbd-4c1a-8cad-73d1a62bd735.png)
-
-***
 ### Dimmer (channel dimmer)
 
 Der Alias "Dimmer" hat 2 relevante Eigenschaften.   
@@ -688,7 +680,7 @@ Das **popupInSel** dient der Auswahl von Werten in einer Aufzählung (Liste/Arra
 
 ***
 
-### Thermostat - cardThermo - (channel thermostat)
+### Thermostat cardThermo (channel thermostat)
 ![image](https://user-images.githubusercontent.com/102996011/191052850-06276337-1000-4eb6-b010-5f6d49fd0e24.png)
 
 Zunächst legen wir analog "[Schritt 1](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-ALIAS-Definitionen#alias-erzeugen---schritt-1---tab-allgemein)" (Tab Allgemein) einen Alias vom Typ **Thermostat** an. Im "Schritt 2" (Tab Zustände) weisen wir jetzt die Datenpunkte des Adapters zu:  

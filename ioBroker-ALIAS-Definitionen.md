@@ -688,7 +688,7 @@ Das **popupInSel** dient der Auswahl von Werten in einer Aufzählung (Liste/Arra
 
 ***
 
-### Thermostat - cardThermo - (channel thermostat)
+### Thermostat cardThermo (channel thermostat)
 ![image](https://user-images.githubusercontent.com/102996011/191052850-06276337-1000-4eb6-b010-5f6d49fd0e24.png)
 
 Zunächst legen wir analog "[Schritt 1](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-ALIAS-Definitionen#alias-erzeugen---schritt-1---tab-allgemein)" (Tab Allgemein) einen Alias vom Typ **Thermostat** an. Im "Schritt 2" (Tab Zustände) weisen wir jetzt die Datenpunkte des Adapters zu:  
