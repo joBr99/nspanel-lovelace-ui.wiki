@@ -30,15 +30,15 @@ Am Ende dieses Leitfaden sollte auf eurem Panel der Bildschirmschoner zu sehen s
 
 Für den Betrieb wird „kein“ ioBroker-lovelace-Adapter benötigt. Die komplette lovelace-Integration erfolgt über die TFT-Firmware und die nachfolgenden ioBroker-Adapter.
 * ### MQTT - Adapter
-![MQTT Server / Client Adapter](picture/basisinstallation/mqtt-server-client-adapter.png)  
+![MQTT Server / Client Adapter](../picture/basisinstallation/mqtt-server-client-adapter.png)  
 Die Kommunikation zwischen dem NSPanel und ioBroker erfolgt mittels MQTT über Tasmota. Es besteht auch die Möglichkeit einen externen MQTT-Server zu nutzen. Dazu mehr im Punkt MQTT Config.  
 * ### Javascript-Adapter
 Es werden zwei Type-Skripte (TS = das etwas mächtigere Javascript) benötigt. Zum Einen ein Icon-Skript, da alle verwendeten Icons nicht als „echte Grafiken“ im Panel hinterlegt sind, sondern als Schriftzeichen-Symbole. Des Weiteren ein TS-Skript mit dem eigentlichen Laufzeit-Code, welches für jedes eingesetzte NSPanel vorhanden und konfiguriert sein muss.  
 * ### Geräte verwalten (Device) - Adapter
-![Device Adpter](picture/basisinstallation/device-adapter.png)  
+![Device Adpter](../picture/basisinstallation/device-adapter.png)  
 Über diesen Adapter sollen die Aliase später (mit Ausnahme des Media-Alias für Alexa & Co.) erstellt werden. Mehr infos dazu dann im Abschnitt Alias erstellen
 * ### Accu-Weather-Adapter
-![ACCUWEATHER Adapter](picture/basisinstallation/accuweather-adapter.png)
+![ACCUWEATHER Adapter](../picture/basisinstallation/accuweather-adapter.png)
 Spielt in erster Linie eine Rolle beim Screensaver-Wetter, da zum Ersten die Icons und die Temperatur-Informationen für den Forecast ausgelesen werden und zum Zweiten das aktuelle Wettericon für den Screensaver benötigt wird.  
   
 als Alternative kann auch der `DAS WETTER` Adapter genutzt werden. In dem Fall muss im Script unter Punkt 3 die Konfiguration angepasst werden.  
@@ -68,10 +68,10 @@ a) Unter „Sonstige Einstellungen“ trägst du im Feld Vorlage
 {"NAME":"NSPanel","GPIO":[0,0,0,0,3872,0,0,0,0,0,32,0,0,0,0,225,0,480,224,1,0,0,0,33,0,0,0,0,0,0,0,0,0,0,4736,0],"FLAG":0,"BASE":1}
 ```   
 ein, hakst Aktivieren "an" und klickst auf Speichern. Du kannst natürlich auch noch Device und Friendly Name vergeben  
-![TASMOTA Sonstige Einstellungen](<picture/basisinstallation/tasmota-sonstige- einstellungen-vorlage.png>)
+![TASMOTA Sonstige Einstellungen](../picture/basisinstallation/tasmota-sonstige-einstellungen-vorlage.png)
 
 b) Unter Logging fügst du die IP von deinem ioBroker unter Sys-Log Host () ein und klickst auf Speichern.  
-<img src="picture/basisinstallation/tasmota-logging-einstellungen.png" alt="TASMOTA Logging" width="350"/> 
+<img src="../picture/basisinstallation/tasmota-logging-einstellungen.png" alt="TASMOTA Logging" width="350"/> 
   
 c) **Hinweis**: Unter Umständen macht es Sinn, die NSPanel Temperatursensoren noch zu konfiguirieren / kalibrieren. Wir haben dies in der [Tasmota FAQ](https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Tasmota-FAQ#2-sensoren) erklärt.  
   
@@ -81,13 +81,13 @@ c) **Hinweis**: Unter Umständen macht es Sinn, die NSPanel Temperatursensoren n
 Im Tasmota findest du unter „Konsolen“ den Button „Verwalte Dateisystem“. Wenn du diesen anklickst, siehst du einen weiteren Button „Datei erstellen und bearbeiten“. Du änderst den Dateinamen „neue-datei.txt“ in „autoexec.be“ und fügst den Inhalt aus dem folgenden Link ein:
 **https://raw.githubusercontent.com/joBr99/nspanel-lovelace-ui/main/tasmota/autoexec.be**  
   
-<img src="picture/basisinstallation/tasmota-autoexec.png" alt="Tasmota Dateisystem" width="700"/>  
+<img src="../picture/basisinstallation/tasmota-autoexec.png" alt="Tasmota Dateisystem" width="700"/>  
 
 Danach klickst du auf „Speichern“ und dann solltest du Tasmota rebooten.
 
 Wenn das Panel bereits unter einer anderen Variante installiert war, dann bitte alle Dateien (insbesondere autoexec.be und autoexec.bec) vorher über das Flammensymbol hinter dem Dateinamen löschen. Und von vorne mit dem Punkt 3 beginnen.
   
-<img src="picture/basisinstallation/tasmota-dateisystem.png" alt="Tasmota Dateisystem" width="500"/>  
+<img src="../picture/basisinstallation/tasmota-dateisystem.png" alt="Tasmota Dateisystem" width="500"/>  
 
 ***
 
@@ -104,7 +104,7 @@ Im Tasmota unter „Einstellungen/MQTT konfigurieren“:
   
 Speichern klicken und Einstellungen verlassen  
   
-<img src="picture/basisinstallation/tasmota-mqtt.png" alt="Tasmota MQTT Einstellungen" width="350"/>  
+<img src="../picture/basisinstallation/tasmota-mqtt.png" alt="Tasmota MQTT Einstellungen" width="350"/>  
 
 ***
 
@@ -132,7 +132,7 @@ Zum Flashen müsst Ihr dann die Tasmota Konsole öffnen und in die Kommandozeile
 `FlashNextion <Hier den Link aus dem NsPanelTS.ts-Skript einfügen>` (siehe oben)  
 eingeben und mit Enter bestätigen. Das Panel installiert jetzt die TFT-Firmware (Kann beim ersten Mal ein paar Minuten dauern – Fortschritt beobachten – am Ende erfolgt ein Reboot und das Panel wechselt in einen Screen – „Waiting for Content“
 
-<img src="picture/basisinstallation/panel-waiting-for-content.png" alt="Waiting fpor Content" width="500"/>
+<img src="../picture/basisinstallation/panel-waiting-for-content.png" alt="Waiting fpor Content" width="500"/>
   
 
 ***
@@ -152,15 +152,15 @@ b) Zugriff von allen IPs zulassen auswählen
 c) Port 1886 (analog Port aus Tasmota/MQTT)  
 d) Benutzer (analog Benutzer aus Tasmota/MQTT)  
 e) Kennwort + Kennwort wiederholen (analog Passwort aus Tasmota/MQTT)  
-<img width="1186" alt="MQTT Server Verbindung" src="picture/basisinstallation/mqtt-server-verbindung.png">
+<img width="1186" alt="MQTT Server Verbindung" src="../picture/basisinstallation/mqtt-server-verbindung.png">
 Einstellungen im Reiter Server-Einstellungen  
 f) States bei subscribe publizieren (angehakt)  
 g) Leere Session erzwingen: Client-Einstellungen verwenden  
-<img width="1186" alt="MQTT Server Settings" src="picture/basisinstallation/mqtt-server-settings.png">
+<img width="1186" alt="MQTT Server Settings" src="../picture/basisinstallation/mqtt-server-settings.png">
 Einstellungen im Reiter MQTT-Einstellungen  
 h) Maske zum Bekanntgeben eigener States: **mqtt.0.*** (Bei zusätzlicher Instanz entsprechend höher (mqtt.1.* etc.)  
 i) Eigene States beim Verbinden publizieren (angehakt)    
-<img width="1186" alt="MQTT Server MQTT Einstellungen" src="picture/basisinstallation/mqtt-server-mqtt-einstellungen.png">
+<img width="1186" alt="MQTT Server MQTT Einstellungen" src="../picture/basisinstallation/mqtt-server-mqtt-einstellungen.png">
 
 > **!!! ACHTUNG: !!!**  
 > Der haken bei "**Nur bei Änderungen publizieren**" darf nicht aktiv sein, da es sonst zu Problemen in der Navigation kommen kann!  
@@ -170,17 +170,17 @@ ______
 
 
 ### 6b) Abweichende Variante **mit** extern betriebenem Mosquitto MQTT-Broker --> mit MQTT-Client Adapter
-![MQTT Client Adapter](picture/basisinstallation/mqtt-client-adapter.png)  
+![MQTT Client Adapter](../picture/basisinstallation/mqtt-client-adapter.png)  
   
   
 > [!NOTE]
 > Nur befolgen, wenn ein **externer MQTT-Broker** "außerhalb der ioBroker-Umgebung" betriebsbereit installiert wurde!  
   
 **Wichtig** ist bei `Zusätzliche subscriptions` das Topic einzutragen.  
-![MQTT Client Einstellungen](picture/basisinstallation/mqtt-client-einstellungen.png)  
+![MQTT Client Einstellungen](../picture/basisinstallation/mqtt-client-einstellungen.png)  
   
 Einstellungen für die Datenpunkte, hier am Beispiel von .../cmnd/CustomSend  
-![Einstellungen am Datenpunkt](picture/basisinstallation/mqtt-client-dp-einstellungen.png)
+![Einstellungen am Datenpunkt](../picture/basisinstallation/mqtt-client-dp-einstellungen.png)
 
 Kurzanleitung mit dem MQTT-Client Adapter unter:
 https://forum.iobroker.net/post/1204391
@@ -208,7 +208,7 @@ Alternativ kann auch der MQTT-Explorer (http://mqtt-explorer.com/) genutzt werde
 im Feld Topic wird er koplette Topic eingetragen.  
 `SmartHome/NSPanel_1/cmnd/CustomSend`  
 den Punkt `raw` auswählen und als Wert `time~12:00` eintragen. Zum Schluß den Button `PUBLISH` drücken.  
-![MQTT Explorer CustomSend](picture/basisinstallation/mqtt-explorer-customsend.png)  
+![MQTT Explorer CustomSend](../picture/basisinstallation/mqtt-explorer-customsend.png)  
   
 Danach sollte im MQTT-Adapter unter Objekte ein Datenpunkt: „SmartHome/NSPanel_1/cmnd/CustomSend“ erscheinen. Falls nicht, solange wiederholen bis dieser Datenpunkt abonniert wurde, oder ggfs. Nochmals die MQTT-Einstellungen überprüfen. 
   
@@ -224,7 +224,7 @@ Für den erfolgreichen Start des NSPanelTs.ts (siehe Punkt 10) TypeScript sind n
 * Aktivierung der Option `Kommando "setObject" erlauben`
 * Aktivierung der Option `Kommando "exec" erlauben`
   
-![JS-Adapter Einstellungen](picture/basisinstallation/js-adapter-einstellungen.png)
+![JS-Adapter Einstellungen](../picture/basisinstallation/js-adapter-einstellungen.png)
   
 ***  
 
@@ -289,7 +289,7 @@ Beim ersten Start des Scripts erzeugt das Skript unter 0_userdata diverse Datenp
 Der Pfad kann im Skript unter „NSPanel_Path“ angepasst werden.
 
 > **Achtung!**  
-> Ab TS-Script-Version 3.5.0.5 und mit installiertem JavaScript-Adapter ab Version v6.1.3 können auch weitere Alias automatisch erzeugt werden, wenn die Konstante **autoCreateAlias** auf **true** steht.
+> Ab TS-Script-Version 3.5.0.5 und mit installiertem JavaScript-Adapter ab Version v6.1.3 können auch weitere Alias automatisch erzeugt werden, wenn die Konstante **autoCreateALias** auf **true** steht.
   
 ***
 
@@ -304,64 +304,8 @@ Eine genaue Beschreibung für die diversen Alias-Typen findest du [hier.](https:
 
 ## **13.)  Seitengestaltung**
 Die Seitengestaltung ist nun in einen eigenen Bereich hier in der Wiki gewandert.  
-Die unten aufgeführten Beispiele sind **nicht** mehr im Skript enthalten.
 
 [Bitte hier klicken](https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Page-%E2%80%90-Typen_How-2_Beispiele)
   
   
 ***  
-**Der Folgende bereich stammt aus einer früheren Version der Wiki, bitte den Link oben beachten!**
-Am Besten benutzt ihr die Beispiele im Skript und legt entsprechende Aliase hierzu an, die auch in diesem ioBroker-Community-Topic innerhalb der letzten Wochen beschrieben wurden.
-
-cardEntities mit Alias Lampe/Dimmer/Switch  
-![image](https://user-images.githubusercontent.com/102996011/189372243-fceb8f9d-d020-4640-a064-3f8134fef24b.png)  
-
-cardEntities mit RGB und HUE Aliasen (Color)  
-![image](https://user-images.githubusercontent.com/102996011/189372280-67b05750-2e2d-4093-b708-542363d8e56f.png)    
-
-popupLight mit Farbtemperatur und Brightness  
-![image](https://user-images.githubusercontent.com/102996011/189372471-f0abcade-8c00-46fc-9aa3-f445ea4764b1.png)  
-
-popupLight mit ColorWheel  
-![image](https://user-images.githubusercontent.com/102996011/189372558-cf411bba-5143-4c1f-b27c-4b64f22ca834.png)  
-
-cardGrid mit Radiosendern/Playlists (Alias Taste)  
-![image](https://user-images.githubusercontent.com/102996011/189372592-de0962ee-9015-4ce8-80e9-126669c61d97.png)  
-
-cardEntities mit Aliasen Lautstärke und Info  
-![image](https://user-images.githubusercontent.com/102996011/189372790-c6f1ea6f-1f24-4ba8-8bde-0459da1f2ab7.png)  
-
-cardEntities mit Fenster, Tür, Jalousie und Verschluss  
-![image](https://user-images.githubusercontent.com/102996011/189372858-3232a079-e4f1-4077-b947-6ba50fdfeb09.png)  
-
-cardEntities mit Abfallkalender  
-![image](https://user-images.githubusercontent.com/102996011/189372953-51ded00a-68ad-4cb8-b8c3-c85b0f8d3da5.png)  
-
-cardMedia  
-![image](https://user-images.githubusercontent.com/102996011/189373030-31692512-f934-418a-9c2f-e7624c8cb09f.png)  
-
-cardAlarm  
-![image](https://user-images.githubusercontent.com/102996011/189373105-e46f8872-3b3c-4365-8113-0a44570a03a7.png)  
-
-cardGrid  
-![image](https://user-images.githubusercontent.com/102996011/189373286-c5ad72d0-5e10-4c59-b691-f4bfd1ba354f.png)  
-
-cardEntities  
-![image](https://user-images.githubusercontent.com/102996011/189373401-42696c89-0d65-48f8-9cdf-a4c9a84073d6.png)  
-
-cardEntities als Subpage unter cardEntities (verschachtelt)  
-![image](https://user-images.githubusercontent.com/102996011/189373454-c6aa9236-1fad-47ef-915f-fb6356a4a613.png)  
-
-cardNotify  
-![image](https://user-images.githubusercontent.com/102996011/189373507-41a10711-afc0-4186-b94b-690bc1805a7f.png)  
-
-Steuerung von Klimageräten/Klimaanlagen  
-![image](https://user-images.githubusercontent.com/102996011/189373662-1aade2a6-3ccd-4cff-831c-c6c0a90ce999.png)  
-
-QR-Code für z.B. Gäste WLAN  
-![image](https://user-images.githubusercontent.com/102996011/189373730-1ceecc65-e503-47dc-8639-c29bb93b8eb1.png)  
-
-Neues Design für Thermostate  
-![image](https://user-images.githubusercontent.com/102996011/189373785-6d1870ef-4544-4099-8fc5-fd4b7f546d74.png)  
-
-***

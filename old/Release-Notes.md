@@ -1,0 +1,308 @@
+**Hier erfolgt eine chronologische Auflistung aller Versionen vom NSPanel Script**  
+
+        - 08.05.2022 - v2.9.0 - cardQR (für Gäste WLAN)
+        - 08.05.2022 - v2.9.0 - cardThermo (Neues Design für Alias Thermostat und zusätzlich für Alias Klimaanlage)
+        - 08.05.2022 - v2.9.0 - Menüpfeile bei HardwareButtons (button1Page; button2Page) mit Navigation auf Page 0
+        - 08.05.2022 - v2.9.0 - Standard-Brightness über neuen Parameter active einstellbar (Test mit 2.9.3)
+        - 08.05.2022 - v2.9.0 - Schalter (Licht, Dimmer, Hue, etc) in cardGrid lassen sich wieder schalten
+        - 14.06.2022 - v2.9.0 - Aktion auf Submenüs schaltet unmittelbar auf vorheriges Mainmenu (Many thanks to Grrzzz)
+        - 14.06.2022 - v2.9.0 - Menü-Pfeile in Subpages (z.B. card QR, cardMedia, etc) (Many thanks to Grrzzz)
+        - 15.06.2022 - v3.0.0 - Date/Time im Screensaver auf Basis localString (de-DE/en-EN/nl-NL/etc.)
+        - 16.06.2022 - v3.0.0 - Multilingual - config.locale (en-EN, de-DE, nl-NL, da-DK, es-ES, fr-FR, it-IT, ru-RU, etc.)
+        - 16.06.2022 - v3.0.0 - Bugfix by Grrzzz - Subpages
+        - 18.06.2022 - v3.1.0 - Längere Textfelder in cardEntities
+        - 18.06.2022 - V3.1.0 - Detail-Page Lights/Shutter hat neuen Parameter "id"
+        - 19.06.2022 - v3.1.0 - Bugfix toLocalTimeString in en-EN/en-US
+        - 19.06.2022 - v3.1.0 - Fehler in findLocale abgefangen
+        - 19.06.2022 - v3.1.0 - Umstellung auf "Home Assistant" Sprachfile
+        - 19.06.2022 - v3.1.0 - Alias "light" und "socket" haben optionalen Parameter icon2 für negative Zustände
+        - 29.06.2022 - v3.1.1 - Bugfix Github #286 (Active Page) + Bugfix pageThermo, pageMedia, pageAlarm as first Page
+        - 25.08.2022 - v3.1.0 - Code-Verbesserungen (klein0r)
+        - 26.08.2022 - v3.2.0 - pageItem mit CIE (XY) Parameter für ColorWheel (Steuerung für z.B Deconz-Farben bei denen Hue nicht greift)
+        - 28.08.2022 - v3.2.0 - Wechsel zwischen Weather-Forecast und eigenen Datenpunkten im Screensaver (minütlich)
+        - 28.08.2022 - v3.2.0 - Bugfix für 3.2.0 in GenerateDetailPage: Color-Language nicht über findLocales, da nicht in Sprachfile enthalten
+        - 29.08.2022 - v3.3.0 - Upgrade TFT 40
+        - 29.08.2022 - v3.3.1 - Upgrade TFT 41
+        - 04.09.2022 - v3.3.1 - Überarbeitung und BugFix für cardAlarm
+        - 13.09.2022 - v3.3.1.3 BugFix Screensaver Toggle
+        - 13.09.2022 - v3.3.1.3 Überarbeitung und BugFix und Refresh Features für cardMedia (Breaking Changes)
+        - 13.09.2022 - v3.3.1.3 Hinzufügen von SpotifyPremium, Sonos und Chromecast (Google home) zur cardMedia-Logik
+        - 15.09.2022 - V3.4.0 - BugFix Dimmode
+        - 15.09.2022 - V3.4.0 - Colormode für Screensaver + AutoColor WeatherForecast
+        - 16.09.2022 - v3.4.0.1 Visualisierung der Relay Zustände (MRIcons) im Screensaver + Bugfix Screensaver MRIcon2
+        - 17.09.2022 - v3.4.0.2 Bugfix for screensaver icons with scaled colors
+        - 17.09.2022 - v3.4.0.3 Bugfix bNext / bPrev by joBr99
+        - 18.09.2022 - v3.4.0.4 Add On/Off Colors in config.mrIcon1ScreensaverEntity and config.mrIcon2ScreensaverEntity
+        - 19.09.2022 - v3.4.0.5 Add Mode to cardThermo (Alias Thermostat)
+        - 03.10.2022 - v3.4.0.6 Add 5 Entities in US Panel Version to cardEntities
+        - 03.10.2022 - v3.4.0.6 Fix screenSaverDoubleClick
+        - 03.10.2022 - v3.4.0.6 Add cardPower (experimental)
+        - 05.10.2022 - v3.4.0.6 Add sueezeboxrpc to cardMedia
+        - 07.10.2022 - v3.4.0.6 Time-configurable change for screensaver icons
+        - 07.10.2022 - v3.4.0.7 Add Backgroundcolor to Pages
+        - 08.10.2022 - v3.4.0.7 Add Tilt-Slider and TILT_Fucntions (Open/Stop/Close) to Blinds/Cover/Shutter popUp
+        - 12.10.2022 - v3.4.0.7 Add PageNavigation via Datapoint
+        - 25.10.2022 - v3.5.0   Add New Parameters to popUpNotify  
+        - 07.10.2022 - v3.5.0   Upgrade TFT 43
+        - 07.10.2022 - v3.5.0   Add Backgroundcolor to Pages
+        - 08.10.2022 - v3.5.0   Add Tilt-Slider and TILT_Functions (Open/Stop/Close) to Blinds/Cover/Shutter popUp
+        - 12.10.2022 - v3.5.0   Add PageNavigation via Datapoint
+        - 25.10.2022 - v3.5.0   Add New Parameters to popUpNotify / Layout 2
+        - 26.10.2022 - v3.5.0.1 Fix Thermostat for tado Support (by Sternmiere)
+        - 27.10.2022 - v3.5.0.1 Add VirtualDevice Gate
+        - 27.10.2022 - v3.5.0.2 Applied Boy Scout Rule (Fixed some typos, changed var to let, fixed min/max colorTemp Bug)
+        - 30.10.2022 - v3.5.0.3 Fixed Media Play/Pause icon for alexa (and others) devices
+        - 31.10.2022 - v3.5.0.4 Reengineering Media Subscriptions
+        - 02.11.2022 - v3.5.0.5 Page navigation continues with page 0 from the last page
+        - 04.11.2022 - v3.5.0.5 Create Auto-Alias for Service Pages
+        - 07.11.2022 - v3.5.0.5 Create Auto-Alias for Alexa2, Spotify-Premium, Sonos
+        - 08.11.2022 - v3.5.0.5 Create Auto-Alias for Wheather-Forcast (Screensaver Big-Icon)
+        - 07.10.2022 - v3.6.0   Upgrade TFT 45
+        - 09.11.2022 - v3.6.0   Add new Alias-DeviceTyp cie (control colors with XY)
+        - 16.11.2022 - v3.6.0   Control Relay 1 + 2 via Datapoints
+        - 17.11.2022 - v3.6.0   Add Datapoint to Control Screensaver-Dimmode
+        - 17.11.2022 - v3.6.0   Change to Page after bExit 
+        - 18.11.2022 - v3.6.0   Add cardChart by fumanchi (only on DEV)
+        - 24.11.2022 - v3.6.0   Add Background Color Switch via DP
+        - 26.11.2022 - v3.6.0   Add cardMedia Colors
+        - 26.11.2022 - v3.6.0   Add cardThermostat Popup 
+        - 28.11.2022 - v3.6.0.1 Bugfix in bExit
+        - 29.11.2022 - v3.6.0.2 Update Berry Version 6
+        - 30.11.2022 - v3.6.0.3 Bugfix string/number compare current BerryDriver (DP as string)
+        - 05.12.2022 - v3.6.0.4 Add bHome to Navigation
+        - 05.12.2022 - v3.6.0.4 Add changeable Center-Icon in cardPower with Color and Value
+        - 08.12.2022 - v3.6.0.4 Bugfix - Use MRIcons in Screensaver with null
+        - 13.12.2022 - v3.6.0.4 Add Sensor-Values to cardGrid
+        - 13.12.2022 - v3.6.0.4 Hotfix - Update screensaver temperature without weather forecast
+        - 14.12.2022 - v3.7.0   Move Config "active" to DP activeBrightness and add DP activeDimmodeBrightness
+        - 19.12.2022 - v3.7.0   Change weather icons for exceptional (window-close)
+        - 19.12.2022 - v3.7.0   Add DasWetter / Add DasWetter in create AutoAlias / Const MinMax
+        - 19.11.2022 - v3.7.0   Add cardChart on PROD (implemented but working with v3.7.0 --> next TFT)
+        - 10.12.2022 - v3.7.0   Add Shuffle to Media Player
+        - 10.12.2022 - v3.7.0   Remove Old Speakerlist and Add 5 GridCard Control PageItems
+        - 10.12.2022 - v3.7.0   Add In_Sel PopUp to cardMedia
+        - 15.12.2022 - v3.7.0   Add alternate MRIcon Size
+        - 20.12.2022 - v3.7.0   Add popUpTimer / New ALIAS Type level.timer
+        - 21.12.2022 - v3.7.0   Add Fan / New ALIAS Type level.mode.fan
+        - 22.12.2022 - v3.7.0   Add InSel - InputSelector with Alias Type buttonSensor (DP .VALUE)
+        - 23.10.2022 - v3.7.0   Upgrade TFT 46
+        - 28.12.2022 - v3.7.3.0 Hotfix - bUp case
+        - 28.12.2022 - v3.7.3.0 Update Berry Version 8
+        - 29.12.2022 - v3.7.3.1 Hotfix - us-p - DateString - Use long/short Weekday and long/short Month
+        - 29.12.2022 - v3.7.3.2 Add pageItem.id to Submenu; New Parameter targetPage by TT-TOM / @tt-tom17
+        - 30.12.2022 - v3.8.0   Add New HMI-Navi
+        - 01.01.2023 - v3.8.0   Add Tasmota "Web Admin Password"
+        - 02.01.2023 - v3.8.0   Add Navigation bSubPrev and bSubNext and Subpages for bHome
+        - 03.01.2023 - v3.8.0   Bugfix for cardThermostat - Payload (Minor)
+        - 04.01.2023 - v3.8.0   Add Volumio-Player to cardMedia by @egal
+        - 05.01.2023 - v3.8.0   Upgrade TFT 47
+        - 06.01.2023 - v3.8.0   Add Volumio Tracklist by @egal
+        - 06.01.2023 - v3.8.1   HMI-Hotfix
+        - 06.01.2023 - v3.8.2   Add globalTracklist for every Volumio-Player by @egal 
+        - 07.01.2023 - v3.8.3   Upgrade TFT 48
+        - 08.01.2023 - v3.8.3   Add cardLChart for Line diagrams
+        - 09.01.2023 - v3.8.3   Add new monobutton Functions by @ronny130286 
+        - 10.01.2023 - v3.8.3   Add Repeat-Button and external Tracklists/Queues to Volumio Media-Player by @egal
+        - 11.01.2023 - v3.8.3   Add configurable navigation buttons by @ravenst0ne (v3.8.1.1)
+        - 11.01.2023 - v3.8.3   Add Char"€" to HMI
+        - 11.01.2023 - v3.8.3   Fix Switch-Off for Color Lights
+        - 15.01.2023 - v3.9.0   Fix bExit if externel bExit page is set in DP
+        - 16.01.2023 - v3.9.0   Add Values, Decimal Places to mrIcons
+        - 16.01.2023 - v3.9.0   Preparation of the cardPower for TFT 3.9.0 --> New Payload
+        - 16.01.2023 - v3.9.0   Preparation of the cardAlarm for TFT 3.9.0 --> New Payload and Add heading
+        - 16.01.2023 - v3.9.0   Add configurable navigation buttons for top level pages and icon colors by @ravenst0ne (v3.8.3.1)
+        - 18.01.2023 - v3.9.0   Add new ServicePages, Reboot and Update DP's inlc. Auto-Alias
+        - 19.01.2023 - v3.9.0   Add Indicator Color Scales to Info Aliases
+        - 20.01.2023 - v3.9.0   Move TS-Config-Parameters to 0_userdata NSPanel-Config
+        - 22.01.2023 - v3.9.0   Refactoring Screensaver (HMI)
+        - 24.01.2023 - v3.9.0   New Function "Check Config Parameters"
+        - 25.01.2023 - v3.9.0   Fix Tasmota- Firmware-Upgrade with Safeboot
+        - 27.01.2023 - v3.9.0   Add getState in PageItem.name with prefix and suffix
+        - 28.01.2023 - v3.9.0   Fix TFT-Version Path in function update_tft_firmware (drop ".")
+        - 29.01.2023 - v3.9.0   Upgrade TFT 49
+        - 03.02.2023 - v3.9.0.1 Hotfix - Catch exception for missing sensor values separately
+        - 03.02.2023 - v3.9.0.2 Hotfix - Screensaver bExit
+        - 06.02.2023 - v3.9.0.3 Hotfix - PR #754 - added missing 'tempUpdHighLow' ButtonEvent handling - by @fre4242
+        - 07.02.2023 - v3.9.0.4 Hotfix - PR #760 - Open activepage again after closing popupLight or popupShutter - by @ravenst0ne
+        - 01.02.2023 - v4.0.0   Add new HMI Serial-Protocol to cardPower
+        - 07.02.2023 - v4.0.0   Check whether setObjects is set
+        - 08.02.2023 - v4.0.0   Add Screensaver2 - Renew all Screensaver functions
+        - 09.02.2023 - v4.0.0   Fix bExit - to much notify~~ events outside of screensaver --> Black Screens
+        - 10.02.2023 - v4.0.0   Add Screensaver2 Parameter to Service Pages
+        - 12.02.2023 - v4.0.0   Add cardUnlock
+        - 17.02.2023 - v4.0.0   Extension of the Squeezebox player by bembelstemmer
+        - 19.02.2023 - v4.0.0   cardChart/cardLChart YAxisTicks from a datapoint by bembelstemmer
+        - 19.02.2023 - v4.0.0   Make Temperature Steps configurable by bembelstemmer
+        - 20.02.2023 - v4.0.0   Hotfix cardThermo Status by Gargano
+        - 26.02.2023 - v4.0.1   Optimize cardThermo by bembelstemmer
+        - 27.02.2023 - v4.0.2   Dynamic Indicator Icons in Advanced Screensaver by Gargano
+        - 27.02.2023 - v4.0.2   Upgrade TFT 50 / 4.0.2
+        - 27.02.2023 - v4.0.3   Upgrade TFT 50 / 4.0.3
+        - 04.03.2023 - v4.0.4   Upgrade TFT 50 / 4.0.4
+        - 04.03.2023 - v4.0.4   Fix bExit with popupLight, popup....
+        - 07.03.2023 - v4.0.4.1 Extend Configuration Options for Physical Buttons to enable direct state manipulation - by bembelstemmer
+        - 10.03.2023 - v4.0.4.2 Fix iconColor by 100% Brightness
+        - 13.03.2023 - v4.0.4.3 Fix Funktion GeneratePowerPage inkl. DemoModus
+        - 14.03.2023 - v4.0.4.4 Fix colorTempSlider Arbeitsweise(seitenverkehrt) korregiert
+        - 17.03.2023 - v4.0.4.5 Debug - Error - Log - Meldungen angepasst, rgbSingle benötigt nicht mehr DP .TEMPERATURE
+        - 27.03.2023 - v4.0.5   Upgrade TFT 50 / 4.0.5
+        - 27.03.2023 - v4.0.5   Add Strings to function HandleScreensaverStatusIcons()
+        - 27.03.2023 - v4.0.5.1 Add Bool with Value to function HandleScreensaverStatusIcons()
+        - 29.03.2023 - v4.0.5.2 Fix cardPower
+        - 03.04.2023 - v4.0.5.3 Fix GetScreenSaverIconColor
+        - 03.04.2023 - v4.0.5.4 Fix HandleScreensaverStatusIcons
+        - 09.04.2023 - v4.0.5.5 Add new Role "timeTable" to function CreateEntity for Adapter "Fahrplan"
+        - 09.04.2023 - v4.0.5.5 Fix trigger popupNotifypage
+        - 11.04.2023 - v4.0.5.6 Fix function InitDimmode
+        - 18.04.2023 - v4.0.5.7 Fix Function check_updates
+        - 20.04.2023 - v4.0.5.8 Fix Layout Update message for TFT, Berry-Driver and Tasmota
+        - 21.04.2023 - v4.0.5.9 Add Parameter pageitem id0 to ActivePages (0_userdata)
+        - 23.04.2023 - v4.0.5.10 Fixed error wrong icon index in GeneratePowerPage by fre4242
+        - 28.04.2023 - v4.0.5.11 light 'hue' and light 'rgb' have '.TEMPERATURE' optional
+        - 02.05.2023 - v4.0.5.12 Add new Function Debug mode from script activatable via panel
+        - 02.05.2023 - v4.0.5.13 Fix Problems with weather-instances-number !="0" #876
+        - 02.05.2023 - v4.0.5.14 Fix: Remove empty log statements #883
+        - 30.07.2023 - v4.0.5.15 Improved screensaverAdvanced icon handling: option to load from iobroker object #944
+        - 12.08.2023 - v4.1.4    Upgrade TFT 51 / 4.1.4
+        - 12.08.2023 - v4.1.4.1  Fix Label CANCEL for popupTimer
+        - 12.08.2023 - v4.1.4.1  Fix TypeScript Error (JS-Adapter > 7.1.X) by Gargano
+        - 12.08.2023 - v4.1.4.1  CardGRid with maxItems = 8
+        - 12.08.2023 - v4.1.4.2  Add onStop function() to Schedules
+        - 13.08.2023 - v4.1.4.3  Add InSel to popUpLight
+        - 13.08.2023 - v4.1.4.4  Add Parameter inSel_ChoiceState to InSel to show/hide Focus
+        - 21.08.2023 - v4.2.0    Upgrade TFT 52 / 4.2.0
+        - 21.08.2023 - v4.2.0    Add new alias state for iconcolor and buttontext for icon for subpages
+        - 22.08.2023 - v4.2.0.1  Add iconArray to Alias "Klimaanlage" (airCondition)
+        - 23.08.2023 - v4.2.0.2  Add CardGrid2 with maxItems = 8
+        - 23.08.2023 - v4.2.1    Upgrade TFT 52 / 4.2.1
+        - 23.08.2023 - v4.2.1.1  Add WINDOWOPEN to cardThermo (Thermostat)
+        - 25.08.2023 - v4.2.1.2  Add Parameter fontSize for v4.3.0
+        - 27.08.2023 - v4.2.1.3  Add MQTT-Port-Check (use with exec) --> function CheckMQTTPorts()
+        - 27.08.2023 - v4.2.1.3  Add MQTT-Port-Check for ServiceMenu
+        - 01.09.2023 - v4.2.1.4  Fix iconId2 in Alias door/window
+        - 02.09.2023 - v4.2.1.4  Add dynamically USERICON to Alias info
+        - 04.09.2023 - v4.2.1.5  Fix Debug with 0_userdata.0... 
+        - 04.09.2023 - v4.2.1.5  Add minValue/maxValue to Blinds
+        - 15.09.2023 - v4.2.1.6  Fix ServicePage Dimmode 'next' -> 'home'
+        - 15.09.2023 - v4.2.1.6  Fix Log '.USERICON' to Debug.log
+        - 15.09.2023 - v4.2.1.6  Fix Link PowerIcon to Alias (Thermocard)
+        - 17.09.2023 - v4.3.1    Upgrade TFT 53 / 4.3.1
+        - 17.09.2023 - v4.3.1.1  Add Parameter fontSize (0-4) to cardGrid (with useValue)
+        - 23.09.2023 - v4.3.1.2  Upgrade BerryDriver v9
+        - 23.09.2023 - v4.3.1.3  Fix - Change ServivceMenu from Fake-SSId to real Tasmota-SSIdParam
+        - 03.10.2023 - v4.3.1.4  Removing the examples from the NSPanelTs.ts --> https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Page-%E2%80%90-Typen_How-2_Beispiele
+        - 03.10.2023 - v4.3.1.4  Delete NsPanelTs_without_Examples.ts
+        - 12.10.2023 - v4.3.1.5  Fix Datapoint for Role timetable -> Attention use new script from TT-Tom https://github.com/tt-tom17/MyScripts/blob/main/Sonoff_NSPanel/Fahrplan_to_NSPanel.ts
+        - 19.10.2023 - v4.3.1.6  Add more Alias Device-Types to Navigation / Minor Fixes
+        - 22.10.2023 - v4.3.1.7  Fix CreateEntity (navigate) role 'light' and 'socket' and 'temperature'
+        - 30.10.2023 - v4.3.2    Upgrade TFT 53 / 4.3.2
+        - 30.10.2023 - v4.3.2.1  Fix formatDate/Date.parse with moment.js (Bugs in JS-Methodes)
+        - 07.11.2023 - v4.3.2.2  Fix Selection of screensaver layout (alternative / advanced)
+        - 08.11.2023 - v4.3.2.3  Fix Issues #1013 by laluz742 -> Parameter count mismatch: screensaver color
+        - 08.11.2023 - v4.3.3    Upgrade TFT 53 / 4.3.3
+        - 11.11.2023 - v4.3.3.1  Fix for Issues #1020 HandleHardwareButton buttonConfig.mode -> 'toggle' and 'set'
+        - 12.11.2023 - v4.3.3.2  Add autoCreateALias to cardUnlock
+        - 12.11.2023 - v4.3.3.2  Change NodeJS to at least v18.X.X
+        - 13.11.2023 - v4.3.3.3  if setOption = false, do not create autoAlias (Functional/Servicemenu) and Datapoints
+        - 15.11.2023 - v4.3.3.4  New Service Page -> ioBroker Info 
+        - 16.11.2023 - v4.3.3.5  Add Multilingualism to Service Menu (39 languages)  
+        - 17.11.2023 - v4.3.3.5  Add Multilingualism to cardQR, popupFan, popupTimer (39 languages) 
+        - 18.11.2023 - v4.3.3.6  Add autoCreateALias to PageAlarm  
+        - 20.11.2023 - v4.3.3.6  Add actionStringArray to PageAlarm
+        - 20.11.2023 - v4.3.3.6  Add Multilingualism to cardAlarm (39 languages)
+        - 20.11.2023 - v4.3.3.7  Add Multilingualism to cardMedia (39 languages)
+        - 20.11.2023 - v4.3.3.8  Add Method dayjs (Multilingualism)
+        - 20.11.2023 - v4.3.3.9  Add ScreensaverEntityOnColor, ...OffColor, ...OnText, ...OffText
+        - 21.11.2023 - v4.3.3.10 Code optimization
+        - 24.11.2023 - v4.3.3.11 Add autoCreateALias to PageQR
+        - 24.11.2023 - v4.3.3.12 Separation of page creation and page updates in cardPower
+        - 24.11.2023 - v4.3.3.12 Add alwaysOnDisplay to cardPower - Leave display on if the alwaysOnDisplay parameter is "true"
+        - 25.11.2023 - v4.3.3.13 Separation of page creation and page updates in cardMedia
+        - 25.11.2023 - v4.3.3.13 Add alwaysOnDisplay to cardMedia - Leave display on if the alwaysOnDisplay parameter is "true"
+        - 25.11.2023 - v4.3.3.13 Fix Sonos Repeat/Shuffle
+        - 25.11.2023 - v4.3.3.14 Refactoring Sonos-Player (with Playlist, Tracklist, Favorites, Eqalizer (if no Favorites))
+        - 29.11.2023 - v4.3.3.15 Fix cardMedia Volume-Slider / Add Init Release to Startup
+        - 30.11.2023 - v4.3.3.16 Beautification of the Sonos player Strings / Add Duration & Elapsed
+        - 01.12.2023 - v4.3.3.16 Fix Datapoints with Value null 
+        - 02.12.2023 - v4.3.3.16 Request replaced by Axios
+        - 04.12.2023 - v4.3.3.17 Add SEEK and CROSSFADE to Sonos cardMedia
+        - 05.12.2023 - v4.3.3.18 Add (ELAPSED/DURATION) to v2Adapter alexa2
+        - 06.12.2023 - v4.3.3.18 Replace missing Type console.log --> log(message, 'serverity')
+        - 07.12.2023 - v4.3.3.19 Fix Trigger activeDimmodeBrightness if Dimmode = -1
+        - 08.12.2023 - v4.3.3.20 add Role AlarmTime for Alarm Clock
+        - 09.12.2023 - v4.3.3.21 Add createAutoAlias to popupTimer only for Time
+        - 14.12.2023 - v4.3.3.22 Add UpdateMessage => disable the update messages
+        - 14.12.2023 - v4.3.3.22 Fix name by static Navi Icon 
+        - 17.12.2023 - v4.3.3.23 Optimization of the blind control (enable or disable Up/Stop/Down)
+        - 18.12.2023 - v4.3.3.24 Hotfix Update Message / Add Icon Colors to Entity Button
+        - 21.12.2023 - v4.3.3.25 Add switch of cardQR by hidePassword: true 
+        - 26.12.2023 - v4.3.3.26 Fix Log output payload -> Json.stringify
+        - 28.12.2023 - v4.3.3.27 Fix Payload (pageItem.id -> placeId) by Function CreateEntity
+        - 28.12.2023 - v4.3.3.27 Fix Fallback PageItem.name by Function CreateEntity --> Many Bugs
+        - 30.12.2023 - v4.3.3.28 Fix short ID's in v4.3.3.27
+        - 30.12.2023 - v4.3.3.28 Fix window Icons in CreateEntity 
+        - 30.12.2023 - v4.3.3.28 Add MQTT-Client Check
+        - 02.01.2024 - v4.3.3.29 Add Tasmota Buzzer for NotifyPage
+        - 02.02.2024 - v4.3.3.29 Fix ThermoPage -> UnSubScribsWatcher
+        - 02.02.2024 - v4.3.3.30 Add stronger config type checks
+        - 03.02.2024 - v4.3.3.31 Remove: autoCreateAlias from cardMedia
+        - 03.02.2024 - v4.3.3.31 Remove: adapterPlayerInstance from every card except cardMedia
+        - 03.02.2024 - v4.3.3.31 [dev]: optional with type - cardMedia has adapterPlayerInstance all other not 
+        - 03.02.2024 - v4.3.3.31 [dev]: add PlayerType some more work to do
+        - 03.02.2024 - v4.3.3.31 changed: adapterPlayerInstance instance 0-9 allowed. Always require a '.' at the end.        
+        - 04.01.2024 - v4.3.3.32 Hotfix Spotify
+        - 04.01.2024 - v4.3.3.32 [DEV] Add Types see commits
+        - 04.01.2024 - v4.3.3.32 Add more details to types for: leftScreensaverEntity, indicatorScreensaverEntity, PageThermo, PageMedia 
+        - 04.01.2024 - v4.3.3.32 Remove not uses propertys from PageItem
+        - 05.01.2024 - v4.3.3.32 Add Body for BoseSoundtouch-Player
+        - 05.01.2024 - v4.3.3.33 Add BoseSoundtouch Functions
+        - 05.01.2024 - v4.3.3.33 Screensaver Fix max Number of indicatorScreensaverEntity 
+        - 07.01.2024 - v4.3.3.33 Fix BoseSoundtouch Proto
+        - 08.01.2024 - v4.3.3.34 Fix: Disabled Icon Status while bug in updating data points in ioBroker (reason unknown)
+        - 08.01.2024 - v4.3.3.35 Add: relay.1/relay.2 show the confirmed status
+        - 09.01.2024 - v4.3.3.36 Fix: change ScreensaverTimeout and activeBrightness
+        - 09.01.2024 - v4.3.3.36 Fix: schedule SendTime
+        - 09.01.2024 - v4.3.3.36 Fix: Function _schedule SummerTime/WinterTime
+        - 15.01.2024 - v4.3.3.37 Change: Allow data points to be flushed for popUpNotify. Activate screensaver with one click.
+        - 16.01.2024 - v4.3.3.38 Fix: joBr99#1098
+        - 16.01.2024 - v4.3.3.38 Types: Number of PageItems defined & HandleScreensaverStatusIcons rewritten
+        - 16.01.2024 - v4.3.3.38 Optimate: function SendTime()
+        - 17.01.2024 - v4.3.3.38 Add: ScreensaverEntityIconSelect for MRIcons is like common.states for states.
+        - 17.01.2024 - v4.3.3.38 Add: Changing the ScreensaverEntityValue value updates the screensaver.
+        - 19.01.2024 - v4.3.3.38 Change: yAxisTicks parameter is not required in cardLChart PageItem
+        - 20.01.2024 - v4.3.3.38 Add: click on indicatorIcon navigate to Page
+        - 23.01.2024 - v4.3.3.39 Add: Optional setOn & setOff for HW button with mode 'set'
+        - 28.01.2024 - v4.3.3.39 Fix: ack for read-only state
+        - 03.02.2024 - v4.3.3.40 Fix: RGB maxValueColorTemp
+        - 05.02.2024 - v4.3.3.40 Fix SqueezeboxRPC-Media-Player and add some Functions
+        - 06.02.2024 - v4.3.3.41 Fix: activeBrightness -> null
+        - 06.02.2024 - v4.3.3.41 Fix: bHome -> corrected PageId
+        - 07.02.2024 - v4.3.3.42 Minor Fixes
+        - 09.02.2024 - v4.3.3.42 Change pageId with Alias in Communication with HMI
+        - 09.02.2024 - v4.3.3.42 Spotify Media-Player: Dynamic loading of the speaker list, playlist, tracklist, fix repeat, add seek, add elapsed/duration
+        - 10.02.2024 - v4.3.3.42 Spotify Minor Fixes; Add miValue / maxValue to Volume-Slider
+        - 10.02.2024 - v4.3.3.43 Fix: cardGrid2 => 9 Entities for Layout 'us-p' issue #1167
+        - 11.02.2024 - v4.3.3.43 Fix VolumeSlider
+        - 05.05.2024 - v4.3.3.44 Fix MQTT-Port-check
+        - 13.05.2024 - v4.4.0.0  TFT 54 / 4.4.0
+        - 19.05.2024 - v4.4.0.1  TFT 53 / 4.4.0
+        - 13.06.2024 - v4.4.0.2  Calculated energy consumption in relation to dimming mode and relay state (not the energy consumption of the outputs)
+        - 13.06.2024 - v4.4.0.3  Check prefix '.tele.' in config.NSPanelReceiveTopic
+        - 13.09.2024 - v4.4.0.4  New Feature: Hidden Carts
+        - 18.09.2024 - v4.4.0.5  Remove day.JS
+        - 19.09.2024 - v4.4.0.6  Check Ports with mqtt.X and mqtt-client.X
+        - 27.09.2024 - v4.4.0.6  Fix: Using MQTT adapter or MQTT-CLIENT adapter / Minor Fix by wolwin
+        - 09.10.2024 - v4.4.0.7  Fix: first start and initialisation with new NSPanel device - Fix by wolwin
+        - 25.10.2024 - v4.4.0.8  Fix: InitDimmode => timeDimMode Day / timeDimMode Night
+        - 25.10.2024 - v4.4.0.8  Add Always On Display (AOD) to cardTHermo
+        - 25.10.2024 - v4.4.0.8  Add Hide Buttons at Power Off to cardThermo (Climate Alias Channel)
+        - 26.10.2024 - v4.4.0.8  Add Custom Icon Object to cartdThermo (Climate Alias Channel
+        - 31.10.2024 - v4.4.0.9  Fix: del 'HandleMessage()' in Trigger 'activeDimmodeBrightness'
+        - 22.11.2024 - v4.4.0.10 Fix: Bug #1266 trigger timeoutScreensaver
+        - 22.11.2024 - v4.4.0.11 Add new value 'PopupNotify' to ActivePage
+        - 07.12.2024 - v4.4.0.12 Add JSDocs and some small fixes
+
+
+
+        Todo:
+        - XX.xx.202x - v5.0.0    ioBroker Adapter

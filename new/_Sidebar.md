@@ -33,9 +33,9 @@
    </summary>
    <ul>
 		<li><a href="ioBroker---Basisinstallation#step-f%C3%BCr-step---anleitung">Anleitung für die Installation => Step by Step</a></li>
-      <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-Grundlagen-Seitenconfig">Seiten erstellen</a></li>
+      <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-Grundlagen-Seitenconfig">Grundlagen zur Seitenerstellung</a></li>
       <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-Navigation">Navigation durch die Seiten</a></li>
-		<li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Starthilfe-FAQ#waiting-for-content---es-geht-nicht-weiter">FAQ für die Starthilfe</a></li>
+		<li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Starthilfe-FAQ">FAQ für die Starthilfe</a></li>
    </ul>
 </details>
 <details open>
@@ -51,25 +51,28 @@
    <ul>
       <li>Aliase</li>
 	 <ul>
-	    <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-ALIAS-Table">Aliase Tabelle</a></li>
-	    <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-ALIAS-Definitionen">Aliase erstellen</a></li>
+	   <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-ALIAS-Definitionen">Wie werden Aliase erstellt</a></li>
+      <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-ALIAS-Table">Aliase Tabelle</a></li>
 	 </ul>
 	 <li>Cards</li>	
 	 <ul>
-	    <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Page-%E2%80%90-Typen_How-2_Beispiele#page-beispiele">Card Beispiele</a></li>
-	    <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Page-%E2%80%90-Typen_How-2_Beispiele#page-aufbau">Card Aufbau</a></li>
-	    <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Page-%E2%80%90-Typen_How-2_Beispiele#how-2-page">How to Card bauen</a></li>
-	    <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-Card-Definitionen-(Seiten)">Cards und Variablen</a></li>		
-	 </ul>	  
-	 <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-Config-Screensaver">Screensaver</a></li>
-	 <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Service-Men%C3%BC">Service Men&uuml;</a></li>
-         <li><a href="NSPanel-‐-cardMedia-‐-Der-komplette-Leitfaden">Die cardMedia - kompletter Leitfaden</a></li>
+	   <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/cardalarm">CardAlarm</a></li>
+      <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/cardpower">CardPower</a></li>
+      <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/cardqr">CardQR</a></li>
+      <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/cardthermo">CardThermo</a></li>
+      <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/cardklima">CardKlima</a></li>
+      <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/cardchart">CardChart</a></li>
+      <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/cardlchart">CardLChart</a></li>
+	   <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/cardunlock">CardUnlock</a></li>
+      <li><a href="NSPanel-‐-cardMedia-‐-Der-komplette-Leitfaden">Die cardMedia - kompletter Leitfaden</a></li>
          <ul>
             <li><a href="NSPanel-‐-cardMedia-‐-Der-SONOS-Player">Der SONOS Player</a></li>
             <li><a href="NSPanel-‐-cardMedia-‐-Der-Amazon-Alexa-Player">Der Amazon Alexa Player</a></li>
             <li><a href="NSPanel-‐-cardMedia-‐-Der-Spotify‐Premium-Player">Der Spotify-Premium Player</a></li>
             <li><a href="NSPanel-‐-cardMedia-‐-Der-Bose-Soundtouch-Player">Der Bose Soundtouch Player</a></li>
-         </ul>
+         </ul></ul>
+      <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-Config-Screensaver">Screensaver</a></li>
+	   <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Service-Men%C3%BC">Service Men&uuml;</a></li>
       <li><a href="https://docs.nspanel.pky.eu/icon-cheatsheet.html">Material Design Icons</a></li>	  
      </ul>
    </details>
