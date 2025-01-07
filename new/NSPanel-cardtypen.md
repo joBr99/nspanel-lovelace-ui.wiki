@@ -265,34 +265,7 @@ Der QR Code funktioniert auf manchen Android Geräten nicht.
 ![image](https://user-images.githubusercontent.com/102996011/204626323-a5df2e57-378f-4939-8a45-1a83277e23a2.png)  
   
 ![image](https://user-images.githubusercontent.com/102996011/204627014-03173d87-22ba-44fb-b07c-40b7be6366ac.png)  
-  
-```typescript  
-let Seitenname: PageType =
-{
-    "type": "cardThermo",
-    "heading": "Test Klimaanlage",
-    "useColor": true,
-    "items": [{   
-                id: "alias.0.NSPanel_1.TestKlimaanlage", 
-                minValue: 50, 
-                maxValue: 250,
-                stepValue: 5,
-                popupThermoMode1: ['Auto','0','1','2','3'],
-                popupThermoMode2: ['Auto','0','1','2','3','4','5'],
-                popupThermoMode3: ['Auto','Manual','Boost',],
-                popUpThermoName: ["Schwenk-Modus", 'Speed', 'Temperatur'],
-                icon: 'fan',
-                setThermoAlias: ['MODE1','MODE2','MODE3'],
-                setThermoDestTemp2: 'ACTUAL2'
-             }]
-};
-```  
-
-**Parameter:**  
-minValue: Minimale einzustellende Temperatur (Beispiel: 17°C entspricht 170)  
-maxValue: Maximale einzustellende Temperatur (Beispiel: 30,5°C entspricht 305)
-stepValue: Schrittgröße der Temperaturänderungen (Beispiel: 0,5°C Schritte entspricht 5)
-  
+    
 ***  
   
 # cardPower (ab TS-Script v.3.4.1) 
