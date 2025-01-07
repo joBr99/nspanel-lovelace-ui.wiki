@@ -28,8 +28,8 @@ let Seitenname: PageType =
   
 **zusätzliche Parameter:**  
 ```typescript
-hidePassword: true,
-autoCreateALias: true
+hidePassword: true, //password wird versteckt
+autoCreateALias: true //datenpunkte werden automatisch angelegt
 ``` 
 * **Zusatzfunktion**
 Es gibt die Möglichkeit auf der QR-Page anstelle des Password ein Schalter einzublenden, mit diesem könnte man das WLAN ein/ausschalten.  

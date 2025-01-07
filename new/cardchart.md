@@ -29,7 +29,11 @@ let CardChartExample: PageType =
              }]
 };
 ```  
-
+#### **CardChart** spezifische Angabe:  
+* `yAxis` :  name der y-Achse
+* `yAxisTicks` :  Werte-Skala der yAchse Wird in `[``, ``, ``]` gefasst und enthält eine kommaseparierte Liste an Werten
+* `onColor` : Farbe der Balken
+   
 ![image](https://user-images.githubusercontent.com/102996011/209009144-1b82e7df-1a58-412a-a304-14a5cf987a4c.png)  
 
 ## **Blockly für Influx 2.0**
