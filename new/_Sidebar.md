@@ -71,6 +71,7 @@
             <li><a href="NSPanel-‐-cardMedia-‐-Der-Spotify‐Premium-Player">Der Spotify-Premium Player</a></li>
             <li><a href="NSPanel-‐-cardMedia-‐-Der-Bose-Soundtouch-Player">Der Bose Soundtouch Player</a></li>
          </ul></ul>
+      <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/popupnotify">PopupNotify - Die Infoseite</a></li>
       <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-Config-Screensaver">Screensaver</a></li>
 	   <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Service-Men%C3%BC">Service Men&uuml;</a></li>
       <li><a href="https://docs.nspanel.pky.eu/icon-cheatsheet.html">Material Design Icons</a></li>	  
@@ -87,9 +88,8 @@
    </summary>
    <ul>
       <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Starthilfe-FAQ#hilfe-bei-update--upgrade">NSPanelTS.ts Update</a></li>
-		<li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker---FAQ-&-Anleitungen">Scripte und Anleitungen</a></li>
+		<li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-FAQ">allgemeine FAQ</a></li>
 		<li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Tasmota-FAQ">Tasmota</a></li>
-		<li><a href="">Feature Request</a></li>
       <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Nextion-Editor">NSPanel Emulator</a></li>
    </ul>
 </details>
