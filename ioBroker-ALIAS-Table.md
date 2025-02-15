@@ -439,7 +439,7 @@
 			<td>SET</td>
 			<td>X</td>
 			<td>number</td>
-			<td>level.temperatur</td>
+			<td>level.temperature</td>
 			<td>&nbsp;</td>
 			<td>&nbsp;</td>
 			<td>&nbsp;</td>
@@ -459,7 +459,7 @@
 			<td>SWING</td>
 			<td>&nbsp;</td>
 			<td>boolean</td>
-			<td>sitch.mode.swing</td>
+			<td>switch.mode.swing</td>
 			<td>&nbsp;</td>
 			<td>&nbsp;</td>
 			<td>&nbsp;</td>
