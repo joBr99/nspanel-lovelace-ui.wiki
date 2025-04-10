@@ -14,6 +14,7 @@ Die gängigsten Adapter wie z.B.
 * [Bose Soundtouch](NSPanel-‐-cardMedia-‐-Der-Bose-Soundtouch-Player)
 * Squeezebox-RPC
 * Volumio
+* [MPD - Server](NSPanel-‐-cardMedia-‐-Der-MPD-Player.md)
 
 
 werden durch automatische Anlage der Media-Aliasse unterstützt 
