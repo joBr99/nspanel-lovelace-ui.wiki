@@ -6,8 +6,9 @@
    * [Standard Beispielvorlage für AlwaysOnDisplay](#standard-beispielvorlage-f%C3%BCr-alwaysondisplay)
 
 # Aufbau des MPD Client Players 
-**(vollständig ab NSPanelTs.ts - Version 4.7.0.3)**  
-![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/1eb51685-554c-41c8-b665-f17e7cf2cb8a)  
+**(vollständig ab NSPanelTs.ts - Version 4.7.1.1)**  
+
+![image](https://github.com/user-attachments/assets/aa06a840-df02-4f5b-b9b1-f3cf22f3d04a)    
 
 > neues Bild wird nachgbaut, ist aber fast identisch
 
