@@ -47,8 +47,8 @@ Folgende Datenpunkte der MPD Client Adapterinstanz werden berücksichtigt:
 * Es sind keine weiteren Einstellungen zu berücksichtigen. Der Datenpunkt `mpd.0.repeat` und mpd.0.single werden gemainsam genutzt.   
 
 ### 9. Playlist 
-* Die möglichen Sources werden aus dem Adapter extrahiert. Optional wird AUX_INPUT verwendet.
-![image](https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/24cddef1-110b-4d6d-b9f6-70795c935fbd)
+* Die gespeicherten Playlists des MPD-Servers werden bei Auswahl in die Queue geladen. Dabei wird zunächst die aktuelle Playlist geleert, die gewählte Playlist geladen und dann abgespielt (Clear --> Load --> Play)
+![image](https://github.com/user-attachments/assets/f7fe5cc8-95b8-4def-9be2-316f6ba606a9)
 
 ### 10. Speaker Liste
 * SpeakerList wird genutzt, ist jedoch die Adapter-Instanz
