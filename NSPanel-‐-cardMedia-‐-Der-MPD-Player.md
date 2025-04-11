@@ -13,7 +13,7 @@
 > neues Bild wird nachgbaut, ist aber fast identisch
 
 ## Player im Live-Betrieb:  
-![mpdPlayer Live](picture/Media-Player/mpdPlayer.gif)
+![Nextion_Editor_xWHEbp7igK](https://github.com/user-attachments/assets/bfff80a6-e860-411d-b8e8-065d2119b295)
 
 ## Bedienungselemente / Anzeigen  
 ### 1. Seitentitel  
