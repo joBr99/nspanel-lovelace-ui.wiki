@@ -85,6 +85,7 @@ Das PageItem enthält keinen equalizerString --> Die Favoriten werden automatisc
 >                 mediaDevice: '192_168_1_212',
 >                 speakerList: ['Terrasse'],
 >                 playList: ['Hartmann','Armilars Playlist'],
+>                 playerMediaIcon: 'logo-sonos',       // Optional with latest TFT v4.7.1
 >                 colorMediaIcon: colorSonos,
 >                 colorMediaArtist: Yellow,
 >                 colorMediaTitle: Yellow,
