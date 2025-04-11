@@ -111,6 +111,7 @@ Das PageItem enthält keinen equalizerString --> Die Favoriten werden automatisc
 >                 playList: ['Hartmann','Armilars Playlist'],
 >                 equalizerList: ['Bassboost','Klassik','Dance', 'Deep', 'Electronic', 'Flat', 'Hip-Hop', 'Rock', 
 >                                 'Metal', 'Jazz', 'Latin', 'Tonstärke', 'Lounge', 'Piano'],
+>                 playerMediaIcon: 'logo-sonos',       // Optional with latest TFT v4.7.1
 >                 colorMediaIcon: colorSonos,
 >                 colorMediaArtist: Yellow,
 >                 colorMediaTitle: Yellow,
@@ -199,6 +200,7 @@ let Sonos: PageType =
                 mediaDevice: '192_168_1_212',
                 speakerList: ['Wohnzimmer', 'Küche', Büro],
                 playList: ['Hartmann','Armilars Playlist'],
+                playerMediaIcon: 'logo-sonos',       // Optional with latest TFT v4.7.1
                 colorMediaIcon: colorSonos,
                 colorMediaArtist: Yellow,
                 colorMediaTitle: Yellow,
@@ -221,6 +223,7 @@ let Sonos: PageType =
                 mediaDevice: '192_168_1_212',
                 speakerList: ['Wohnzimmer', 'Küche', Büro],
                 playList: ['Hartmann','Armilars Playlist'],
+                playerMediaIcon: 'logo-sonos',       // Optional with latest TFT v4.7.1
                 colorMediaIcon: colorSonos,
                 colorMediaArtist: Yellow,
                 colorMediaTitle: Yellow,
