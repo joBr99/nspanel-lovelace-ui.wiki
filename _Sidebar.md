@@ -4,7 +4,8 @@
 <h1>
    <a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki">Home</a>
 </h1>
-<h1><img src="https://img.shields.io/github/release/joBr99/nspanel-lovelace-ui.svg"></h1>
+<!--h1><img src="https://img.shields.io/github/release/joBr99/nspanel-lovelace-ui.svg"></h1-->
+<h1>v4.7.1</h1>
 <details>
    <summary>
       <h3>
