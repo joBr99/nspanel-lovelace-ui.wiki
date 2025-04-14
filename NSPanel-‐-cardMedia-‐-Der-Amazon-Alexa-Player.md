@@ -11,7 +11,8 @@
 # Aufbau des Alexa Players 
 **(vollständig ab NSPanelTs.ts - Version 4.7.1)**
 
-![image](https://github.com/user-attachments/assets/98f0dddc-7381-4c03-a398-5e1e7592dd94)
+![image](https://github.com/user-attachments/assets/7c9f730e-3aee-45cf-8672-ee7da7b942b0)
+
 
 ## Player im Live-Betrieb:
 
