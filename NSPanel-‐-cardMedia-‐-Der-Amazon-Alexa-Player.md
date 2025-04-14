@@ -5,10 +5,6 @@
 * [Aufbau des Alexa Players](#aufbau-des-alexa-players)   
    * [Player im Live-Betrieb](#player-im-live-betrieb)
    * [Bedienungselemente / Anzeigen](#bedienungselemente--anzeigen)
-* [Erstellung der Seitenvariable für die cardMedia](#erstellung-der-seitenvariable-f%C3%BCr-die-cardmedia)
-   * [Variablen Beispiele](#variablen-beispiele)
-      * [Standard Beispielvorlage für AlwaysOnDisplay](#standard-beispielvorlage-f%C3%BCr-alwaysondisplay)
-      * [Standard Beispielvorlage ohne AlwaysOnDisplay](#standard-beispielvorlage-ohne-alwaysondisplay)
 * [Der Auto-Alias](#der-auto-alias)
 
 # Aufbau des Alexa Players 
