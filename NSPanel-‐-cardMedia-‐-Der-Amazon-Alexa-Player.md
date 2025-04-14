@@ -74,7 +74,7 @@ let Alexa: PageType =
                 'Bassboost','Klassik','Dance', 'Deep', 'Electronic', 'Flat', 'Hip-Hop', 'Rock', 
                 'Metal', 'Jazz', 'Latin', 'Tonstärke', 'Lounge', 'Piano'
             ],
-            playerMediaIcon: 'logo-alexa', // Blendet das Picture-Logo ein - Alternativ ein Icon angeben
+            playerMediaIcon: 'logo-alexa', // Blendet das Picture-Logo ein - Alternativ kann ein Icon angeben werden
             colorMediaIcon: colorAlexa,    // Wird genutzt, wenn Icon angegeben ist
             colorMediaTitle: Yellow,       // Die Farbe der Textzeile des Titels
             colorMediaArtist: Yellow,      // Die Farbe der Textzeile des Artist
