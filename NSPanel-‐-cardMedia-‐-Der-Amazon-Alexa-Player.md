@@ -155,3 +155,6 @@ let Alexa: PageType =
     ]
 };
 ```
+
+> [!IMPORTANT]
+> Der Parameter autoCreateALias sollte nicht entfernt werden, da es nahezu unmöglich ist, diesen Alias-Media-Channel für die cardMedia manuell zu erstellen.
