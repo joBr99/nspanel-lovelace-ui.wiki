@@ -1,6 +1,5 @@
 
-![image](https://github.com/user-attachments/assets/3f1621e0-26c4-4590-9fc8-d5756370e352)
-
+![image](https://github.com/user-attachments/assets/ae2f690a-220e-4004-a387-0828708d4fc5)
 
 **Inhalt:**
 * [Aufbau des Alexa Players](#aufbau-des-alexa-players)   
