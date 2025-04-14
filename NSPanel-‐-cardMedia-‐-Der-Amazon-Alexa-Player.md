@@ -29,7 +29,7 @@ let Alexa: PageType =
         {   
             id: AliasPath + 'Media.PlayerAlexa', 
             adapterPlayerInstance: 'alexa2.0.',
-            mediaDevice: 'G070RR1075220388', 
+            mediaDevice: 'G070RR10752XXXXX', 
             speakerList: ['Überall','Gartenhaus','Esszimmer','Echo Dot Küche','Echo Spot Buero'],
             //analog alexa2.0. Music-Provider
             playList: 
