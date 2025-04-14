@@ -156,5 +156,27 @@ let Alexa: PageType =
 };
 ```
 
+**Minimale Variablen-Definition**
+```
+let Alexa: PageType = 
+{
+    type: 'cardMedia',
+    heading: 'Alexa',
+    items: [
+        {   
+            id: AliasPath + 'Media.PlayerAlexa', 
+            adapterPlayerInstance: 'alexa2.0.',
+            mediaDevice: 'G070RR10752XXXXX', // Die Seriennummer des Primär-Devices; Es ist auch eine Gruppe möglich 
+            speakerList: [],
+            playList: [],
+            colorMediaIcon: colorAlexa,    // Wird genutzt, wenn Icon angegeben ist
+            colorMediaTitle: Yellow,       // Die Farbe der Textzeile des Titels
+            colorMediaArtist: Yellow,      // Die Farbe der Textzeile des Artist
+            autoCreateALias: true          // Erstellt den erforderlichen Media-Alias-Channel automatisch unter alias.0.
+        }
+    ]
+};
+```
+
 > [!IMPORTANT]
 > Der Parameter autoCreateALias sollte nicht entfernt werden, da es nahezu unmöglich ist, diesen Alias-Media-Channel für die cardMedia manuell und korrekt zu erstellen, so dass die Funktionalität des Players nicht beeinträchtigt wird.
