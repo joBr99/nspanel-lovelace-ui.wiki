@@ -70,6 +70,7 @@ let Alexa: PageType =
                 'Spotify-Playlist.PartyPlaylist'
             ],
             equalizerList: [
+                // die equalizerList ist optional und erfordert ein weiteres Script (siehe Beispiele)
                 'Bassboost','Klassik','Dance', 'Deep', 'Electronic', 'Flat', 'Hip-Hop', 'Rock', 
                 'Metal', 'Jazz', 'Latin', 'Tonstärke', 'Lounge', 'Piano'
             ],
