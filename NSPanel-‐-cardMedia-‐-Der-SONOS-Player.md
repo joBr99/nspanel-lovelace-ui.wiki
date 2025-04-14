@@ -14,7 +14,7 @@
 * [cardMedia Sonos FAQ](#cardmedia-sonos-faq)
 
 # Aufbau des SONOS Players 
-**(vollständig ab NSPanelTs.ts - Version 4.7.7.1)**
+**(vollständig ab NSPanelTs.ts - Version 4.7.1)**
 
 ![image](https://github.com/user-attachments/assets/98f0dddc-7381-4c03-a398-5e1e7592dd94)
 
