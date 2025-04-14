@@ -1,6 +1,17 @@
 
 ![image](https://github.com/user-attachments/assets/ae2f690a-220e-4004-a387-0828708d4fc5)
 
+Der Alexa-Player baut auf den Alexa2-Adapter auf und benötigt eine alexa.X. Instanz.  
+
+Durch die Struktur der bereitgestellten Datenpunkte des Adapters ist er wie folgt eingeschränkt:  
+- Keine Bereitstellung von Bibliotheken oder Playlists, d.h. es kann ausschließlich vorab definierter Content abgespielt werden. Ein dynamisches Laden von Playlists kann somit gegenwärtig nicht realisiert werden.   
+- Keine Bereitstellung von Tracklists, d.h. Inhalte von Alben oder Playlists können nicht realisiert werden  
+- Keine Funktionen wie z.B. Seek oder Crossfade, etc.  
+
+Alleinstellungsmerkmal: 
+- Der Alexa-Player kann auf die Equalizer-Funktionen des Device (bass, midrange, treble) zugreifen.   
+- Der Player kann die Musik von einem Bereich zum anderen (Einzelne Devices oder Device-Gruppen) übertragen (schieben)  
+
 **Inhalt:**
 * [Aufbau des Alexa Players](#aufbau-des-alexa-players)   
    * [Player im Live-Betrieb](#player-im-live-betrieb)
