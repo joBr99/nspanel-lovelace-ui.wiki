@@ -1,3 +1,5 @@
+![image](https://github.com/user-attachments/assets/70c1c71e-ed53-4bf7-9bd3-20ee9304e26a)
+
 **Inhalt:**
 * [Aufbau des Alexa Players](#aufbau-des-alexa-players)   
    * [Player im Live-Betrieb](#player-im-live-betrieb)
