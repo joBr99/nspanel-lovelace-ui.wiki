@@ -831,3 +831,4 @@ Um eine Meldung auf dem Screensaver zu erzeugen, müssen in diesen beiden Datenp
 
 Die Meldung kann durch tippen auf das Display bzw. durch schreiben einer Tilde `~` in einen der Datenpunkte wieder gelöscht werden.
 
+[Dynamische Icon im Screensaver ](https://forum.iobroker.net/post/1244117)
