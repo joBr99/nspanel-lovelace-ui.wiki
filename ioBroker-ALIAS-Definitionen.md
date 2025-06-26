@@ -261,6 +261,7 @@ Es können noch weitere Parameter übergeben werden:
 
 ![image](https://github.com/user-attachments/assets/5488d3c1-331d-4abd-8949-4652eaecaafc)  
 ![image](https://github.com/user-attachments/assets/9e5c2f03-60fe-492b-ba45-1771e15a0287)  
+![image](https://github.com/user-attachments/assets/1af3755f-d751-4f22-9e58-2c169105770e)  
 
 hierfür wird dem PageItem ein Parameter: `popupVersion: 2` mitgegeben.
 
