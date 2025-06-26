@@ -257,7 +257,7 @@ Es können noch weitere Parameter übergeben werden:
 * minValueColorTemp  (z.B. 500  - in Abhängigkeit des jeweiligen Adapters) 
 * maxValueColorTemp: (z.B. 6500 - in Abhängigkeit des jeweiligen Adapters)
 
-Version 2 (ab TFT: 4.7.5):
+#### Version 2 (ab TFT: 4.7.5):
 
 ![image](https://github.com/user-attachments/assets/5488d3c1-331d-4abd-8949-4652eaecaafc)  
 ![image](https://github.com/user-attachments/assets/9e5c2f03-60fe-492b-ba45-1771e15a0287)  
