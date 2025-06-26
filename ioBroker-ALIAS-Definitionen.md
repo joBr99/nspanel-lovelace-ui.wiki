@@ -358,7 +358,7 @@ Beispiel für das PageItem (Version 1):
 { id: 'alias.0.NSPanel.allgemein.Rollo', name: "Test Rollo", secondRow: "Hier Text für 2. Zeile", minValueLevel: 100, maxValueLevel: 0, minValueTilt: 100, maxValueTilt: 0},
 ```  
 
-Beispiel für das PageItem (Version 21):  
+Beispiel für das PageItem (Version: 2):  
 ```
 { 
     id: 'alias.0.Haus.Erdgeschoss.Buero.Aktoren.Fyrtur', 
