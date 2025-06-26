@@ -293,8 +293,13 @@ Beispiel für das PageItem
 ### Jalousien (channel blind)
 ![image](https://user-images.githubusercontent.com/102996011/189403904-914ff6ad-a7df-4859-a523-ff5ec02f2381.png)  
 
-Und die zugehörige Detailseite  
+Und die zugehörige Detailseite
+
+Version 1:  
 ![image](https://user-images.githubusercontent.com/102996011/194716743-81b81575-b7b6-475a-9cbf-5332561bec46.png)  
+
+Version 2 (ab TFT v4.7.5):
+![image](https://github.com/user-attachments/assets/f84e8e04-116f-4f75-86a5-07a2974f4d58)
 
 Zunächst legen wir analog "[Schritt 1](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-ALIAS-Definitionen#alias-erzeugen---schritt-1---tab-allgemein)" (Tab Allgemein) einen Alias vom Typ **Jalousie** an. Im "Schritt 2" (Tab Zustände) weisen wir jetzt die Datenpunkte des Adapters zu:  
 ![image](https://user-images.githubusercontent.com/102996011/194716982-6470580e-b8eb-4be0-8c45-c60dd9220a9c.png)  
@@ -314,9 +319,30 @@ Es muss immer min und max angegeben werden.
 * maxValueTilt: ->verdrehen der Lamellen rechtsrum -> Standard 100%
 * secondRow: im Detailbild die Zeile unter dem Namen
 
-Beispiel für das PageItem:  
+Beispiel für das PageItem (Version 1):  
 ```
 { id: 'alias.0.NSPanel.allgemein.Rollo', name: "Test Rollo", secondRow: "Hier Text für 2. Zeile", minValueLevel: 100, maxValueLevel: 0, minValueTilt: 100, maxValueTilt: 0},
+```  
+
+Beispiel für das PageItem (Version 21):  
+```
+{ 
+    id: 'alias.0.Haus.Erdgeschoss.Buero.Aktoren.Fyrtur', 
+    minValueLevel: 21, 
+    maxValueLevel: 99, 
+    icon: "blinds-horizontal", 
+    offColor: HMIOff, 
+    onColor: HMIOn, 
+    name: 'IKEA Fyrtur' , 
+    secondRow: 'Büro Fenster', 
+    popupVersion: 2,
+    customIcons: [{
+        Button1: {id: '0_userdata.0.Test.Shutter2.bEntity1State', icon: 'power', icon2: 'power-off', iconOnColor: Yellow, iconOffColor: HMIOff, buttonType: 'toggle'},
+        Button2: {id: '0_userdata.0.Test.Shutter2.bEntity2State', icon: 'shield-sun-outline', icon2: 'shield-sun', iconOnColor: HMIOn, iconOffColor: HMIOff, buttonType: 'press'},
+        Button3: {id: 'alias.0.Haus.Erdgeschoss.Buero.Sensoren.Fenster.ACTUAL', icon: 'window-closed-variant', icon2: 'window-open-variant', iconOnColor: Yellow, iconOffColor: HMIOff, buttonType: 'indicator'}
+    }],
+    shutterType: 'shutter' /*shutter, shades, blinds*/
+},
 ```  
 
 > Wenn die Steuererung nur über die Position möglich ist, gibt es hier eine Beschreibung: https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker---FAQ-&-Anleitungen#8-rolladen--jalousie--shutter
