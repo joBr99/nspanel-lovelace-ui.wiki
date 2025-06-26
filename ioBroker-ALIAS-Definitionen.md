@@ -257,6 +257,39 @@ Es können noch weitere Parameter übergeben werden:
 * minValueColorTemp  (z.B. 500  - in Abhängigkeit des jeweiligen Adapters) 
 * maxValueColorTemp: (z.B. 6500 - in Abhängigkeit des jeweiligen Adapters)
 
+Version 2 (ab TFT: 4.7.5):
+
+![image](https://github.com/user-attachments/assets/5488d3c1-331d-4abd-8949-4652eaecaafc)  
+![image](https://github.com/user-attachments/assets/9e5c2f03-60fe-492b-ba45-1771e15a0287)  
+
+hierfür wird dem PageItem ein Parameter: `popupVersion: 2` mitgegeben.
+
+Beispiel für eine Variable mit HUE:
+```
+let Test_Color_Lights_1: PageType =
+{
+    type: 'cardEntities',
+    useColor: true,
+    heading: 'Test Color Lights 1',
+    'items': [
+        { 
+            id: 'alias.0.Haus.Obergeschoss.Bad.Licht.Emu_GU10_1', 
+            name: 'HUE (CT=Kelvin)', // HUE Channel - Philips WiZ GU10 über matter.0 - Color-Temperature in Kelvin
+            icon: 'lightbulb-on',
+            icon2: 'lightbulb-outline',
+            offColor: Off,
+            minValueColorTemp: 2203, // Kelvin = Warmweiß
+            maxValueColorTemp: 6536, // Kelvin = Kaltweiß
+            interpolateColor: true, 
+            modeList: ["Color", "Ocean", "Romantik", "Sonnenuntergang", "Party", "Kamin", "Gemütlich", "Wald", "Pastellfarben", "Aufwachen", "Schlafenszeit", "Warmweiß", "Tageslicht", 
+                       "Kaltweiß", "Nachtlicht", "Fokus", "Entspannen", "Echte Farben", "Fernsehzeit", "Pflanzenwachstum", "Frühling", "Sommer", "Herbst", "Tieftauchgang", "Dschungel", 
+                       "Mojito", "Club", "Weihnachten", "Halloween", "Kerzenlicht", "Goldenes Weiß", "Impuls", "Steampunk"], 
+            inSel_ChoiceState: true,
+            popupVersion: 2 
+        },
+    ]
+};
+
 
 ***
 
