@@ -298,7 +298,7 @@ Und die zugehörige Detailseite
 Version 1:  
 ![image](https://user-images.githubusercontent.com/102996011/194716743-81b81575-b7b6-475a-9cbf-5332561bec46.png)  
 
-Version 2 (ab TFT v4.7.5):
+Version 2 (ab TFT v4.7.5):  
 ![image](https://github.com/user-attachments/assets/f84e8e04-116f-4f75-86a5-07a2974f4d58)
 
 Zunächst legen wir analog "[Schritt 1](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-ALIAS-Definitionen#alias-erzeugen---schritt-1---tab-allgemein)" (Tab Allgemein) einen Alias vom Typ **Jalousie** an. Im "Schritt 2" (Tab Zustände) weisen wir jetzt die Datenpunkte des Adapters zu:  
