@@ -301,8 +301,43 @@
         - 22.11.2024 - v4.4.0.10 Fix: Bug #1266 trigger timeoutScreensaver
         - 22.11.2024 - v4.4.0.11 Add new value 'PopupNotify' to ActivePage
         - 07.12.2024 - v4.4.0.12 Add JSDocs and some small fixes
+        - 21.01.2025 - v4.5.0    TFT 54 / 4.5.0
+        - 23.01.2025 - v4.5.0.1  Change TFT URLs
+        - 23.01.2025 - v4.5.0.2  fix handleScreensaverUpdate => leftscreensaverEntity; fix Type leftscreensaverentitiy
+        - 23.01.2025 - v4.5.0.2  icon3 functionality also for thermometers and a function based on this in the screensaver
+        - 29.01.2025 - v4.5.0.3  Add: bottemEntityText from ID 
+        - 30.01.2025 - v4.5.0.4  fix DetermineDimBrightness (function returns undefined, because wrong DP check)
+        - 03.02.2025 - v4.5.0.5  Bugfix InitDimmode by Gargano
+        - 14.03.2025 - v4.5.2    Fix Bugs in HUE-Light, Fix Icon-Colors with interpolateColors (Color, ColorTemp, Brightness), Fix ON instead of ON_ACTUAL for writing DP
+        - 15.03.2025 - v4.5.2.1  Add Functions to Calculate Colors of HUE Icons (Darken and CT (Kelvin/Mired))
+        - 15.03.2025 - v4.5.2.1  Remove New Sliders (popupLightNew), Fix TFT-Pictures in TFT --> with v4.6.0 / TFT 55
+        - 16.03.2025 - v4.6.0    Fix Bugs in Channels Light and RGBsingle-Light, Fix Icon-Colors with interpolateColors (Color, ColorTemp, Brightness), Fix ON instead of ON_ACTUAL for writing DP
+        - 16.03.2025 - v4.6.0.1  Add Functions to Calculate Colors of RGBsingle Icons (Darken and CT (Kelvin/Mired))
+        - 16.03.2025 - v4.6.0.1  Fix Light-Icons if Color-Temperature uses Mired instead of Kelvin (500 Mired - 153 Mired = 2000 K - 6536 K)
+        - 16.03.2025 - v4.6.0.1  Add icon2 to Lights
+        - 17.03.2025 - v4.6.0.1  Add CIE Channel to Lights
+        - 17.03.2025 - v4.6.0.1  Add Functions to Calculate Colors of RGB and CT Icons (Darken and CT (Kelvin/Mired))
+        - 18.03.2025 - v4.6.0.1  Add hidden Entity2 (Password/Switch) to cardQR (PageItem-Parameter "hideEntity2" true/false)
+        - 01.04.2025 - v4.6.1    TFT 55 / 4.6.1 - Add Some Adapter Functions
+        - 01.04.2025 - v4.6.2    TFT 55 / 4.6.2 - Add cardSchedule
+        - 01.04.2025 - v4.6.2.1  Add startup TFT-Release directly from NSPanel-TFT, Comparison between version number and release removed
+        - 02.04.2025 - v4.7.0    TFT 56 / 4.7.0 - Fix cardSchedule
+        - 10.04.2025 - v4.7.0.2  Add cardMedia "Music Player Daemon (MPD)" (One-Instance-Player with Playlists, Tracklists, Shuffle, Repeat, Seek/Crossfade); mpd.X - Instance required
+        - 10.04.2025 - v4.7.0.3  Fix cardMedia "Music Player Daemon (MPD)" shuffle with repeat and repeat with repeat/single
+        - 10.04.2025 - v4.7.1    TFT 56 / 4.7.1 - Add Player Icon-Logos logo-alexa, logo-spotify, logo-dlna, logo-sonos, logo-mpd, logo-volumios, logo-bose 
+        - 10.04.2025 - v4.7.1.1  Add parameter playerMediaIcon to cardMedia
+        - 12.04.2025 - v4.7.1.2  Fix Play/Pause in MediaPlayers
+        - 13.04.2025 - v4.7.1.2  TFT 56 / 4.7.1 (US-P and US-L)
+        - 14.04.2025 - v4.7.1.3  MrIcons also allow other mqtt states
+        - 24.04.2025 - v4.7.2.1  Add popupSlider to cardMedia (alexa)
+        - 12.06.2025 - v4.7.2.2  States only respond to any if ack = false
+        - 20.06.2025 - v4.7.2.3  IconSelect left- and indicatorScreensaverEntity added
+        - 21.06.2025 - v4.7.2.4  Fix Demomodus Powerpage
+        - 22.06.2025 - v4.7.3    TFT 56 / 4.7.3 - Change Direction Pictures ColorTemperature (warmwhite left/coldwhite right) 
+        - 23.06.2025 - v4.7.4    TFT 56 / 4.7.4 - Refactoring popupShutter (shutter/shutter2)
+        - 24.06.2025 - v4.7.4.1  Refactoring popupShutter (split into shutter/shutter2)
+        - 25.06.2025 - v4.7.5    TFT 56 / 4.7.5 - Refactoring popupLight2 (light/light2) --> EU + US-P
+        - 25.06.2025 - v4.7.5.1  Add popupLight2 (split into light/light2)
+        - 26.06.2025 - v4.7.5    TFT 56 / 4.7.5 - Refactoring popupLight2 (light/light2) --> US-L
+        - 30.06.2025 - v4.8.0    TFT 57 / 4.8.0 - Stable - Fix popupShutter2 (eu/us-l/us-p)
 
-
-
-        Todo:
-        - XX.xx.202x - v5.0.0    ioBroker Adapter
