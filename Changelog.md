@@ -1,4 +1,13 @@
 **ioBroker Changelog (TypeScript)** 
+
+# v4.8.0  
+    
+![v480](https://github.com/user-attachments/assets/543510a3-02ca-4313-a4be-03b8f39b2617)
+  
+  
+[Forum](https://forum.iobroker.net/post/1280865)
+****  
+   
 # v4.6.0.1  
     
 ![v4601](https://github.com/user-attachments/assets/543510a3-02ca-4313-a4be-03b8f39b2617)
