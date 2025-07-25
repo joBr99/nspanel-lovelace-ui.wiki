@@ -2,7 +2,7 @@
 
 # v4.9.2.2  
     
-![v480](https://github.com/user-attachments/assets/5642fe0e-1623-4bef-9f64-9309e4aa3d60)
+<img width="508" height="199" alt="1753473281319-2235372d-a5fc-45b3-ab24-540120566eea-image" src="https://github.com/user-attachments/assets/bf1075ec-c5b7-401d-99d3-6d479f24d75c" />
   
   
 [Forum]([https://forum.iobroker.net/post/1280865)
