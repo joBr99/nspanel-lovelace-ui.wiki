@@ -61,7 +61,22 @@ const Orange:           RGB = { red: 255, green: 130, blue:   0 };
   3) Actual Humidity: Kann auch anderweitig verwendet werden, sofern der Platz hierfür ausreicht (NN,N).
   4) Status Zeile. Wenn der übergebene Wert 0=Aus ist, wird der Slider deaktiviert dargestellt
 * items: Definition der 9 optionalen Entitäten
-* alwaysOnDisplay (optional): 
+  * Die Entitäten sind getriggert und ändern ihre Zustände auch wenn AOD true ist.
+  * In der Regel werden hier Zustände (Infos) und Schalter mit Zuständen in separaten Aliassen definiert. Denkbare Entitäten wären z.B. (Der Fantasie sind hier keine Grenzen gesetzt):
+    * Power On/Off
+    * Kühlen On/Off
+    * Heizen On/Off
+    * Ventilator On/Off (ggfs weitere Einstellmöglichkeiten über Popup
+    * Position der Lüftungsschlitze
+    * RSSI Bei WLAN oder Funk-Komponenten
+    * Batterie-Status
+    * Fenster geöffnet
+    * Party Modus On/Off
+    * etc. 
+
+Durch die Subpage-Navigation, wäre auch Denkbar das komplette Device bis hin zu allen Eigenschaften oder Verbräuchen mit Charts abzubilden!
+
+* alwaysOnDisplay - AOD (optional): 
   * true: Die cardThermo2 schaltet bei true nicht in den Screensaver-Mode. Es muss manuell eine Seite aufgeschaltet werden.
   * false: Die cardThermo2 schaltet regulär in den Dimm-Modus und somit den Screensaver nach erreichen der definierten Zeit auf.
 
