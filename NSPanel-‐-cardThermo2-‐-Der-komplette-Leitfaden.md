@@ -1,4 +1,4 @@
-In Bearbeitung/Erstellung  
+In Bearbeitung/Erstellung (Release Datum: 14.08.2025)
 
 # Einleitung  
 
