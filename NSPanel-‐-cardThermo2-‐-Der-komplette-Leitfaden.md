@@ -9,7 +9,7 @@ Die cardThermo2 ist die Alternative zur cardThermo mit erweiterter Funktionalit�
   * ShortPress: Einzelsteps zur Steuerung der Zieltemperatur (Setpoint)  
   * LongPress: Der Slider inkrementiert den die Zieltemperatur (Setpoint) automatisch und erhöht dabei die Einstell-Geschwindigkeit  
 
-Des Weiteren sind 3 weitere Entitäten vorhanden, die vorzugsweise für:  
+Des Weiteren sind 3 zusätzliche Entitäten vorhanden, die vorzugsweise für:  
 * Aktuelle Raumtemperatur
 * Aktuelle Raum-Luftfeuchte
 * Aktueller Status/Betriebsmodus des Gerätes
