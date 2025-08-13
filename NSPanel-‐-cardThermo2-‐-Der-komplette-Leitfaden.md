@@ -74,7 +74,7 @@ const Orange:           RGB = { red: 255, green: 130, blue:   0 };
     * Party Modus On/Off
     * etc. 
 
-Durch die Subpage-Navigation, wäre auch Denkbar das komplette Device bis hin zu allen Eigenschaften oder Verbräuchen mit Charts abzubilden!
+  Durch die Subpage-Navigation, wäre auch Denkbar das komplette Device bis hin zu allen Eigenschaften oder Verbräuchen mit Charts abzubilden!
 
 * alwaysOnDisplay - AOD (optional): 
   * true: Die cardThermo2 schaltet bei true nicht in den Screensaver-Mode. Es muss manuell eine Seite aufgeschaltet werden.
