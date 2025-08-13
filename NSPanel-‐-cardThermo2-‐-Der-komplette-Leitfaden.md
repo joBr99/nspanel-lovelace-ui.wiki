@@ -18,7 +18,7 @@ genutzt werden können.
 
 <img width="559" height="390" alt="image" src="https://github.com/user-attachments/assets/ad8ddf0d-1a2f-4aa7-8cdd-ce7a9301a71d" />  
 
-## Beispiel Variablendefinition für die ecardThermo2:
+## Beispiel: Variablendefinition für die cardThermo2:
 
 ```
 let CardThermo2Test: PageType =
