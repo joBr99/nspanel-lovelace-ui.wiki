@@ -52,7 +52,7 @@ Achtung: im Beispiel wird die Konstante "Orange" verwendet. Falls nicht vorhande
 const Orange:           RGB = { red: 255, green: 130, blue:   0 };
 ```
 
-## Erläuterung der Base-Itemms:
+## Erläuterung der Base-Items:
 * type: 'cardThermo2' - Der Seitentyp für die cardThermo2
 * heading: die Überschrift zwischen den Navigationspfeilen
 * thermoItems: Steuerung der Steuerelemente im Zentrum der cardThermo2
