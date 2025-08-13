@@ -52,6 +52,16 @@ Achtung: im Beispiel wird die Konstante "Orange" verwendet. Falls nicht vorhande
 const Orange:           RGB = { red: 255, green: 130, blue:   0 };
 ```
 
+## Erläuterung der Base-Itemms:
+* type: 'cardThermo2' - Der Seitentyp für die cardThermo2
+* heading: die Überschrift zwischen den Navigationspfeilen
+* thermoItems: Steuerung der Steuerelemente im Zentrum der cardThermo2
+  1) Set-Temp
+  2) Actual Temp: Kann auch anderweitig verwendet werden, sofern der Platz hierfür ausreicht (XXX,X)
+  3) Actual Humidity: Kann auch anderweitig verwendet werden, sofern der Platz hierfür ausreicht (XX,X)
+
+
+## Seitenvariable
 ```
 let CardThermo2Test: PageType =
 {
