@@ -45,6 +45,11 @@ Die 9 Entitäten (auf Icons oder Werte reduziert, d.h. keine Untertitel wie in d
 
 ## Beispiel: Variablendefinition für die cardThermo2:
 
+Achtung: im Beispiel wird die Konstante "Orange" verwendet. Falls nicht vorhanden, dann in das Script aufnehmen oder ersetzen!
+```
+const Orange:           RGB = { red: 255, green: 130, blue:   0 };
+```
+
 ```
 let CardThermo2Test: PageType =
 {
