@@ -113,3 +113,4 @@ let CardThermo2Test: PageType =
     alwaysOnDisplay: true
 };
 ```
+
