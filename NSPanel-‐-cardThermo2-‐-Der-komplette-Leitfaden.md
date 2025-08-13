@@ -1,4 +1,4 @@
-In Bearbeitung/Erstellung (Release Datum: 14.08.2025)
+In Bearbeitung/Erstellung (Release Datum: 14.08.2025; bereits in der DEV v4.9.5 enthalten)
 
 # Einleitung  
 
