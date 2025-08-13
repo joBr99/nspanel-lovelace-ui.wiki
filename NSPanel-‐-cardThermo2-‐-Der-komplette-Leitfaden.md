@@ -56,10 +56,14 @@ const Orange:           RGB = { red: 255, green: 130, blue:   0 };
 * type: 'cardThermo2' - Der Seitentyp für die cardThermo2
 * heading: die Überschrift zwischen den Navigationspfeilen
 * thermoItems: Steuerung der Steuerelemente im Zentrum der cardThermo2
-  1) Set-Temp
-  2) Actual Temp: Kann auch anderweitig verwendet werden, sofern der Platz hierfür ausreicht (XXX,X)
-  3) Actual Humidity: Kann auch anderweitig verwendet werden, sofern der Platz hierfür ausreicht (XX,X)
-
+  1) Set-Temp: numerisch, Format (NNN.N). Somit sind neben °C auch Werte im Temeperaturbereich Kelvin oder höhere Werte im Bereich °F (Fahrenheit) möglich.
+  2) Actual Temp: numerisch, Format (NNN,N). kann auch anderweitig verwendet werden, sofern der Platz hierfür ausreicht. Somit sind auch Werte im Temeperaturbereich Kelvin oder höhere Werte im BEreich °F (Fahrenheit) möglich
+  3) Actual Humidity: Kann auch anderweitig verwendet werden, sofern der Platz hierfür ausreicht (NN,N).
+  4) Status Zeile. Wenn der übergebene Wert 0=Aus ist, wird der Slider deaktiviert dargestellt
+* items: Definition der 9 optionalen Entitäten
+* alwaysOnDisplay (optional): 
+  * true: Die cardThermo2 schaltet bei true nicht in den Screensaver-Mode. Es muss manuell eine Seite aufgeschaltet werden.
+  * false: Die cardThermo2 schaltet regulär in den Dimm-Modus und somit den Screensaver nach erreichen der definierten Zeit auf.
 
 ## Seitenvariable
 ```
