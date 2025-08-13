@@ -71,7 +71,8 @@
             <li><a href="NSPanel-‐-cardMedia-‐-Der-Bose-Soundtouch-Player">Der Bose Soundtouch Player</a></li>
             <li><a href="NSPanel-‐-cardMedia-‐-Der-MPD-Player">Der MDP Player</a></li>
          </ul>
-      <li><a href="https://docs.nspanel.pky.eu/icon-cheatsheet.html">Material Design Icons</a></li>	  
+         <li><a href="NSPanel-%E2%80%90-cardThermo2-%E2%80%90-Der-komplette-Leitfaden">Die cardThermo2 - kompletter Leitfaden</a></li>
+         <li><a href="https://docs.nspanel.pky.eu/icon-cheatsheet.html">Material Design Icons</a></li>	  
      </ul>
    </details>
 <details open>
