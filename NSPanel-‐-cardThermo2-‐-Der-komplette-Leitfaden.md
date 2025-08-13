@@ -30,7 +30,7 @@ genutzt werden können.
 
 Die 9 Entitäten (auf Icons oder Werte reduziert, d.h. keine Untertitel wie in der cardGrid) verhalten sich analog der cardGrid, cardGrid2 oder cardGrid3 und können z.B. folgende Eigenschaften darstellen
 * Subpage Navigation
-* Schalter
+* Schalter oder Steckdose
 * Press-Button
 * Licht (alle Typen) mit Popup
 * InSel (Auswahl)
