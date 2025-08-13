@@ -26,6 +26,21 @@ Des Weiteren sind 3 zusätzliche Entitäten vorhanden, die vorzugsweise für:
 
 genutzt werden können.
 
+Die 9 Entitäten (auf Icons oder Werte reduziert, d.h. keine Untertitel wie in der cardGrid) verhalten sich analog der cardGrid, cardGrid2 oder cardGrid3 und können z.B. folgende Eigenschaften darstellen
+* Subpage Navigation
+* Schalter
+* Press-Button
+* Licht (alle Typen) mit Popup
+* InSel (Auswahl)
+* Ventilator mit Popup
+* Schieberegler oder Volume -Regler mit Popup
+* Info (Icon oder per useValue mit Suffix)
+* Fenster
+* Tür
+* Gate
+* Divider (id: "delete"): lässt den definierten Bereich für das Icon leer und blendet es aus.
+* etc. (Also alle Entitäten, die in einer cardGrid oder cardEntities abbildbar sind.
+
 <img width="559" height="390" alt="image" src="https://github.com/user-attachments/assets/ad8ddf0d-1a2f-4aa7-8cdd-ce7a9301a71d" />  
 
 ## Beispiel: Variablendefinition für die cardThermo2:
