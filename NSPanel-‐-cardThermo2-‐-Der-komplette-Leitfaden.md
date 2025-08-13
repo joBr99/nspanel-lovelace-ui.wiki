@@ -6,13 +6,23 @@ Die cardThermo2 ist die Alternative zur cardThermo mit erweiterter Funktionalit�
 * einem Circular Slider zur Einstellung der Zieltemperatur (Setpoint)  
   * lässt sich über den kompletten Screen per Touch steuern  
 * 2 Buttons (-/+)  
-  * ShortPress: Einzelsteps zur Steuerung der Zieltemperatur (Setpoint)  
-  * LongPress: Der Slider inkrementiert den die Zieltemperatur (Setpoint) automatisch und erhöht dabei die Einstell-Geschwindigkeit  
+  * ShortPress: Einzelsteps zur Steuerung der Zieltemperatur (Setpoint). Jeder Klick inkrementiert (+) oder dekrementiert (-) den Zieltemperatur-Wert (Setpoint) um den definierten Temperatur-Step (z.B. 0,5°C) 
+  * LongPress: Der Slider inkrementiert (+) oder dekrementiert (-) den Zieltemperatur-Wert (Setpoint) automatisch und erhöht dabei die Einstell-Geschwindigkeit  
 
 Des Weiteren sind 3 zusätzliche Entitäten vorhanden, die vorzugsweise für:  
-* Aktuelle Raumtemperatur
+* Aktuelle Raumtemperatur. Es können folgende Eigenschaften verwendet werden:  
+  * Icon  
+  * Id via Alias (z.B. aktuelle Raumtemperatur)  
+  * Unit (z.B. °C)  
+  * Farbe  
 * Aktuelle Raum-Luftfeuchte
+  * Icon
+  * Id via Alias (z.B. aktuelle Raumtemperatur)
+  * Unit (z.B. °C)
+  * Farbe
 * Aktueller Status/Betriebsmodus des Gerätes
+  * Id via Alias (z.B. aktuelle Raumtemperatur)
+  * Farbe
 
 genutzt werden können.
 
