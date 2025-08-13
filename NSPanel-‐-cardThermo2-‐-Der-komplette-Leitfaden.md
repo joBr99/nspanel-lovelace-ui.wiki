@@ -52,7 +52,7 @@ Achtung: im Beispiel wird die Konstante "Orange" verwendet. Falls nicht vorhande
 const Orange:           RGB = { red: 255, green: 130, blue:   0 };
 ```
 
-## Erläuterung der Base-Items:
+### Erläuterung der Base-Items:
 * type: 'cardThermo2' - Der Seitentyp für die cardThermo2
 * heading: die Überschrift zwischen den Navigationspfeilen
 * thermoItems: Steuerung der Steuerelemente im Zentrum der cardThermo2
@@ -65,7 +65,10 @@ const Orange:           RGB = { red: 255, green: 130, blue:   0 };
   * true: Die cardThermo2 schaltet bei true nicht in den Screensaver-Mode. Es muss manuell eine Seite aufgeschaltet werden.
   * false: Die cardThermo2 schaltet regulär in den Dimm-Modus und somit den Screensaver nach erreichen der definierten Zeit auf.
 
-## Seitenvariable
+### Der Alias (Thermostat oder Klimaanlage)  
+* Beschreibung folgt
+
+### Seitenvariable
 ```
 let CardThermo2Test: PageType =
 {
