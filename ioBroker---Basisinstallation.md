@@ -291,7 +291,7 @@ Im oberen Teil des Skripts sind die grundsätzlichen Teile der zu erstellenden A
 ```  
 
 Die Einstellung des Wetteradapter erfolgt über: 
-```
+```typescript
 /***** 3. Weather adapter Config *****/
 
     // DE: Mögliche Wetteradapter 'accuweather.0.' oder 'daswetter.0.' oder 'openweathermap.0.' oder 'pirate-weather.0.'
