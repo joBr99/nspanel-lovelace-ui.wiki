@@ -131,6 +131,12 @@ let CardThermo2Test: PageType =
 
 ---
 
+# Step by Step Erstellung
+
+Text folgt
+
+---
+
 # Nur für Developer
 
 HMI Definition cardThermo2
