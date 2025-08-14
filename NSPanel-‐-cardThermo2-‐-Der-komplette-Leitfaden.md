@@ -4,6 +4,8 @@ In Bearbeitung/Erstellung (Release Datum: 14.08.2025; bereits in der DEV v4.9.5 
 
 **Sie cardThermo2 steht ab TFT/Skript 58/v4.9.5 zur Verfügung**
 
+![Nextion_Editor_c0ug0wsghN](https://github.com/user-attachments/assets/1c5a0f10-4b5e-42ae-bbe2-089d7ce4c7dd)
+
 Die cardThermo2 ist die Alternative zur cardThermo mit erweiterter Funktionalität und "echten" Entitäten. Die cardThermo2 ist eine Mischung aus einer vollwertigen cardGrid mit "9 Entitäten" und hat im Zentrum die Funktionalität zur Steuerung eines Thermostaten, einer Klimaanlage oder Wärmepumpe. Die Temperatursteuerung besteht aus:  
 * einem Circular Slider zur Einstellung der Zieltemperatur (Setpoint)  
   * lässt sich über den kompletten Screen per Touch steuern  
