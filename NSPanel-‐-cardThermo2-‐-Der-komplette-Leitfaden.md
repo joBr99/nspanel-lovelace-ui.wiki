@@ -131,10 +131,10 @@ let CardThermo2Test: PageType =
 
 ---
 
-# Developer
+# Nur für Developer
 
 HMI Definition cardThermo2
 
-<img width="1876" height="3438" alt="image" src="https://github.com/user-attachments/assets/0c4ca640-2b43-40ec-b15a-018276691d60" />
+<img width="1088" height="2200" alt="cardThermo2 HMI" src="https://github.com/user-attachments/assets/bccdb749-691f-4de9-a8da-27fce13bdf66" />
 
 
