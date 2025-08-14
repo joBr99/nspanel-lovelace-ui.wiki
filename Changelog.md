@@ -1,18 +1,19 @@
 **ioBroker Changelog (TypeScript)** 
+  
 # v4.9.5.1  
     
-
+<img width="638" height="186" alt="v4591" src="https://github.com/user-attachments/assets/f4bfa175-8250-40d0-a356-cdda6c882e82" />
   
   
-[Forum]([https://forum.iobroker.net/post/1288434)
+[Forum Link](https://forum.iobroker.net/post/1288434)
 **** 
 
 # v4.9.2.2  
     
-<img width="508" height="199" alt="1753473281319-2235372d-a5fc-45b3-ab24-540120566eea-image" src="https://github.com/user-attachments/assets/bf1075ec-c5b7-401d-99d3-6d479f24d75c" />
+<img width="508" height="199" alt="v4922" src="https://github.com/user-attachments/assets/bf1075ec-c5b7-401d-99d3-6d479f24d75c" />
   
   
-[Forum]([https://forum.iobroker.net/post/1280865)
+[Forum Link](https://forum.iobroker.net/post/1280865)
 **** 
 
 # v4.8.0  
@@ -20,7 +21,7 @@
 ![v480](https://github.com/user-attachments/assets/5642fe0e-1623-4bef-9f64-9309e4aa3d60)
   
   
-[Forum](https://forum.iobroker.net/post/1280865)
+[Forum Link](https://forum.iobroker.net/post/1280865)
 ****  
    
 # v4.6.0.1  
