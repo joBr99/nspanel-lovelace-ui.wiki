@@ -42,15 +42,20 @@ Spielt in erster Linie eine Rolle beim Screensaver-Wetter, da zum Ersten die Ico
 
 **Einer der folgenden Adapter ist erforderlich!**
 
-Es sind Unterstützungen für 4 Wetteradapter implementiert:
+Es sind Unterstützungen für 5 Wetteradapter implementiert:
 * Pirate-Weather 
+* Bright Sky
 * OpenWeatherMap 
 * DasWetter (nur noch mit alten Accounts zu betreiben. Neue User können sich nicht anmelden)
 * AccuWeather (deprecated - API wird kurz- oder mittelfristig deaktiviert)
   
-  Pirate-Weather
-  <img width="815" height="37" alt="image" src="https://github.com/user-attachments/assets/d5149778-5d26-43b6-8da1-0a72984c62f7" />
+---
 
+  Pirate-Weather (hohe Genauigkeit und kurze Aktualisierungsintervalle)
+  <img width="815" height="37" alt="image" src="https://github.com/user-attachments/assets/d5149778-5d26-43b6-8da1-0a72984c62f7" />
+  
+  Bright Sky (Wetter des Deutschen Wetterdienst (DWD))
+  <img width="547" height="48" alt="image" src="https://github.com/user-attachments/assets/16358744-e821-4862-9b79-1a57a6af4a52" />
 
   OpenWeatherMap
   <img width="837" height="42" alt="image" src="https://github.com/user-attachments/assets/6e969568-9915-46c5-8c7d-b6ec43cf3967" />
