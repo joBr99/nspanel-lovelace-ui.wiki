@@ -46,8 +46,9 @@ Es sind Unterstützungen für 5 Wetteradapter implementiert:
 * Pirate-Weather 
 * Bright Sky
 * OpenWeatherMap 
+
+* AccuWeather (API wird nur noch kostenpflichtig als Starter-Account bereitgestellt)
 * DasWetter (nur noch mit alten Accounts zu betreiben. Neue User können sich nicht anmelden)
-* AccuWeather (deprecated - API wird kurz- oder mittelfristig deaktiviert)
   
 ---
 
@@ -60,10 +61,10 @@ Es sind Unterstützungen für 5 Wetteradapter implementiert:
   OpenWeatherMap
   <img width="837" height="42" alt="image" src="https://github.com/user-attachments/assets/6e969568-9915-46c5-8c7d-b6ec43cf3967" />
 
-  DasWetter-Adapter
+  DasWetter-Adapter (deprecated)
   <img width="1027" height="42" alt="image" src="https://github.com/user-attachments/assets/e08d8a09-caeb-4302-ac3c-482307e79fd8" />
 
-  Accu-Weather-Adapter
+  Accu-Weather-Adapter (kostenpflichtig)
   <img width="953" height="41" alt="image" src="https://github.com/user-attachments/assets/89212887-7543-4590-bc0c-c7743ef62ca4" />
 
 
