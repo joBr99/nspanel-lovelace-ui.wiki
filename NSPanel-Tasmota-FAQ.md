@@ -773,6 +773,8 @@ FLH: Send (High Speed) flash start
 RSL: RESULT = {"Flashing":{"complete": 0, "time_elapsed": 0}}.
 ```
   
-Die letzten Hinweise haben ergeben, das ein donwgrade auf Tasmota 13.4.0 nötig ist, um die TFT-Firmware zu flashen.  
+Die letzten Hinweise haben ergeben, das ein Upgrade auf eine Tasmota >14.0.0 nötig ist, um die TFT-Firmware zu flashen.  
 
-Danke an bob den 1. für die kurze Zusammenfassung. Der Beitrag wird bei neuen Erkenntnissen durch uns aktualisiert.
+### 3.3 Fehler bei FlashNextion -> TFT Firmware lässt sich mit Tasmota 15.1.0 nicht flashen.
+
+Hier ein Downgrade auf Tasmota 15.0.1 vornehmen
