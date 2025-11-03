@@ -72,16 +72,10 @@ Es sind Unterstützungen für 5 Wetteradapter implementiert:
 
 ## **2.) Panel mit Tasmota flashen**
 
-**Sollte das NSPanel bereits vor der Bereitstellung der Tasmota v13.0.X initial geflashed worden sein, kann es zu Partitionierungs-Problemen mit einer Version >= 13.0.X kommen. In diesem Fall muss das Partitionsschema geändert werden. Ein neues NSPanel kann mit der neuesten Tasmota-Version geflashed werden.
-Dazu gibt es eine Anleitung hier im Wiki unter [Tasmota FAQ](https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Tasmota-FAQ).  
-Danach kann man auf Version 13.0 und höher updaten.**
-
-
-Matthias Kleine hat ein neues Video zum ganzen Installationsprozzes, vom flashen bis zum Anpassen der NSPanel-Script Datei, erstellt. 
+Matthias Kleine hat ein Video zum ganzen Installationsprozzes, vom flashen bis zum Anpassen der NSPanel-Script Datei, erstellt. 
   
-**Neues Video Tutorial** von [haus-automatisierung.com](http://haus-automatisierung.com/)
+**Video Tutorial** von [haus-automatisierung.com](http://haus-automatisierung.com/)
 https://www.youtube.com/watch?v=ZPLJk2ZLo_8 - NSPanel mit Lovelace UI - so habe ich mir das vorgestellt!
-  
   
 Als Alternative zu den von Matthias gezeigten Tools zum Flashen des ESP32 kann man mittlerweile auch den [Tasmota WebInstaller](https://tasmota.github.io/install/) nutzen. Die Nutzung ist relativ selbsterklärend.  
   
